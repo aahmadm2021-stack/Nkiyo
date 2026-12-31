@@ -1,0 +1,1 @@
+{"t":"ConstraintLayout","id":"root","w":"match_parent","h":"match_parent","bold":false,"kids":[{"t":"FrameLayout","id":"main_fragment","w":"match_parent","h":"0","bold":false,"c":{"tt":"parent","bt":"main_tab_layout"}},{"t":"TabView","cls":"com.kiyo.mobile.ui.widget.tab.TabView","id":"main_tab_layout","w":"match_parent","h":"0","ratio":"375:77","bold":false,"c":{"bb":"parent"}}]}

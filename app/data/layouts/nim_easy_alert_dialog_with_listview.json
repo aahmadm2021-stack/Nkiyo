@@ -1,0 +1,1 @@
+{"t":"LinearLayout","id":"easy_alert_dialog_layout","w":"match_parent","h":"wrap_content","bold":false,"lgravity":"center","orient":"vertical","bg":"rgba(255,255,255,1.000)","kids":[{"t":"include","id":"easy_dialog_title_view","bold":false},{"t":"ListView","id":"easy_dialog_list_view","w":"match_parent","h":"0","bold":false,"weight":"1"}]}

@@ -1,0 +1,7 @@
+{
+ "scenario": "maven-copies",
+ "mavenGlobs": 21,
+ "excludedFiles": 0,
+ "kept": 17337,
+ "total": 23785
+}

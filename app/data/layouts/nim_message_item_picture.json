@@ -1,0 +1,1 @@
+{"t":"FrameLayout","w":"wrap_content","h":"wrap_content","bold":false,"kids":[{"t":"MsgThumbImageView","cls":"com.netease.nim.uikit.common.ui.imageview.MsgThumbImageView","id":"message_item_thumb_thumbnail","w":"wrap_content","h":"wrap_content","p":"0","bold":false,"gravity":"center","lgravity":"center_vertical"},{"t":"include","bold":false}]}

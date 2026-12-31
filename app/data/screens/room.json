@@ -1,0 +1,45 @@
+{
+  "layout": "fragment_audio_room_detail",
+  "api": "room",
+  "bind": {
+    "tv_top_time": {
+      "text": "room.roomName"
+    }
+  },
+  "inflate": {
+    "bottom_view": {
+      "layout": "layout_room_audio_bottom_view",
+      "mirror": true
+    }
+  },
+  "repeat": {
+    "micro_container": {
+      "layout": "multi_normal_micro_item",
+      "from": "room.seats",
+      "grid": 3,
+      "map": {
+        "tv_nick": {
+          "text": "nick"
+        }
+      },
+      "widgets": {
+        "iv_avatar": {
+          "type": "seat",
+          "avatar": "avatar",
+          "nick": "nick"
+        }
+      }
+    }
+  },
+  "bg": "#000000",
+  "widgets": {
+    "iv_room_bg": {
+      "type": "banner",
+      "src": "room.cover"
+    },
+    "space_top": {
+      "type": "size",
+      "h": 96
+    }
+  }
+}

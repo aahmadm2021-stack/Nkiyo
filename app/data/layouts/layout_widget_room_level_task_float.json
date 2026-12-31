@@ -1,0 +1,1 @@
+{"t":"merge","id":"container_view","w":"64","h":"64","bold":false,"kids":[{"t":"RecycledImageView","cls":"com.tongdaxing.erban.libcommon.widget.image.RecycledImageView","id":"iv_lucky_bag","w":"match_parent","h":"match_parent","bold":false,"vchain":"packed","src":"assets/res/ic_room_level_task_float.webp","c":{"tt":"parent","bb":"parent","ss":"parent","ee":"parent"}}]}

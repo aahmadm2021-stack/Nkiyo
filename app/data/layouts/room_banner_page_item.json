@@ -1,0 +1,1 @@
+{"t":"LinearLayout","w":"match_parent","h":"match_parent","bold":false,"orient":"vertical","kids":[{"t":"RecycledImageView","cls":"com.tongdaxing.erban.libcommon.widget.image.RecycledImageView","id":"iv_banner_view","w":"match_parent","h":"match_parent","bold":false}]}

@@ -1,0 +1,1 @@
+{"t":"LinearLayout","id":"messageActivityBottomLayout","w":"match_parent","h":"wrap_content","bold":false,"orient":"vertical","kids":[{"t":"include","bold":false},{"t":"EmoticonPickerView","cls":"com.netease.nim.uikit.session.emoji.EmoticonPickerView","id":"emoticon_picker_view","w":"wrap_content","h":"wrap_content","bold":false,"vis":"gone"}]}

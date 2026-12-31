@@ -1,0 +1,1 @@
+{"t":"LinearLayout","w":"match_parent","h":"match_parent","bold":false,"gravity":"center","orient":"vertical","bg":"rgba(0,0,0,1.000)","kids":[{"t":"MultiTouchZoomableImageView","cls":"com.netease.nim.uikit.common.ui.imageview.MultiTouchZoomableImageView","id":"imageView","w":"wrap_content","h":"wrap_content","bold":false,"lgravity":"center"}]}

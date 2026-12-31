@@ -1,0 +1,1 @@
+{"t":"RelativeLayout","w":"match_parent","h":"match_parent","bold":false,"kids":[{"t":"TextView","id":"text_view_scale","text":"100%","bold":false},{"t":"HorizontalProgressWheelView","cls":"com.yalantis.ucrop.view.widget.HorizontalProgressWheelView","id":"scale_scroll_wheel","w":"match_parent","h":"match_parent","bold":false,"c":{"tb":"text_view_scale"}}]}

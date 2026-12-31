@@ -1,0 +1,1 @@
+{"t":"RelativeLayout","w":"match_parent","h":"match_parent","bold":false,"kids":[{"t":"CropImageView","cls":"com.soundcloud.android.crop.CropImageView","id":"crop_image","w":"match_parent","h":"match_parent","bold":false,"bg":null,"c":{"tt":"parent","bt":"done_cancel_bar"}},{"t":"include","id":"done_cancel_bar","w":"match_parent","h":"50","bold":false,"c":{"bb":"parent"}}]}

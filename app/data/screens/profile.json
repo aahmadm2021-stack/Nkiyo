@@ -1,0 +1,23 @@
+{
+ "layout": "activity_user_info",
+ "api": "user",
+ "bind": {
+  "tv_nick": { "text": "user.nick" },
+  "tv_signature": { "text": "user.signature" },
+  "tv_follow_number": { "text": "user.following" },
+  "tv_fans_number": { "text": "user.followers" },
+  "tv_visitor_number": { "text": "user.friends" }
+ },
+ "widgets": {
+  "banner": { "type": "banner", "src": "user.bannerBg" },
+  "tv_ids": { "type": "prettyId", "id": "user.erbanNo", "level": "user.prettyLevel" },
+  "iv_avatar": { "type": "avatar", "src": "user.avatar", "ring": true },
+  "iv_country": { "type": "flag", "src": "user.country.flagUrl" },
+  "iv_gender": { "type": "sexBadge", "sex": "user.sex", "age": "user.age" }
+ },
+ "actions": {
+  "card_chat": [{ "type": "go", "to": "messages" }],
+  "card_follow": [{ "type": "toast", "text": "تمت المتابعة" }],
+  "copy_id": [{ "type": "toast", "text": "تم نسخ المعرّف" }]
+ }
+}

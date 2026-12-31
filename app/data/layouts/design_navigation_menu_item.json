@@ -1,0 +1,1 @@
+{"t":"merge","bold":false,"kids":[{"t":"CheckedTextView","id":"design_menu_item_text","w":"0","h":"match_parent","bold":false,"gravity":"start|center_vertical","weight":"1","lines":"1"},{"t":"ViewStub","id":"design_menu_item_action_area_stub","w":"wrap_content","h":"match_parent","bold":false}]}

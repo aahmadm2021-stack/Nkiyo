@@ -1,0 +1,56 @@
+# `item_user_info_head.xml`
+
+> شجرة العرض كما هي في الحزمة (نصوص عربية من `values-ar`، مقاسات `dp`، ألوان `@color` محلولة).
+
+- ConstraintLayout w=match_parent h=wrap_content
+  - com.kiyo.mobile.ui.me.user.widget.BannerView @banner w=match_parent h=0dp
+  - com.kiyo.mobile.ui.me.user.widget.UserLiveView @track_live w=wrap_content h=26dp me=23dp vis=gone
+  - com.juxiao.androidx.widget.DrawableTextView @home_live "بيت" w=67dp h=26dp size=14dp color=#FFFFFFFF me=23dp mt=23dp gravity=center
+  - androidx.legacy.widget.Space @space w=0dp h=0dp mb=20dp
+  - com.juxiao.androidx.widget.DrawableTextView @dt_content w=match_parent h=0dp
+  - RtlImageView @dress_up_bg w=0dp h=0dp vis=gone
+  - View @blank w=match_parent h=0dp
+  - RecycledImageView @dress_up_border w=0dp h=0dp
+  - com.opensource.svgaplayer.SVGAImageView @dress_up_border_svga w=0dp h=0dp
+  - androidx.legacy.widget.Space @iv_level_space w=0dp h=0dp ms=10dp mt=75dp
+  - WearPreviewView @iv_avatar w=106dp h=106dp ms=15dp
+  - com.tongdaxing.erban.libcommon.widget.NickNameView @tv_nick w=0dp h=wrap_content size=22dp color=#FF333333 ms=16dp mt=4dp
+  - AppCompatImageView @iv_agent_flag w=26dp h=26dp src=#ic_user_agent_flag ms=8dp vis=gone
+  - AppCompatImageView @iv_agency_flag w=26dp h=26dp src=#ic_user_guild_manager_flag ms=8dp vis=gone
+  - RecycledImageView @iv_noble_frame_shadow w=149dp h=85dp mt=54dp
+  - com.opensource.svgaplayer.SVGAImageView @iv_noble_frame w=106dp h=106dp me=16dp mt=6dp vis=gone
+  - PrettyIDView @tv_ids w=0dp h=wrap_content size=14dp color=#FFFFFFFF ms=16dp mt=12dp pt=0dp pb=0dp gravity=center
+  - ImageView @copy_id w=wrap_content h=wrap_content src=#ic_id_copy ms=7dp
+  - RecordVoiceBarView @voice_bar w=wrap_content h=wrap_content vis=gone
+  - LinearLayout @ll_base_info w=match_parent h=wrap_content mt=13dp gravity=center_vertical orientation=horizontal
+    - RecycledImageView @iv_country w=26dp h=18dp me=8dp
+    - UserSexView @iv_gender w=39dp h=18dp me=8dp
+    - com.kiyo.mobile.ui.me.user.widget.LevelLabelsView @level_view w=wrap_content h=wrap_content me=8dp
+    - AppCompatImageView @iv_broadcast_flag w=20dp h=20dp src=#ic_user_anchor_flag me=8dp vis=gone
+    - HorizontalScrollView w=0dp h=26dp
+      - RelativeLayout w=match_parent h=26dp
+        - com.kiyo.mobile.ui.me.user.widget.WearBadgeView @rv_wear_badges w=match_parent h=match_parent vis=gone
+  - RecycledImageView @ic_label_game w=73dp h=26dp ms=10dp mt=13dp vis=gone
+  - com.opensource.svgaplayer.SVGAImageView @ic_label_agent w=73dp h=26dp ms=10dp mt=13dp vis=gone
+  - com.opensource.svgaplayer.SVGAImageView @ic_label_agency w=73dp h=26dp ms=10dp mt=13dp vis=gone
+  - com.opensource.svgaplayer.SVGAImageView @ic_label_broadcast w=73dp h=26dp ms=10dp mt=13dp vis=gone
+  - Barrier @b_label w=wrap_content h=wrap_content
+  - AppCompatTextView @tv_signature w=0dp h=wrap_content size=13dp color=#FF8C8C8C mt=18dp
+  - LinearLayout @gp_follow w=0dp h=wrap_content ms=16dp mt=20dp pl=10dp pr=10dp orientation=vertical
+    - TextView @tv_follow_number "0" w=match_parent h=match_parent size=20dp color=#FF333333 gravity=center
+    - TextView @tv_follow_title "متابعون" w=match_parent h=match_parent size=12dp color=#FFB3B3B3 gravity=center
+  - LinearLayout @gp_fans w=0dp h=wrap_content pl=10dp pr=10dp orientation=vertical
+    - TextView @tv_fans_number "0" w=match_parent h=match_parent size=20dp color=#FF333333 gravity=center
+    - TextView @tv_fans_title "مشجعون" w=match_parent h=match_parent size=12dp color=#FFB3B3B3 gravity=center
+  - LinearLayout @gp_visitor w=0dp h=wrap_content me=16dp pl=10dp pr=10dp orientation=vertical
+    - TextView @tv_visitor_number "0" w=match_parent h=match_parent size=20dp color=#FF333333 gravity=center
+    - TextView @tv_visitor_title "زائر" w=match_parent h=match_parent size=12dp color=#FFB3B3B3 gravity=center
+  - com.juxiao.androidx.widget.DrawableTextView @visitor_new "new" w=wrap_content h=15dp size=10dp color=#FFFFFFFF pl=6dp pr=6dp vis=gone
+  - com.kiyo.mobile.ui.me.user.widget.UserInfoGuildView @view_guild w=match_parent h=74dp mt=20dp vis=gone
+  - com.kiyo.mobile.ui.me.user.widget.CoupleDetailView @couple_view w=match_parent h=wrap_content mt=10dp vis=visible
+  - AppCompatTextView @tv_supporter_title "داعم" w=wrap_content h=wrap_content size=16dp color=#FF333333 ms=16dp mt=21dp
+  - AppCompatImageView @iv_supporter_next w=wrap_content h=wrap_content src=#bitmap_ic_user_info_next pl=15dp pt=8dp pr=15dp pb=8dp vis=visible
+  - AppCompatTextView @tv_supporter_wall_content_empty "لا أحد في القائمة حتى الآن" w=match_parent h=wrap_content size=13sp color=#FFA8A8A8 mt=8dp vis=visible
+  - com.kiyo.mobile.ui.me.user.widget.SupporterRankView @supporter_rank_view w=match_parent h=wrap_content mt=15dp vis=gone
+  - Barrier @b_supporter w=wrap_content h=wrap_content
+  - com.opensource.svgaplayer.SVGAImageView @ic_loading w=50dp h=50dp bg=#shape_20_black_r_12 vis=gone

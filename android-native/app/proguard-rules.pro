@@ -1,0 +1,5 @@
+-keep class com.kiyo.mobile.data.model.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
+-dontwarn okhttp3.**
+-dontwarn okio.**

@@ -1,0 +1,1 @@
+{"t":"FrameLayout","w":"match_parent","h":"match_parent","bold":false,"kids":[{"t":"LinearLayout","id":"indicator_container","w":"match_parent","h":"match_parent","bold":false,"orient":"horizontal"},{"t":"LinearLayout","id":"title_container","w":"match_parent","h":"match_parent","bold":false,"orient":"horizontal"}]}

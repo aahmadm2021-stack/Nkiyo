@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
+    <title>Kiyo Live</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/other.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="topBtns flex ac js">
+            <img class="logo" src="images/logo.png" alt="">
+            <div class="rightBtns flex js jc">
+                <img class="privacy" src="images/btn_privacy.png" alt="">
+                <img class="about" src="images/btn_about.png" alt="">
+            </div>
+        </div>
+        <img src="images/4.png" alt="" class="header">
+        <div class="word">
+            Copyright © 2023 APP Kiyo Live LTD. All Rights Reserved.
+        </div>
+    </div>
+</body>
+<script>
+    document.querySelector(".privacy").addEventListener("click", function () {
+        location.href = "./privacy.html"
+    })
+    document.querySelector(".logo").addEventListener("click", function () {
+        location.href = "./index.html"
+    })
+</script>
+
+</html>

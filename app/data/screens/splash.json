@@ -1,0 +1,22 @@
+{
+  "layout": "activity_main_splash",
+  "api": "homeBasic",
+  "bind": {
+    "iv_activity": {
+      "vis": "$1",
+      "src": "$assets/res/launch_login_logo_title.webp"
+    },
+    "tv_skip": {
+      "vis": "$1",
+      "text": "splash.skip"
+    }
+  },
+  "actions": {
+    "tv_skip": [
+      {
+        "type": "go",
+        "to": "home"
+      }
+    ]
+  }
+}

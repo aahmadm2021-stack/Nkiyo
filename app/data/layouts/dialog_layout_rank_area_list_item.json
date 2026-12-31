@@ -1,0 +1,1 @@
+{"t":"FrameLayout","w":"140","h":"45","bold":false,"kids":[{"t":"AppCompatTextView","id":"tv_area_name","w":"140","h":"44","pl":"16","pr":"16","ph":"16","color":"rgba(85,85,85,0.502)","bold":false,"gravity":"center_vertical"},{"t":"View","id":"view_divider","w":"match_parent","h":"0.5","bold":false,"lgravity":"bottom","vis":"gone","bg":"rgba(85,85,85,0.102)"}]}

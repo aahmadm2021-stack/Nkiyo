@@ -1,0 +1,1 @@
+{"t":"FrameLayout","w":"match_parent","h":"42","bold":false,"bg":"rgba(255,255,255,1.000)","kids":[{"t":"TextView","id":"tv_time","w":"match_parent","h":"42","pl":"20","pt":"10","pr":"20","pb":"10","ph":"20","pv":"10","color":"rgba(169,176,184,1.000)","bold":false,"gravity":"bottom"}]}

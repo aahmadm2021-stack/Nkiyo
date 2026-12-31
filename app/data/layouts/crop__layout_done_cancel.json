@@ -1,0 +1,1 @@
+{"t":"LinearLayout","bold":false,"kids":[{"t":"FrameLayout","id":"btn_cancel","bold":false,"kids":[{"t":"TextView","bold":false}]},{"t":"FrameLayout","id":"btn_done","bold":false,"kids":[{"t":"TextView","bold":false}]}]}

@@ -1,0 +1,14 @@
+{
+  "layout": "activity_login_main",
+  "api": "homeBasic",
+  "bind": {
+    "tv_contact_us": { "text": "login.contact" },
+    "tv_agreement_start": { "text": "login.agreement" }
+  },
+  "actions": {
+    "iv_login_google": [{ "type": "go", "to": "home" }],
+    "iv_login_facebook": [{ "type": "go", "to": "home" }],
+    "iv_login_phone": [{ "type": "go", "to": "home" }],
+    "tv_contact_us": [{ "type": "toast", "text": "خدمة العملاء" }]
+  }
+}

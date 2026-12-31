@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="kiyo_primary">#7C4DFF</color>
+    <color name="kiyo_primary_dark">#5B2EE0</color>
+    <color name="kiyo_accent">#FF4D8D</color>
+    <color name="kiyo_gold">#FFC53D</color>
+    <color name="kiyo_bg">#12101A</color>
+    <color name="kiyo_surface">#1D1A29</color>
+    <color name="kiyo_surface_2">#272338</color>
+    <color name="kiyo_text">#FFFFFF</color>
+    <color name="kiyo_text_dim">#A9A4BF</color>
+    <color name="kiyo_online">#3DDC84</color>
+    <color name="kiyo_divider">#2E2940</color>
+</resources>

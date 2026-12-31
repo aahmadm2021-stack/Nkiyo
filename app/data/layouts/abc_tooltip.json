@@ -1,0 +1,1 @@
+{"t":"LinearLayout","w":"wrap_content","h":"wrap_content","bold":false,"orient":"vertical","kids":[{"t":"TextView","id":"message","w":"wrap_content","h":"wrap_content","m":"8","pl":"16","pt":"6.5","pr":"16","pb":"6.5","ps":"16","pe":"16","color":"?attr/tooltipForegroundColor","bold":false,"lines":"3","bg":"?attr/tooltipFrameBackground"}]}

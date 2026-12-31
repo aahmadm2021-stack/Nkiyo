@@ -1,0 +1,1 @@
+{"t":"SwipeRefreshLayout","id":"srl_base_refresh","w":"match_parent","h":"match_parent","bold":false,"kids":[{"t":"RecyclerView","id":"rv_base_list","w":"match_parent","h":"match_parent","mt":"40","bold":false,"orient":"vertical"}]}

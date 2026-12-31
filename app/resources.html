@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>موارد الخادم — Kiyo</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#14121a;color:#eee;font-family:'Noto Naskh Arabic','Segoe UI',Roboto,sans-serif}
+  header{position:sticky;top:0;z-index:5;background:#1b1824;padding:12px 16px;display:flex;gap:10px;
+         align-items:center;flex-wrap:wrap;border-bottom:1px solid #2b2637}
+  h1{font-size:16px;margin:0;color:#FED700}
+  input{background:#241f31;border:1px solid #3a3348;color:#fff;padding:8px 12px;border-radius:10px;
+        font:inherit;min-width:200px}
+  .chip{background:#241f31;border:1px solid #3a3348;color:#cfc7e0;padding:5px 10px;border-radius:999px;
+        cursor:pointer;font-size:12px}
+  .chip.on{background:#FED700;color:#191420;border-color:#FED700;font-weight:700}
+  .count{margin-inline-start:auto;font-size:12px;color:#9a92ad}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;padding:16px}
+  .card{background:#1b1824;border:1px solid #2b2637;border-radius:14px;overflow:hidden}
+  .thumb{height:150px;display:flex;align-items:center;justify-content:center;background:#241f31;
+         position:relative}
+  .thumb img{max-width:100%;max-height:100%;object-fit:contain}
+  .thumb .tag{position:absolute;top:6px;inset-inline-start:6px;background:#FED700;color:#191420;
+              font-size:10px;font-weight:700;padding:2px 6px;border-radius:6px}
+  .meta{padding:7px 9px;font-size:11px;color:#b9b1cc;direction:ltr;text-align:left}
+  .meta b{color:#fff;font-weight:600;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .meta span{color:#7f7793}
+  .empty{padding:40px;text-align:center;color:#7f7793}
+</style>
+</head>
+<body>
+<header>
+  <h1>موارد الخادم (81)</h1>
+  <input id="q" placeholder="بحث بالاسم…" autocomplete="off">
+  <div id="chips" style="display:flex;gap:6px;flex-wrap:wrap">
+    <button class="chip on" data-f="all">الكل</button>
+    <button class="chip" data-f="1">صور</button>
+    <button class="chip" data-f="4">رسوم متحركة</button>
+  </div>
+  <span class="count" id="count"></span>
+</header>
+<div class="grid" id="grid"></div>
+
+<script src="js/vendor/svga.min.js"></script>
+<script type="module">
+import { playSVGA } from './js/svga.js';
+
+const grid = document.getElementById('grid');
+const q = document.getElementById('q');
+const countEl = document.getElementById('count');
+let items = [], filter = 'all';
+
+const fmt = (n) => (n / 1024 < 1024 ? (n / 1024).toFixed(0) + ' ك.ب' : (n / 1048576).toFixed(1) + ' م.ب');
+
+function card(it) {
+  const el = document.createElement('div');
+  el.className = 'card';
+  const thumb = document.createElement('div');
+  thumb.className = 'thumb';
+  if (it.type === 4) {
+    const tag = document.createElement('span');
+    tag.className = 'tag';
+    tag.textContent = 'SVGA';
+    thumb.appendChild(tag);
+    const play = document.createElement('button');
+    play.className = 'chip';
+    play.textContent = 'تشغيل';
+    play.onclick = () => { play.remove(); playSVGA(thumb, it.file, { loop: 0 }); };
+    thumb.appendChild(play);
+  } else {
+    const img = document.createElement('img');
+    img.loading = 'lazy';
+    img.src = it.file;
+    img.alt = it.resourceId;
+    thumb.appendChild(img);
+  }
+  const meta = document.createElement('div');
+  meta.className = 'meta';
+  meta.innerHTML = '<b>' + it.resourceId + '</b><span>' + it.format + ' · ' + fmt(it.size) + '</span>';
+  el.append(thumb, meta);
+  return el;
+}
+
+function render() {
+  const term = q.value.trim().toLowerCase();
+  const list = items.filter(it => (filter === 'all' || String(it.type) === filter)
+    && (!term || it.resourceId.toLowerCase().includes(term) || (it.name || '').includes(term)));
+  grid.textContent = '';
+  if (!list.length) {
+    const e = document.createElement('div');
+    e.className = 'empty';
+    e.textContent = 'لا نتائج';
+    grid.appendChild(e);
+  }
+  list.forEach(it => grid.appendChild(card(it)));
+  countEl.textContent = list.length + ' من ' + items.length;
+}
+
+document.getElementById('chips').addEventListener('click', (e) => {
+  const b = e.target.closest('.chip');
+  if (!b) return;
+  document.querySelectorAll('#chips .chip').forEach(c => c.classList.toggle('on', c === b));
+  filter = b.dataset.f;
+  render();
+});
+q.addEventListener('input', render);
+
+const res = await fetch('assets/remote/index.json');
+items = await res.json();
+render();
+
+const hash = decodeURIComponent(location.hash.replace('#svga=', ''));
+if (hash) {
+  filter = '4';
+  document.querySelectorAll('#chips .chip').forEach(c => c.classList.toggle('on', c.dataset.f === '4'));
+  render();
+  const card = [...grid.querySelectorAll('.card')].find(c => c.querySelector('b')?.textContent === hash);
+  card?.querySelector('.chip')?.click();
+}
+</script>
+</body>
+</html>

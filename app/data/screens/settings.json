@@ -1,0 +1,14 @@
+{
+  "layout": "activity_settings",
+  "api": "settings",
+  "bind": {
+    "tv_language": { "text": "languageLabel" },
+    "version_tv": { "text": "version" }
+  },
+  "actions": {
+    "logout_tv": [{ "type": "go", "to": "login" }],
+    "about_me_ll": [{ "type": "go", "to": "x", "arg": "activity_about" }],
+    "user_agreement_ll": [{ "type": "toast", "text": "اتفاقية المستخدم" }],
+    "clear_cache_ll": [{ "type": "toast", "text": "تم مسح الكاش" }]
+  }
+}

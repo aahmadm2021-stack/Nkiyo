@@ -1,0 +1,1 @@
+{"t":"RelativeLayout","w":"match_parent","h":"60","bold":false,"kids":[{"t":"TextView","id":"tv_label","w":"wrap_content","h":"wrap_content","pl":"14","pt":"4","pb":"4","size":"18","color":"rgba(37,37,37,1.000)","bold":false,"c":{"tt":"parent","bb":"parent"}}]}

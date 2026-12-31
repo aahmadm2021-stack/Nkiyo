@@ -1,0 +1,1 @@
+{"t":"ConstraintLayout","id":"main","w":"match_parent","h":"match_parent","bold":false,"bg":"transparent","kids":[{"t":"GiftPagerSelector","cls":"com.kiyo.mobile.room.gift.widget.GiftPagerSelector","id":"giftSelector","w":"match_parent","h":"match_parent","bold":false}]}

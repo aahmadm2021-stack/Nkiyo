@@ -1,0 +1,30 @@
+{
+  "layout": "layout_base_list",
+  "api": "homeBasic",
+  "repeat": {
+    "rv_base_list": {
+      "layout": "layout_widget_home_item",
+      "from": "tabRooms",
+      "map": {
+        "tv_user_nick": {
+          "text": "nick"
+        },
+        "tv_user_title": {
+          "text": "title"
+        }
+      },
+      "grid": 2,
+      "widgets": {
+        "avatar_bg": {
+          "type": "homeItem",
+          "cover": "cover",
+          "roomType": "type",
+          "online": "onlineNum",
+          "flag": "country.code",
+          "pk": "isPkRunning"
+        }
+      }
+    }
+  },
+  "widgets": {}
+}

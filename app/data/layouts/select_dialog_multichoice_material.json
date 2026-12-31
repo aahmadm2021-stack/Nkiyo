@@ -1,0 +1,1 @@
+{"t":"CheckedTextView","id":"@android:id/text1","w":"match_parent","h":"wrap_content","pl":"20","pr":"?attr/dialogPreferredPadding","ps":"20","pe":"?attr/dialogPreferredPadding","color":"?attr/textColorAlertDialogListItem","bold":false,"gravity":"center_vertical","minh":"40"}

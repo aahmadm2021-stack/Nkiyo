@@ -1,0 +1,1 @@
+{"t":"LinearLayout","id":"loading","w":"wrap_content","h":"wrap_content","p":"10","bold":false,"orient":"vertical","bg":{"background":"rgba(51,51,51,0.659)","borderRadius":"5px"},"kids":[{"t":"ProgressBar","w":"25","h":"25","bold":false,"lgravity":"center_horizontal"}]}

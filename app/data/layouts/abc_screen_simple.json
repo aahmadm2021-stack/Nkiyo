@@ -1,0 +1,1 @@
+{"t":"FitWindowsLinearLayout","id":"action_bar_root","w":"match_parent","h":"match_parent","bold":false,"orient":"vertical","kids":[{"t":"ViewStubCompat","id":"action_mode_bar_stub","w":"match_parent","h":"wrap_content","bold":false},{"t":"include","bold":false}]}

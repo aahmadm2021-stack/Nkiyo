@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
+    <title>Kiyo Live</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="headerBlock">
+            <img src="images/logo.png" alt="" class="logo">
+            <img class="header" src="images/1.png" alt="">
+            <img src="images/btn_google.png" alt="" class="btn_google">
+            <div class="topBtns flex ac jc">
+                <img class="privacy" src="images/btn_privacy.png" alt="">
+                <img class="about" src="images/btn_about.png" alt="">
+            </div>
+        </div>
+        <img class="header" src="images/2.png" alt="">
+
+        <div class="headerBlock">
+            <img class="header" src="images/3.png" alt="">
+            <div class="word1">
+                Company：广州时间互动网络有限公司
+            </div>
+            <div class="word">
+                Copyright © 2023 APP Kiyo Live LTD. All Rights Reserved.
+            </div>
+        </div>
+    </div>
+</body>
+
+<script>
+    document.querySelector(".about").addEventListener("click", function () {
+        location.href = "./about.html"
+    })
+    document.querySelector(".privacy").addEventListener("click", function () {
+        location.href = "./privacy.html"
+    })
+    document.querySelector(".btn_google").addEventListener("click", function () {
+        location.href = "https://res.kiyolive.com/V_1711593590415.apk"
+    })
+</script>
+
+</html>

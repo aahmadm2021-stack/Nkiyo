@@ -1,0 +1,79 @@
+{
+  "layout": "fragment_me_main",
+  "api": "me",
+  "bind": {
+    "tv_nick_name": {
+      "text": "user.nick"
+    },
+    "tv_id": {
+      "text": "user.erbanNo"
+    },
+    "tv_friends_num": {
+      "text": "user.friends"
+    },
+    "tv_attentions_num": {
+      "text": "user.attentions"
+    },
+    "tv_fans_num": {
+      "text": "user.fans"
+    },
+    "tv_wallet": {
+      "text": "walletLabel"
+    }
+  },
+  "actions": {
+    "bg_wallet": [
+      {
+        "type": "go",
+        "to": "wallet"
+      }
+    ],
+    "iv_avatar": [
+      {
+        "type": "go",
+        "to": "profile",
+        "arg": "user.uid"
+      }
+    ]
+  },
+  "repeat": {
+    "rv_list_1": {
+      "layout": "item_mine_one",
+      "from": "menu.one",
+      "map": {
+        "iv_mine_icon": {
+          "src": "icon"
+        },
+        "tv_mine_title": {
+          "text": "title"
+        }
+      },
+      "grid": 4
+    },
+    "rv_list_2": {
+      "layout": "item_mine_two",
+      "from": "menu.two",
+      "map": {
+        "iv_mine_icon": {
+          "src": "icon"
+        },
+        "tv_mine_title": {
+          "text": "title"
+        }
+      },
+      "grid": 4
+    }
+  },
+  "widgets": {
+    "tv_id": {
+      "type": "prettyId",
+      "id": "user.erbanNo",
+      "level": "user.noLevel",
+      "hasLevel": "user.hasPrettyErbanNo"
+    },
+    "iv_avatar": {
+      "type": "avatar",
+      "src": "user.avatar"
+    }
+  }
+}

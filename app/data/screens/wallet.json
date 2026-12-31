@@ -1,0 +1,34 @@
+{
+ "layout": "activity_wallet_normal",
+ "api": "purse",
+ "bind": {
+  "tv_diamond_count": {
+   "text": "diamond"
+  },
+  "tv_recharge_tip": {
+   "text": "tip"
+  },
+  "tv_diamond_title": {
+   "text": "$الماس"
+  }
+ },
+ "actions": {
+  "tv_recharge": [
+   {
+    "type": "recharge"
+   }
+  ],
+  "tv_bill": [
+   {
+    "type": "toast",
+    "text": "سجل الفواتير"
+   }
+  ]
+ },
+ "widgets": {
+  "rv_list": {
+   "type": "rechargeGrid",
+   "items": "packages"
+  }
+ }
+}

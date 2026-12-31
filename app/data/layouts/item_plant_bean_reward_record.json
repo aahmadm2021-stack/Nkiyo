@@ -1,0 +1,1 @@
+{"t":"ConstraintLayout","w":"62","h":"wrap_content","bold":false,"kids":[{"t":"ImageView","id":"iv_pic","w":"62","h":"62","bold":false,"c":{"tt":"parent","ss":"parent","ee":"parent"}},{"t":"TextView","id":"tv_num","w":"wrap_content","h":"wrap_content","mt":"10","size":"15","color":"rgba(255,255,255,1.000)","bold":false,"c":{"tb":"iv_pic","ss":"iv_pic","ee":"iv_pic"}}]}

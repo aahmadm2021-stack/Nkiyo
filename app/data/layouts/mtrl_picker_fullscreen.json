@@ -1,0 +1,1 @@
+{"t":"LinearLayout","id":"mtrl_picker_fullscreen","w":"match_parent","h":"match_parent","bold":false,"gravity":"center_horizontal","orient":"vertical","kids":[{"t":"include","bold":false},{"t":"FragmentContainerView","id":"mtrl_calendar_frame","w":"match_parent","h":"wrap_content","pl":"12","pr":"12","ps":"12","pe":"12","bold":false}]}

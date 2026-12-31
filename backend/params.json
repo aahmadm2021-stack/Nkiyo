@@ -1,0 +1,1641 @@
+{
+ "addUserBlackList": {
+  "methods": [
+   "POST"
+  ],
+  "params": [
+   "tgUid",
+   "ticket",
+   "synRoomBlackList"
+  ]
+ },
+ "getFocusMsgSwitch": {
+  "methods": [],
+  "params": []
+ },
+ "deleteVisitedRecord": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getCheckBlacklist": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getAllFans": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getFollowListWithVip": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getFansListWithVip": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getFriendListWithVip": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getUserBlacklist": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getMyVisitorList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getVisitedList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "removeUserBlacklist": {
+  "methods": [
+   "POST"
+  ],
+  "params": [
+   "tgUid",
+   "ticket"
+  ]
+ },
+ "filterSmsState": {
+  "methods": [],
+  "params": []
+ },
+ "getCountryList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "modifyPwdByFirebaseAuth": {
+  "methods": [],
+  "params": []
+ },
+ "modifyPwdByNetEaseAuth": {
+  "methods": [],
+  "params": []
+ },
+ "getPoundCfg": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getPoundEggFreeTimes": {
+  "methods": [],
+  "params": []
+ },
+ "getPoundEggRewords": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getPoundEggRewordRecord": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getPoundEggRank": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getPlantBeanRuleList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "poundEgg": {
+  "methods": [],
+  "params": []
+ },
+ "poundEggFree": {
+  "methods": [],
+  "params": []
+ },
+ "userSmsStateUpload": {
+  "methods": [],
+  "params": []
+ },
+ "getRankAreaList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getRankingXCList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getAudioRoomContributeList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getRankingList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "sendGiftV3": {
+  "methods": [],
+  "params": []
+ },
+ "changeHeadWearState": {
+  "methods": [],
+  "params": []
+ },
+ "changeCarState": {
+  "methods": [],
+  "params": []
+ },
+ "changeBubbleState": {
+  "methods": [],
+  "params": []
+ },
+ "changeEntryEffectState": {
+  "methods": [],
+  "params": []
+ },
+ "changeInfoCardState": {
+  "methods": [],
+  "params": []
+ },
+ "changeMicWaveState": {
+  "methods": [],
+  "params": []
+ },
+ "changeThemeState": {
+  "methods": [],
+  "params": []
+ },
+ "changeFloatScreenState": {
+  "methods": [],
+  "params": []
+ },
+ "changeHomeDecorationState": {
+  "methods": [],
+  "params": []
+ },
+ "giftHeadWearGive": {
+  "methods": [],
+  "params": []
+ },
+ "giftCarGive": {
+  "methods": [],
+  "params": []
+ },
+ "giftBubbleGive": {
+  "methods": [],
+  "params": []
+ },
+ "giftEntryEffectGive": {
+  "methods": [],
+  "params": []
+ },
+ "giftInfoCardGive": {
+  "methods": [],
+  "params": []
+ },
+ "giftMicWaveGive": {
+  "methods": [],
+  "params": []
+ },
+ "giftThemeGive": {
+  "methods": [],
+  "params": []
+ },
+ "giftFloatScreenGive": {
+  "methods": [],
+  "params": []
+ },
+ "giftHomeDecorationGive": {
+  "methods": [],
+  "params": []
+ },
+ "headWearList": {
+  "methods": [],
+  "params": []
+ },
+ "carList": {
+  "methods": [],
+  "params": []
+ },
+ "bubbleList": {
+  "methods": [],
+  "params": []
+ },
+ "entryEffectList": {
+  "methods": [],
+  "params": []
+ },
+ "infoCardList": {
+  "methods": [],
+  "params": []
+ },
+ "micWaveList": {
+  "methods": [],
+  "params": []
+ },
+ "themeList": {
+  "methods": [],
+  "params": []
+ },
+ "floatScreenList": {
+  "methods": [],
+  "params": []
+ },
+ "homeDecorationList": {
+  "methods": [],
+  "params": []
+ },
+ "purseHeadWear": {
+  "methods": [],
+  "params": []
+ },
+ "purseCar": {
+  "methods": [],
+  "params": []
+ },
+ "purseBubble": {
+  "methods": [],
+  "params": []
+ },
+ "purseEntryEffect": {
+  "methods": [],
+  "params": []
+ },
+ "purseInfoCard": {
+  "methods": [],
+  "params": []
+ },
+ "purseMicWave": {
+  "methods": [],
+  "params": []
+ },
+ "purseTheme": {
+  "methods": [],
+  "params": []
+ },
+ "purseFloatScreen": {
+  "methods": [],
+  "params": []
+ },
+ "purseHomeDecoration": {
+  "methods": [],
+  "params": []
+ },
+ "checkOrder": {
+  "methods": [],
+  "params": []
+ },
+ "generateOrder": {
+  "methods": [],
+  "params": []
+ },
+ "getBillRecordMenu": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getBillsRecords": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getChargeBanner": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getFirstChargeMonthlyStatus": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getFirstChargeStatus": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getChargeList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "googleOrderStatus": {
+  "methods": [],
+  "params": []
+ },
+ "getWalletInfos": {
+  "methods": [
+   "GET"
+  ],
+  "params": [
+   "ticket"
+  ]
+ },
+ "getCountryVideoRoom": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getHomeTopInfo": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getRoomAttentionById": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getTagVideoRoom": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getVideoRoomContinents": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getHomeVideoRoom": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "roomSearch": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "clientLogQuery": {
+  "methods": [],
+  "params": []
+ },
+ "getLetterList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getPopUpBanner": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getResourceAll": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getSignInMissions": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "postSignInMission": {
+  "methods": [],
+  "params": []
+ },
+ "getNewUserWelfare": {
+  "methods": [
+   "GET"
+  ],
+  "params": [
+   "ticket"
+  ]
+ },
+ "getLotteryActivityPage": {
+  "methods": [],
+  "params": []
+ },
+ "getHomeRoomTagList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getInit": {
+  "methods": [],
+  "params": []
+ },
+ "getConfigUrl": {
+  "methods": [],
+  "params": []
+ },
+ "createRoomLuckyBag": {
+  "methods": [],
+  "params": []
+ },
+ "getRoomLuckyDetailList": {
+  "methods": [
+   "GET"
+  ],
+  "params": [
+   "roomId",
+   "pageNum",
+   "pageSize",
+   "luckyBagsId"
+  ]
+ },
+ "grabRoomLuckyBag": {
+  "methods": [],
+  "params": []
+ },
+ "initRoomLuckyBag": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "uploadLogFile": {
+  "methods": [],
+  "params": [
+   "logId"
+  ]
+ },
+ "multiContributeList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "pkContributeList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getRankList": {
+  "methods": [
+   "GET"
+  ],
+  "params": [
+   "ticket",
+   "type",
+   "datetype",
+   "rankRegion"
+  ]
+ },
+ "getInviteFollowList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getInviteAgencyList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getPkRecommendList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getSearchList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "delRoomMovie": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getRoomMovieList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getRoomMoviePlayerInfo": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "processRoomMovie": {
+  "methods": [],
+  "params": []
+ },
+ "seekRoomMovie": {
+  "methods": [],
+  "params": []
+ },
+ "uploadRoomMovie": {
+  "methods": [],
+  "params": []
+ },
+ "audioPKCancelMatching": {
+  "methods": [],
+  "params": []
+ },
+ "audioPKStartMatching": {
+  "methods": [],
+  "params": []
+ },
+ "audioPkAnswerInviteMatch": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "audioPkInviteMatch": {
+  "methods": [],
+  "params": []
+ },
+ "audioPkPickMatching": {
+  "methods": [],
+  "params": []
+ },
+ "getAudioPKRankData": {
+  "methods": [],
+  "params": []
+ },
+ "getAudioPkFriendsList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "feeRoomEnterRecord": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getPairingTime": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getClosedInfo": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getRoomMission": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getRoomMissionInfo": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getRoomMissionRank": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getRoomMissionReward": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getRoomModeCpInfo": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getRoomModelInfo": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "roomRocketReEnter": {
+  "methods": [],
+  "params": []
+ },
+ "getUserRoomRole": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getVideoChannel": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "hitGoldRain": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "officialKickAnchor": {
+  "methods": [],
+  "params": []
+ },
+ "multiVideoSwitchForegroundState": {
+  "methods": [],
+  "params": []
+ },
+ "multiVideoAgreeUpMic": {
+  "methods": [],
+  "params": []
+ },
+ "multiVideoRejectUpMic": {
+  "methods": [],
+  "params": []
+ },
+ "multiVideoApplyUpMic": {
+  "methods": [],
+  "params": []
+ },
+ "multiVideoCancelUpMic": {
+  "methods": [],
+  "params": []
+ },
+ "multiVideoGetMyMicStatus": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "checkLiveWarnState": {
+  "methods": [],
+  "params": []
+ },
+ "getlockMicroPhone": {
+  "methods": [],
+  "params": []
+ },
+ "operateMicroPhone": {
+  "methods": [],
+  "params": []
+ },
+ "postHangOutConnectMic": {
+  "methods": [],
+  "params": []
+ },
+ "pkInviteAgree": {
+  "methods": [],
+  "params": []
+ },
+ "agreeMicroApply": {
+  "methods": [],
+  "params": []
+ },
+ "pkInvite": {
+  "methods": [],
+  "params": []
+ },
+ "javaInRoom": {
+  "methods": [],
+  "params": []
+ },
+ "pkReject": {
+  "methods": [],
+  "params": []
+ },
+ "applyLianMicro": {
+  "methods": [],
+  "params": []
+ },
+ "getRoomIllegal": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "checkImages": {
+  "methods": [],
+  "params": []
+ },
+ "officialBlockAnchor": {
+  "methods": [],
+  "params": []
+ },
+ "rejectMicroApply": {
+  "methods": [],
+  "params": []
+ },
+ "cancelLianMicroApply": {
+  "methods": [],
+  "params": []
+ },
+ "retractMessage": {
+  "methods": [],
+  "params": []
+ },
+ "roomPkMatchCancel": {
+  "methods": [],
+  "params": []
+ },
+ "roomFrontCheck": {
+  "methods": [],
+  "params": []
+ },
+ "feeRoomChangeStatus": {
+  "methods": [],
+  "params": []
+ },
+ "setRoomModePlayMusic": {
+  "methods": [
+   "POST"
+  ],
+  "params": [
+   "roomId",
+   "type"
+  ]
+ },
+ "feeRoomHaveRecord": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "roomPkMatchReady": {
+  "methods": [],
+  "params": []
+ },
+ "selectRoomModel": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getBarrageSend": {
+  "methods": [],
+  "params": []
+ },
+ "reportUserUrl": {
+  "methods": [],
+  "params": []
+ },
+ "sendWholeGiftV4": {
+  "methods": [],
+  "params": [
+   "targetUids",
+   "toAll",
+   "targetUid",
+   "type"
+  ]
+ },
+ "sendGiftV4": {
+  "methods": [],
+  "params": [
+   "targetUids",
+   "toAll",
+   "targetUid",
+   "type"
+  ]
+ },
+ "dutyRocketBlast": {
+  "methods": [],
+  "params": []
+ },
+ "roomMicSetCanConnectMic": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getEnterRoomFailReport": {
+  "methods": [],
+  "params": []
+ },
+ "setRoomConnectMic": {
+  "methods": [],
+  "params": []
+ },
+ "startPairing": {
+  "methods": [],
+  "params": []
+ },
+ "getRedBagDialogType": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "roomPkMatchStart": {
+  "methods": [],
+  "params": []
+ },
+ "audioPkInitRoomPkData": {
+  "methods": [],
+  "params": []
+ },
+ "roomPkInitiativeStop": {
+  "methods": [],
+  "params": []
+ },
+ "getBirthdayProgress": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "stopPairing": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "updateRoomInfo": {
+  "methods": [],
+  "params": []
+ },
+ "getFreeBarrages": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "officialWarn": {
+  "methods": [],
+  "params": []
+ },
+ "getLianMicroStatus": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getLiveRoomFinish": {
+  "methods": [],
+  "params": []
+ },
+ "getMicApplyList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getMultiConnectMicroApplyList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "feeRoomGifts": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getCustomInfo": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getRoomBackList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "uploadCustom": {
+  "methods": [],
+  "params": []
+ },
+ "getGameSeasonInfo": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getGoldRainInfo": {
+  "methods": [
+   "GET"
+  ],
+  "params": [
+   "ticket"
+  ]
+ },
+ "getBirthdayUnlockGift": {
+  "methods": [
+   "GET"
+  ],
+  "params": [
+   "ticket",
+   "roomId"
+  ]
+ },
+ "getGiftInHallOfFame": {
+  "methods": [
+   "GET"
+  ],
+  "params": [
+   "ticket"
+  ]
+ },
+ "getUserExperInfo": {
+  "methods": [
+   "GET"
+  ],
+  "params": [
+   "ticket"
+  ]
+ },
+ "upLoadExceptionUser": {
+  "methods": [],
+  "params": []
+ },
+ "getUserBindAccountStatus": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getWatchHistoryList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getWearMedals": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "isPhones": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "isReceiveBindPhoneReward": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "officialResetInfo": {
+  "methods": [],
+  "params": []
+ },
+ "praise": {
+  "methods": [
+   "POST"
+  ],
+  "params": [
+   "ticket",
+   "type",
+   "likedUid"
+  ]
+ },
+ "giftWall": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "postGiftWallHide": {
+  "methods": [],
+  "params": []
+ },
+ "requestMedalWear": {
+  "methods": [],
+  "params": []
+ },
+ "userMsgRestrict": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "thirdBind": {
+  "methods": [],
+  "params": []
+ },
+ "topCouple": {
+  "methods": [],
+  "params": []
+ },
+ "updateCurrentLanguage": {
+  "methods": [
+   "POST"
+  ],
+  "params": [
+   "ticket",
+   "updateLanguage"
+  ]
+ },
+ "userSetPwdByFirebaseAuth": {
+  "methods": [],
+  "params": []
+ },
+ "userSetPwdByNetEaseAuth": {
+  "methods": [],
+  "params": []
+ },
+ "binderPhoneByFirebaseAuth": {
+  "methods": [],
+  "params": []
+ },
+ "binderPhoneByNetEaseAuth": {
+  "methods": [],
+  "params": []
+ },
+ "officialBlockUser": {
+  "methods": [],
+  "params": []
+ },
+ "officialBlockPublicChat": {
+  "methods": [],
+  "params": []
+ },
+ "officialBlockUpMic": {
+  "methods": [],
+  "params": []
+ },
+ "getGoogleTranslate": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getLaborCenterAnchorInfo": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getLaborCenterInfo": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "checkPwdV2": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "checkUserInRoom": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "clearWatchHistoryList": {
+  "methods": [],
+  "params": []
+ },
+ "commitFeedback": {
+  "methods": [],
+  "params": []
+ },
+ "deleteCouple": {
+  "methods": [],
+  "params": []
+ },
+ "doAuthVerifyCode": {
+  "methods": [],
+  "params": []
+ },
+ "getCoupleGift": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "fetchMyCoupleList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getHeadwearListAll": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getGiftCarListAll": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getHaveMedalList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getLaborUnionCount": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getMedalDetail": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getMedalList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getSupporterList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "invitationCodeCheck": {
+  "methods": [],
+  "params": []
+ },
+ "getBonusLists": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getInvitationLists": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getRechargeShareInfo": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getShareRedPacket": {
+  "methods": [
+   "POST"
+  ],
+  "params": [
+   "shareType",
+   "sharePageId",
+   "token",
+   "targetUid"
+  ]
+ },
+ "isLike": {
+  "methods": [
+   "GET"
+  ],
+  "params": [
+   "ticket",
+   "isLikeUid"
+  ]
+ },
+ "getActivityBanner": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getActivityBannerMerge": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getGiftBroadCastList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getGiftBroadCastPersonalRecord": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "checkUpdate": {
+  "methods": [],
+  "params": []
+ },
+ "getSensitiveWord": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "replacePhoto": {
+  "methods": [
+   "POST"
+  ],
+  "params": [
+   "ticket",
+   "pid",
+   "photoStr"
+  ]
+ },
+ "addPhoto": {
+  "methods": [
+   "POST"
+  ],
+  "params": [
+   "ticket",
+   "photoStr"
+  ]
+ },
+ "deletePhoto": {
+  "methods": [
+   "POST"
+  ],
+  "params": [
+   "ticket",
+   "pid"
+  ]
+ },
+ "updateUserInfo": {
+  "methods": [],
+  "params": [
+   "voiceUrl"
+  ]
+ },
+ "getUserInfo": {
+  "methods": [
+   "GET"
+  ],
+  "params": [
+   "queryUid",
+   "ticket"
+  ]
+ },
+ "getUserInfoWithVisit": {
+  "methods": [],
+  "params": []
+ },
+ "sortPhoto": {
+  "methods": [
+   "POST"
+  ],
+  "params": [
+   "ticket",
+   "pids"
+  ]
+ },
+ "getBannedType": {
+  "methods": [],
+  "params": []
+ },
+ "getVipGrade": {
+  "methods": [
+   "GET"
+  ],
+  "params": [
+   "ticket",
+   "scenes"
+  ]
+ },
+ "vipPurse": {
+  "methods": [
+   "POST"
+  ],
+  "params": [
+   "ticket",
+   "vipGrade",
+   "vipDay"
+  ]
+ },
+ "getFirstChargeInfo": {
+  "methods": [
+   "GET"
+  ],
+  "params": [
+   "ticket"
+  ]
+ },
+ "getQiNiuRequestToken": {
+  "methods": [
+   "GET"
+  ],
+  "params": [
+   "ticket"
+  ]
+ },
+ "getAccLogoutUrl": {
+  "methods": [
+   "POST"
+  ],
+  "params": []
+ },
+ "getConfigureAfterLoginUrl": {
+  "methods": [
+   "GET"
+  ],
+  "params": [
+   "ticket"
+  ]
+ },
+ "getLoginResourceUrl": {
+  "methods": [
+   "POST"
+  ],
+  "params": [
+   "phone",
+   "client_id",
+   "username",
+   "password",
+   "grant_type",
+   "client_secret"
+  ]
+ },
+ "getAccPhoneLoginByFirebaseAuth": {
+  "methods": [
+   "POST"
+  ],
+  "params": [
+   "phone",
+   "smsCode",
+   "authUserId",
+   "idToken"
+  ]
+ },
+ "getAccPhoneLoginByDebugTestAuth": {
+  "methods": [
+   "POST"
+  ],
+  "params": [
+   "phone",
+   "smsCode",
+   "authUserId",
+   "idToken"
+  ]
+ },
+ "getAccPhoneLoginUrl": {
+  "methods": [
+   "POST"
+  ],
+  "params": [
+   "phone",
+   "smsCode"
+  ]
+ },
+ "getAuthTicket": {
+  "methods": [
+   "GET"
+  ],
+  "params": [
+   "issue_type"
+  ]
+ },
+ "thirdLogin": {
+  "methods": [
+   "POST"
+  ],
+  "params": [
+   "type",
+   "unionid"
+  ]
+ },
+ "userRoomOut": {
+  "methods": [
+   "POST"
+  ],
+  "params": [
+   "ticket"
+  ]
+ },
+ "getGiftList": {
+  "methods": [],
+  "params": [
+   "giftScreen"
+  ]
+ },
+ "getPackageGiftList": {
+  "methods": [
+   "GET"
+  ],
+  "params": [
+   "ticket"
+  ]
+ },
+ "addTurntable": {
+  "methods": [],
+  "params": []
+ },
+ "closeTurntable": {
+  "methods": [],
+  "params": []
+ },
+ "getTurntableInfo": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "getTurntableInit": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "joinTurntable": {
+  "methods": [],
+  "params": []
+ },
+ "startTurntable": {
+  "methods": [],
+  "params": []
+ },
+ "updateByAdimin": {
+  "methods": [],
+  "params": []
+ },
+ "fetchRoomBlackList": {
+  "methods": [],
+  "params": []
+ },
+ "fetchRoomManagers": {
+  "methods": [],
+  "params": []
+ },
+ "fetchRoomMembers": {
+  "methods": [],
+  "params": []
+ },
+ "fetchRoomMembersWithVip": {
+  "methods": [],
+  "params": []
+ },
+ "inviteUpMicroNotifyUser": {
+  "methods": [],
+  "params": []
+ },
+ "purchaseRoomModel": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "selectRoomModelLightMode": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "checkAttention": {
+  "methods": [
+   "POST"
+  ],
+  "params": [
+   "ticket",
+   "roomId"
+  ]
+ },
+ "deleteAttention": {
+  "methods": [
+   "POST"
+  ],
+  "params": [
+   "ticket",
+   "roomId"
+  ]
+ },
+ "roomAttention": {
+  "methods": [
+   "POST"
+  ],
+  "params": [
+   "ticket",
+   "roomId"
+  ]
+ },
+ "getRoomBeautyStickerList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "roomAgoraToken": {
+  "methods": [],
+  "params": []
+ },
+ "addRoomBlackList": {
+  "methods": [],
+  "params": []
+ },
+ "fetchChatRoomMuteList": {
+  "methods": [],
+  "params": []
+ },
+ "kickMember": {
+  "methods": [],
+  "params": []
+ },
+ "markChatRoomMute": {
+  "methods": [],
+  "params": []
+ },
+ "markChatRoomManager": {
+  "methods": [],
+  "params": []
+ },
+ "getModularizationGameConfig": {
+  "methods": [
+   "GET"
+  ],
+  "params": [
+   "ticket"
+  ]
+ },
+ "getRoomModeMusicList": {
+  "methods": [
+   "GET"
+  ],
+  "params": [
+   "ticket"
+  ]
+ },
+ "updateStickerTime": {
+  "methods": [
+   "GET"
+  ],
+  "params": [
+   "id"
+  ]
+ },
+ "getCheckUserFansAndBlack": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "checkUserOperation": {
+  "methods": [],
+  "params": []
+ },
+ "getAnchorTagList": {
+  "methods": [
+   "GET"
+  ],
+  "params": []
+ },
+ "joinAgency": {
+  "methods": [],
+  "params": []
+ }
+}

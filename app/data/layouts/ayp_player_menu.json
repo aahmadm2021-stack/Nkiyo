@@ -1,0 +1,1 @@
+{"t":"LinearLayout","id":"menu_root","w":"match_parent","h":"wrap_content","m":"8","bold":false,"orient":"vertical","bg":{"background":"#000000","borderRadius":"2px"},"kids":[{"t":"RecyclerView","id":"recycler_view","w":"match_parent","h":"match_parent","bold":false}]}

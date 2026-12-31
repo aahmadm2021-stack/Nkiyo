@@ -1,0 +1,1 @@
+{"t":"RelativeLayout","w":"match_parent","h":"match_parent","bold":false,"kids":[{"t":"Button","id":"dialog_button","w":"100","h":"wrap_content","mt":"5","mr":"5","text":" Ok ","bold":false}]}

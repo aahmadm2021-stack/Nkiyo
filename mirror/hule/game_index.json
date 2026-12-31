@@ -1,0 +1,167 @@
+[
+ {
+  "path": "src/settings.527a9.js",
+  "size": 499,
+  "sha256": "b516af56c481b9ed1890dc31caa424f1be75262b925c255c9f45d9a046f303bd"
+ },
+ {
+  "path": "assets/internal/index.d17e2.js",
+  "size": 463,
+  "sha256": "91e9970eba5f76af1a8585527b6e80352978ac231908ea9e6ec3e139e8f326a5"
+ },
+ {
+  "path": "assets/internal/config.d17e2.json",
+  "size": 1608,
+  "sha256": "98e81ad5018509211a513b52e941cff4b221051332bdd0bb2de5d2dfaace752e"
+ },
+ {
+  "path": "assets/internal/import/0b/0b6c4470e.9537f.json",
+  "size": 140960,
+  "sha256": "6a26b93782e83957f0e5640a92357c3bf0d49c166adf1c859db2474b0cf6e383"
+ },
+ {
+  "path": "assets/internal/native/02/0275e94c-56a7-410f-bd1a-fc7483f7d14a.cea68.png",
+  "size": 82,
+  "sha256": "83c9b8ce1937570a40bcedde29457a4ab7865ca1db23a46d2d68e6b1949f3c28"
+ },
+ {
+  "path": "assets/internal/native/60/600301aa-3357-4a10-b086-84f011fa32ba.c3a3a.png",
+  "size": 7518,
+  "sha256": "2e96e6cfa06188f02c7dfac41b9e9e022a99f29a1a94a188ccae29db3bcdb327"
+ },
+ {
+  "path": "assets/begin/index.b9438.js",
+  "size": 261007,
+  "sha256": "883b7a2cf066127f14d0d0304138c1c617d4d1961be147e72464a99eef8beb59"
+ },
+ {
+  "path": "assets/begin/config.b9438.json",
+  "size": 1939,
+  "sha256": "001d055fe54c835e375949a1d806052c1d11ed5120b795e40f1b19d2d6ae2076"
+ },
+ {
+  "path": "assets/begin/import/0c/0c918ac4b.1ff31.json",
+  "size": 104539,
+  "sha256": "d56f0a399db66e865beea7d47a8639a8f3588510baf12e3fd6f9aac8b6d67f87"
+ },
+ {
+  "path": "assets/begin/native/11/11b51119e.eead2.png",
+  "size": 11042,
+  "sha256": "368d10ffe1689288a9e38af03a9f69d79618c9af4aba6a4bc14d05ebee066c9a"
+ },
+ {
+  "path": "assets/begin/native/1e/1e61823d-5871-4af9-bfb6-0f0ed432bd2d.81a0c.mp3",
+  "size": 2207,
+  "sha256": "c8ecc733f1065e3a5042f34c2ca9a885ff1096fc4553ac9124c742cf56a1328d"
+ },
+ {
+  "path": "assets/begin/native/31/31756ee6-3ec1-4fff-950a-144f72484c5e.a2be0.mp3",
+  "size": 1684,
+  "sha256": "80e10e8bbf99c6130936dac9424c8db7f44dc8aec1f3b6baa1d11ed645048602"
+ },
+ {
+  "path": "assets/begin/native/53/53bb805c-a6f8-4cd8-bac9-92754af6dd30.fab82.mp3",
+  "size": 2416,
+  "sha256": "36cbdb0bce493bed5b7300a0a47af66b18c8febbe67b51e0786baee7e5e22933"
+ },
+ {
+  "path": "assets/begin/native/66/66bf60a6-0787-4253-89e3-14dcaaf3d8c0.e109d.png",
+  "size": 225107,
+  "sha256": "74deb9fdb379e9ac0ccb470ec7f11eae14a6050254a872ebbb03deda19384ced"
+ },
+ {
+  "path": "assets/begin/native/dd/ddcba134-0e34-4a1f-9e3d-6a9acc5665a4.73dda.mp3",
+  "size": 1893,
+  "sha256": "505b9a969e2b56ae124324548f12194b7f99314a46e5fcdeec469c06d24e0b52"
+ },
+ {
+  "path": "assets/begin/native/e8/e8621d6a-1980-4837-99f8-526f7cb461fe.f18f5.mp3",
+  "size": 2416,
+  "sha256": "d132c9bfcb28296d55d081f0d160f9337743ce75287756b0422f1aba6ca48755"
+ },
+ {
+  "path": "assets/begin/native/fa/fa9b3444-2b7e-4a62-bef5-424e63210b2c.faa52.mp3",
+  "size": 5551,
+  "sha256": "a0007e5a98d31a8c9fbafd500c0be2ebd867631b3191869650cfaa6143f4db5b"
+ },
+ {
+  "path": "assets/game/index.93591.js",
+  "size": 36535,
+  "sha256": "85e1189e201adbe2ce62bc6a9fb1750536e181ba6a4d6e6e359975d4cd70fb5f"
+ },
+ {
+  "path": "assets/game/config.93591.json",
+  "size": 6063,
+  "sha256": "94e3fec89beffb4f4ab6a77d027947b880237717cc6105ec594a67bcdad04938"
+ },
+ {
+  "path": "assets/game/import/0c/0c810ebd7.fc75f.json",
+  "size": 83901,
+  "sha256": "d948d99be876fea509e5a05048e6748ebdb244c7c55a29045db762a816619495"
+ },
+ {
+  "path": "assets/game/native/11/11a50615e.db79e.png",
+  "size": 211405,
+  "sha256": "68bcaf129cdf766757624a5b37a671416356a30e0a6bf02d8f9d1eb3b74e2313"
+ },
+ {
+  "path": "assets/game/native/1f/1ffa4d67c.73929.png",
+  "size": 32886,
+  "sha256": "132c29206823ec991e949c58467ccd51ce85dd7f75dd31973b118d0fbf96ac47"
+ },
+ {
+  "path": "assets/game/native/21/2127ca9f-44da-44b8-83b8-d04cb03cff7a.2e0fe.png",
+  "size": 15235,
+  "sha256": "1fcb3ad66f4b9825acf3a6e9860d47cec2a2b6034c1ab07578da7a7ec3b6a5e3"
+ },
+ {
+  "path": "assets/game/native/58/588b22bb-2ef9-4cec-8e32-fc395178e305.d39aa.mp3",
+  "size": 11676,
+  "sha256": "c30cca6402f36484f65c711e059adf1504e18c29f2ca05b80f60c5b2deb1c298"
+ },
+ {
+  "path": "assets/game/native/61/617323dd-11f4-4dd3-8eec-0caf6b3b45b9.6d707.png",
+  "size": 1066,
+  "sha256": "07fabdd3aa8b363586e94a184235bb7c33af950b54e606ed2298899cf802279c"
+ },
+ {
+  "path": "assets/game/native/90/9053c783-b6dd-41fe-8459-f9006c929d4f.54803.png",
+  "size": 30964,
+  "sha256": "743359d0706fcd66ca82472caf1e6353bf217a0b205228f3cf9f449e82410818"
+ },
+ {
+  "path": "assets/game/native/98/98ed443e-8487-4ab2-b95a-b2ed5fba13f2.44ae9.png",
+  "size": 25733,
+  "sha256": "6c8dd15821a857bb781e759c8e2323add9c5aaa1931cb06fbb3e170bc085582d"
+ },
+ {
+  "path": "assets/game/native/c9/c9f7486b-c577-4f73-b797-90a3b852a236.5b910.png",
+  "size": 61835,
+  "sha256": "60097b62b1fe349f872f66e997d6f1b15b7777f370f1a5e16adea7003bd7feac"
+ },
+ {
+  "path": "assets/game/native/d6/d6d3ca85-4681-47c1-b5dd-d036a9d39ea2.d55c2.png",
+  "size": 1047,
+  "sha256": "eccd4c8f70091a1a5f3459df5f8e64b9a5ff50feaef3ab0d6e678e3e6e1b017a"
+ },
+ {
+  "path": "assets/main/index.da300.js",
+  "size": 2444,
+  "sha256": "9fe65a778343eb7be628e281edd6801b4978184141aaa7f9bc1bd7495b80566c"
+ },
+ {
+  "path": "assets/main/config.da300.json",
+  "size": 417,
+  "sha256": "a9e27d66e39db0a8e7ed5b7f03a34f96bb6fcce05c6aceaec16f46d905bcdb47"
+ },
+ {
+  "path": "assets/main/import/09/090745f01.98342.json",
+  "size": 1941,
+  "sha256": "d0e3666263ba54d5791390e69555cff67ff56746c57cff84423ee6e1a3ebdad5"
+ },
+ {
+  "path": "assets/main/native/66/66e316f3-1fa5-4d77-bc69-a7abe0ca4afb.44968.png",
+  "size": 206078,
+  "sha256": "eb314c560efac482cf60d45ffcf7dafb42c675cfcd3a4f58f514e7db31792311"
+ }
+]

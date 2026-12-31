@@ -1,0 +1,6118 @@
+{
+ "app": "com.kiyo.mobile 1.2.8.2",
+ "count": 351,
+ "endpoints": [
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/build/index.html#/bomb",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:116"
+   ],
+   "javaSymbol": "getLuckyPoundRuleUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:116",
+   "method": "GET|POST",
+   "id": "EP-001",
+   "module": "build",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/build/index.html#/luckyGames",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:108"
+   ],
+   "javaSymbol": "getLotteryLuckyUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:108",
+   "method": "GET|POST",
+   "id": "EP-002",
+   "module": "build",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/build/index.html#/rankRewardNew",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:128"
+   ],
+   "javaSymbol": "getRankListRuleUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:128",
+   "method": "GET|POST",
+   "id": "EP-003",
+   "module": "build",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/build/index.html#/upgradeReward",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:156"
+   ],
+   "javaSymbol": "getUserUpgradeRewardUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:156",
+   "method": "GET|POST",
+   "id": "EP-004",
+   "module": "build",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/build/index.html#/vip",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:160"
+   ],
+   "javaSymbol": "getVipPrivilegeUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:160",
+   "method": "GET|POST",
+   "id": "EP-005",
+   "module": "build",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/build2/index.html#/anchorRecord",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:40"
+   ],
+   "javaSymbol": "getAnchorRecordUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:40",
+   "method": "GET|POST",
+   "id": "EP-006",
+   "module": "build2",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/build2/index.html#/unionIndex",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:28"
+   ],
+   "javaSymbol": "getAgencyCenterUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:28",
+   "method": "GET|POST",
+   "id": "EP-007",
+   "module": "build2",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/build2/index.html#/unionList",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:32"
+   ],
+   "javaSymbol": "getAgencyListUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:32",
+   "method": "GET|POST",
+   "id": "EP-008",
+   "module": "build2",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/build2/index.html#/videoRoomCertification",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:136"
+   ],
+   "javaSymbol": "getRealNameUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:136",
+   "method": "GET|POST",
+   "id": "EP-009",
+   "module": "build2",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/build_v/index.html#/bombNew",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:112"
+   ],
+   "javaSymbol": "getLuckyPoundHalfRuleUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:112",
+   "method": "GET|POST",
+   "id": "EP-010",
+   "module": "build_v",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/build_v/index.html#/firstRechage",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:56"
+   ],
+   "javaSymbol": "getFirstChargeUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:56",
+   "method": "GET|POST",
+   "id": "EP-011",
+   "module": "build_v",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/build_v/index.html#/gameSeason",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:76"
+   ],
+   "javaSymbol": "getGameSeasonUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:76",
+   "method": "GET|POST",
+   "id": "EP-012",
+   "module": "build_v",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/build_v/index.html#/hallFame",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:92"
+   ],
+   "javaSymbol": "getHallFameUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:92",
+   "method": "GET|POST",
+   "id": "EP-013",
+   "module": "build_v",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/build_v/index.html#/pkRules",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:48"
+   ],
+   "javaSymbol": "getAudioPkRuleUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:48",
+   "method": "GET|POST",
+   "id": "EP-014",
+   "module": "build_v",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/build_v/index.html#/roomLv",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:140"
+   ],
+   "javaSymbol": "getRoomLevelRewardUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:140",
+   "method": "GET|POST",
+   "id": "EP-015",
+   "module": "build_v",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/build_v/index.html#/starTask",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:44"
+   ],
+   "javaSymbol": "getAnchorStarTaskUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:44",
+   "method": "GET|POST",
+   "id": "EP-016",
+   "module": "build_v",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/build_v/index.html#/themeRoomRule?ruleType=",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:144"
+   ],
+   "javaSymbol": "getRoomModelRuleUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:144",
+   "method": "GET|POST",
+   "id": "EP-017",
+   "module": "build_v",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/front/AnchorAuthentication/gonghuiSecondary.html?secondary=true",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:104"
+   ],
+   "javaSymbol": "getJoinAgencyUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:104",
+   "method": "GET|POST",
+   "id": "EP-018",
+   "module": "front",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/front/AnchorAuthentication/index.html",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:36"
+   ],
+   "javaSymbol": "getAnchorAuthenticationUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:36",
+   "method": "GET|POST",
+   "id": "EP-019",
+   "module": "front",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/front/agreement/index.html",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:152"
+   ],
+   "javaSymbol": "getUserAgreementUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:152",
+   "method": "GET|POST",
+   "id": "EP-020",
+   "module": "front",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/front/invite/index.html",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:96"
+   ],
+   "javaSymbol": "getInvitationContentUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:96",
+   "method": "GET|POST",
+   "id": "EP-021",
+   "module": "front",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/front/invite/rule.html?lang=",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:100"
+   ],
+   "javaSymbol": "getInvitationRuleUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:100",
+   "method": "GET|POST",
+   "id": "EP-022",
+   "module": "front",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/front/level/index.html",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:124"
+   ],
+   "javaSymbol": "getMyLevelUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:124",
+   "method": "GET|POST",
+   "id": "EP-023",
+   "module": "front",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/front/luckChair/index.html",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:80"
+   ],
+   "javaSymbol": "getGameSeatUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:80",
+   "method": "GET|POST",
+   "id": "EP-024",
+   "module": "front",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/front/luckFruit/index.html",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:64"
+   ],
+   "javaSymbol": "getGameLuckFruitUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:64",
+   "method": "GET|POST",
+   "id": "EP-025",
+   "module": "front",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/front/luckWheel/index.html",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:68"
+   ],
+   "javaSymbol": "getGameLuckWheelUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:68",
+   "method": "GET|POST",
+   "id": "EP-026",
+   "module": "front",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/front/luckdrawRank/index.html",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:84"
+   ],
+   "javaSymbol": "getGameTurntableRankUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:84",
+   "method": "GET|POST",
+   "id": "EP-027",
+   "module": "front",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/front/luckdrawRank/ruleIndex.html",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:88"
+   ],
+   "javaSymbol": "getGameTurntableRuleUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:88",
+   "method": "GET|POST",
+   "id": "EP-028",
+   "module": "front",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/front/medalRule/index.html",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:52"
+   ],
+   "javaSymbol": "getBadgeRuleUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:52",
+   "method": "GET|POST",
+   "id": "EP-029",
+   "module": "front",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/front/real_name/index.html",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:132"
+   ],
+   "javaSymbol": "getRealName",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:132",
+   "method": "GET|POST",
+   "id": "EP-030",
+   "module": "front",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/front/roulette/index.html",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:72"
+   ],
+   "javaSymbol": "getGameRouletteUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:72",
+   "method": "GET|POST",
+   "id": "EP-031",
+   "module": "front",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/front/slyder/index.html",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:60"
+   ],
+   "javaSymbol": "getGameCrazyDrawUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:60",
+   "method": "GET|POST",
+   "id": "EP-032",
+   "module": "front",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/front/taskCenter/index.html",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:120"
+   ],
+   "javaSymbol": "getMissionCenterUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:120",
+   "method": "GET|POST",
+   "id": "EP-033",
+   "module": "front",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_CDN_URL",
+   "path": "/payermax/index.html#/pay",
+   "baseUrl": "https://res.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/constant/BaseUrl.java:148"
+   ],
+   "javaSymbol": "getThirdRechargeUrl",
+   "source": "com/tongdaxing/xchat_core/constant/BaseUrl.java:148",
+   "method": "GET|POST",
+   "id": "EP-034",
+   "module": "payermax",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/HomeDecoration/give",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:802"
+   ],
+   "javaSymbol": "giftHomeDecorationGive",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:802",
+   "method": "GET|POST",
+   "id": "EP-035",
+   "module": "HomeDecoration",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/HomeDecoration/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:838"
+   ],
+   "javaSymbol": "homeDecorationList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:838",
+   "method": "GET|POST",
+   "id": "EP-036",
+   "module": "HomeDecoration",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/HomeDecoration/purse",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1058"
+   ],
+   "javaSymbol": "purseHomeDecoration",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1058",
+   "method": "GET|POST",
+   "id": "EP-037",
+   "module": "HomeDecoration",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/HomeDecoration/use",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:94"
+   ],
+   "javaSymbol": "changeHomeDecorationState",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:94",
+   "method": "GET|POST",
+   "id": "EP-038",
+   "module": "HomeDecoration",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/acc/auth/check/login",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:262"
+   ],
+   "javaSymbol": "getAccPhoneLoginByFirebaseAuth",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:262",
+   "method": "POST",
+   "id": "EP-039",
+   "module": "acc",
+   "params": [
+    "phone",
+    "smsCode",
+    "authUserId",
+    "idToken"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/acc/auth/pwd/reset",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:922"
+   ],
+   "javaSymbol": "modifyPwdByFirebaseAuth",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:922",
+   "method": "GET|POST",
+   "id": "EP-040",
+   "module": "acc",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/acc/logout",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:254"
+   ],
+   "javaSymbol": "getAccLogoutUrl",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:254",
+   "method": "POST",
+   "id": "EP-041",
+   "module": "acc",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/acc/phone/auth/login",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:258"
+   ],
+   "javaSymbol": "getAccPhoneLoginByDebugTestAuth",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:258",
+   "method": "POST",
+   "id": "EP-042",
+   "module": "acc",
+   "params": [
+    "phone",
+    "smsCode",
+    "authUserId",
+    "idToken"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/acc/phone/login",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:266"
+   ],
+   "javaSymbol": "getAccPhoneLoginUrl",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:266",
+   "method": "POST",
+   "id": "EP-043",
+   "module": "acc",
+   "params": [
+    "phone",
+    "smsCode"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/acc/pwd/reset",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:926"
+   ],
+   "javaSymbol": "modifyPwdByNetEaseAuth",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:926",
+   "method": "GET|POST",
+   "id": "EP-044",
+   "module": "acc",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/acc/sms",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/api/ServerApi.java:5"
+   ],
+   "source": "com/tongdaxing/xchat_core/api/ServerApi.java:5",
+   "method": "GET|POST",
+   "id": "EP-045",
+   "module": "acc",
+   "javaSymbol": "",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/acc/sms/filter",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:242"
+   ],
+   "javaSymbol": "filterSmsState",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:242",
+   "method": "GET|POST",
+   "id": "EP-046",
+   "module": "acc",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/acc/third/login",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1206"
+   ],
+   "javaSymbol": "thirdLogin",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1206",
+   "method": "POST",
+   "id": "EP-047",
+   "module": "acc",
+   "params": [
+    "type",
+    "unionid"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/activity/query",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:622"
+   ],
+   "javaSymbol": "getRedBagDialogType",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:622",
+   "method": "GET",
+   "id": "EP-048",
+   "module": "activity",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/agora/refreshAgoraKey",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1106"
+   ],
+   "javaSymbol": "roomAgoraToken",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1106",
+   "method": "GET",
+   "id": "EP-049",
+   "module": "agora",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/allrank/geth5",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:606"
+   ],
+   "javaSymbol": "getRankList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:606",
+   "method": "GET",
+   "id": "EP-050",
+   "module": "allrank",
+   "params": [
+    "ticket",
+    "type",
+    "datetype",
+    "rankRegion"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/allrank/region/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:602"
+   ],
+   "javaSymbol": "getRankAreaList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:602",
+   "method": "GET",
+   "id": "EP-051",
+   "module": "allrank",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/anchor/tag/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:282"
+   ],
+   "javaSymbol": "getAnchorTagList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:282",
+   "method": "GET",
+   "id": "EP-052",
+   "module": "anchor",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/banned/checkBanned",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:302"
+   ],
+   "javaSymbol": "getBannedType",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:302",
+   "method": "GET",
+   "id": "EP-053",
+   "module": "banned",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/banner/getActivityBanner",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:270"
+   ],
+   "javaSymbol": "getActivityBanner",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:270",
+   "method": "GET",
+   "id": "EP-054",
+   "module": "banner",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/banner/getActivityBannerMerge",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:274"
+   ],
+   "javaSymbol": "getActivityBannerMerge",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:274",
+   "method": "GET",
+   "id": "EP-055",
+   "module": "banner",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/banner/getChargeBanner",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:334"
+   ],
+   "javaSymbol": "getChargeBanner",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:334",
+   "method": "GET",
+   "id": "EP-056",
+   "module": "banner",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/banner/getPopUpBanner",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:570"
+   ],
+   "javaSymbol": "getPopUpBanner",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:570",
+   "method": "GET",
+   "id": "EP-057",
+   "module": "banner",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/barrage/getFreeBarrage",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:410"
+   ],
+   "javaSymbol": "getFreeBarrages",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:410",
+   "method": "GET",
+   "id": "EP-058",
+   "module": "barrage",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/billrecord/getV2",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:314"
+   ],
+   "javaSymbol": "getBillsRecordV2",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:314",
+   "method": "GET|POST",
+   "id": "EP-059",
+   "module": "billrecord",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/billrecord/menu",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:310"
+   ],
+   "javaSymbol": "getBillRecordMenu",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:310",
+   "method": "GET",
+   "id": "EP-060",
+   "module": "billrecord",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/billrecord/record",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:318"
+   ],
+   "javaSymbol": "getBillsRecords",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:318",
+   "method": "GET",
+   "id": "EP-061",
+   "module": "billrecord",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/bubble/give",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:782"
+   ],
+   "javaSymbol": "giftBubbleGive",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:782",
+   "method": "GET|POST",
+   "id": "EP-062",
+   "module": "bubble",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/bubble/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:62"
+   ],
+   "javaSymbol": "bubbleList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:62",
+   "method": "GET|POST",
+   "id": "EP-063",
+   "module": "bubble",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/bubble/purse",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1038"
+   ],
+   "javaSymbol": "purseBubble",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1038",
+   "method": "GET|POST",
+   "id": "EP-064",
+   "module": "bubble",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/bubble/use",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:74"
+   ],
+   "javaSymbol": "changeBubbleState",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:74",
+   "method": "GET|POST",
+   "id": "EP-065",
+   "module": "bubble",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/chargeprod/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:338"
+   ],
+   "javaSymbol": "getChargeList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:338",
+   "method": "GET",
+   "id": "EP-066",
+   "module": "chargeprod",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/client/configure",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:354"
+   ],
+   "javaSymbol": "getConfigUrl",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:354",
+   "method": "GET",
+   "id": "EP-067",
+   "module": "client",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/client/configureAfterLogin",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:358"
+   ],
+   "javaSymbol": "getConfigureAfterLoginUrl",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:358",
+   "method": "GET",
+   "id": "EP-068",
+   "module": "client",
+   "params": [
+    "ticket"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/client/country",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:362"
+   ],
+   "javaSymbol": "getCountryList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:362",
+   "method": "GET",
+   "id": "EP-069",
+   "module": "client",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/client/get/loginindexconf",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:518"
+   ],
+   "javaSymbol": "getLoginindexconf",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:518",
+   "method": "GET|POST",
+   "id": "EP-070",
+   "module": "client",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/client/images/check",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:118"
+   ],
+   "javaSymbol": "checkImages",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:118",
+   "method": "GET|POST",
+   "id": "EP-071",
+   "module": "client",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/client/init",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:474"
+   ],
+   "javaSymbol": "getInit",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:474",
+   "method": "GET",
+   "id": "EP-072",
+   "module": "client",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/client/log/query",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:154"
+   ],
+   "javaSymbol": "clientLogQuery",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:154",
+   "method": "GET|POST",
+   "id": "EP-073",
+   "module": "client",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/client/log/upload",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1246"
+   ],
+   "javaSymbol": "uploadLogFile",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1246",
+   "method": "GET|POST",
+   "id": "EP-074",
+   "module": "client",
+   "params": [
+    "logId"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/client/resource/all",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:626"
+   ],
+   "javaSymbol": "getResourceAll",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:626",
+   "method": "GET",
+   "id": "EP-075",
+   "module": "client",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/client/security/saveInfo",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1090"
+   ],
+   "javaSymbol": "reportSafetyCheckResult",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1090",
+   "method": "GET|POST",
+   "id": "EP-076",
+   "module": "client",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/entryEffect/give",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:790"
+   ],
+   "javaSymbol": "giftEntryEffectGive",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:790",
+   "method": "GET|POST",
+   "id": "EP-077",
+   "module": "entryEffect",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/entryEffect/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:198"
+   ],
+   "javaSymbol": "entryEffectList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:198",
+   "method": "GET|POST",
+   "id": "EP-078",
+   "module": "entryEffect",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/entryEffect/purse",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1046"
+   ],
+   "javaSymbol": "purseEntryEffect",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1046",
+   "method": "GET|POST",
+   "id": "EP-079",
+   "module": "entryEffect",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/entryEffect/use",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:82"
+   ],
+   "javaSymbol": "changeEntryEffectState",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:82",
+   "method": "GET|POST",
+   "id": "EP-080",
+   "module": "entryEffect",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/fans/attention/followers",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/api/ServerApi.java:11"
+   ],
+   "source": "com/tongdaxing/xchat_core/api/ServerApi.java:11",
+   "method": "GET|POST",
+   "id": "EP-081",
+   "module": "fans",
+   "javaSymbol": "",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/fans/attention/friends",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET",
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:418",
+    "com/tongdaxing/xchat_core/api/ServerApi.java:14"
+   ],
+   "javaSymbol": "getFriendsList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:418",
+   "method": "GET|POST",
+   "id": "EP-082",
+   "module": "fans",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/fans/fansListWithVip",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:386"
+   ],
+   "javaSymbol": "getFansListWithVip",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:386",
+   "method": "GET",
+   "id": "EP-083",
+   "module": "fans",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/fans/fanslist",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET",
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:382",
+    "com/tongdaxing/xchat_core/api/ServerApi.java:8"
+   ],
+   "javaSymbol": "getFansList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:382",
+   "method": "GET|POST",
+   "id": "EP-084",
+   "module": "fans",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/fans/followListWithVip",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:406"
+   ],
+   "javaSymbol": "getFollowListWithVip",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:406",
+   "method": "GET",
+   "id": "EP-085",
+   "module": "fans",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/fans/following",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:278"
+   ],
+   "javaSymbol": "getAllFans",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:278",
+   "method": "GET",
+   "id": "EP-086",
+   "module": "fans",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/fans/friendListWithVip",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:414"
+   ],
+   "javaSymbol": "getFriendListWithVip",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:414",
+   "method": "GET",
+   "id": "EP-087",
+   "module": "fans",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/fans/islike",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:882"
+   ],
+   "javaSymbol": "isLike",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:882",
+   "method": "GET",
+   "id": "EP-088",
+   "module": "fans",
+   "params": [
+    "ticket",
+    "isLikeUid"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/fans/like",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST",
+    "POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1026",
+    "com/tongdaxing/xchat_core/api/ServerApi.java:22"
+   ],
+   "javaSymbol": "praise",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1026",
+   "method": "POST",
+   "id": "EP-089",
+   "module": "fans",
+   "params": [
+    "ticket",
+    "type",
+    "likedUid"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/fee/room/change/status",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:202"
+   ],
+   "javaSymbol": "feeRoomChangeStatus",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:202",
+   "method": "GET|POST",
+   "id": "EP-090",
+   "module": "fee",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/fee/room/enter/record",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:206"
+   ],
+   "javaSymbol": "feeRoomEnterRecord",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:206",
+   "method": "GET",
+   "id": "EP-091",
+   "module": "fee",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/fee/room/gifts",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:210"
+   ],
+   "javaSymbol": "feeRoomGifts",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:210",
+   "method": "GET",
+   "id": "EP-092",
+   "module": "fee",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/fee/room/have/record",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:214"
+   ],
+   "javaSymbol": "feeRoomHaveRecord",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:214",
+   "method": "GET",
+   "id": "EP-093",
+   "module": "fee",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/feedback",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:162"
+   ],
+   "javaSymbol": "commitFeedback",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:162",
+   "method": "GET|POST",
+   "id": "EP-094",
+   "module": "feedback",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/firstCharge/info",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:390"
+   ],
+   "javaSymbol": "getFirstChargeInfo",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:390",
+   "method": "GET",
+   "id": "EP-095",
+   "module": "firstCharge",
+   "params": [
+    "ticket"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/firstCharge/monthly/gearStatus",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:394"
+   ],
+   "javaSymbol": "getFirstChargeMonthlyStatus",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:394",
+   "method": "GET",
+   "id": "EP-096",
+   "module": "firstCharge",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/firstCharge/status",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:398"
+   ],
+   "javaSymbol": "getFirstChargeStatus",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:398",
+   "method": "GET",
+   "id": "EP-097",
+   "module": "firstCharge",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/floatScreen/give",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:794"
+   ],
+   "javaSymbol": "giftFloatScreenGive",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:794",
+   "method": "GET|POST",
+   "id": "EP-098",
+   "module": "floatScreen",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/floatScreen/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:246"
+   ],
+   "javaSymbol": "floatScreenList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:246",
+   "method": "GET|POST",
+   "id": "EP-099",
+   "module": "floatScreen",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/floatScreen/purse",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1050"
+   ],
+   "javaSymbol": "purseFloatScreen",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1050",
+   "method": "GET|POST",
+   "id": "EP-100",
+   "module": "floatScreen",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/floatScreen/use",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:86"
+   ],
+   "javaSymbol": "changeFloatScreenState",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:86",
+   "method": "GET|POST",
+   "id": "EP-101",
+   "module": "floatScreen",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/gameSeason/info",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:422"
+   ],
+   "javaSymbol": "getGameSeasonInfo",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:422",
+   "method": "GET",
+   "id": "EP-102",
+   "module": "gameSeason",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/gift/inHallOfFame",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:438"
+   ],
+   "javaSymbol": "getGiftInHallOfFame",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:438",
+   "method": "GET",
+   "id": "EP-103",
+   "module": "gift",
+   "params": [
+    "ticket"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/gift/listMystic",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:554"
+   ],
+   "javaSymbol": "getPackageGiftList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:554",
+   "method": "GET",
+   "id": "EP-104",
+   "module": "gift",
+   "params": [
+    "ticket"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/gift/listV3",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:442"
+   ],
+   "javaSymbol": "getGiftList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:442",
+   "method": "GET|POST",
+   "id": "EP-105",
+   "module": "gift",
+   "params": [
+    "giftScreen"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/gift/sendV3",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1162"
+   ],
+   "javaSymbol": "sendGiftV3",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1162",
+   "method": "GET|POST",
+   "id": "EP-106",
+   "module": "gift",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/gift/sendV4",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1166"
+   ],
+   "javaSymbol": "sendGiftV4",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1166",
+   "method": "GET|POST",
+   "id": "EP-107",
+   "module": "gift",
+   "params": [
+    "targetUids",
+    "toAll",
+    "targetUid",
+    "type"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/gift/sendWholeMicroV4",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1170"
+   ],
+   "javaSymbol": "sendWholeGiftV4",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1170",
+   "method": "GET|POST",
+   "id": "EP-108",
+   "module": "gift",
+   "params": [
+    "targetUids",
+    "toAll",
+    "targetUid",
+    "type"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/giftBroadCast/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:426"
+   ],
+   "javaSymbol": "getGiftBroadCastList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:426",
+   "method": "GET",
+   "id": "EP-109",
+   "module": "giftBroadCast",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/giftBroadCast/personalRecord",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:430"
+   ],
+   "javaSymbol": "getGiftBroadCastPersonalRecord",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:430",
+   "method": "GET",
+   "id": "EP-110",
+   "module": "giftBroadCast",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/giftCar/give",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:786"
+   ],
+   "javaSymbol": "giftCarGive",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:786",
+   "method": "GET|POST",
+   "id": "EP-111",
+   "module": "giftCar",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/giftCar/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:70"
+   ],
+   "javaSymbol": "carList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:70",
+   "method": "GET|POST",
+   "id": "EP-112",
+   "module": "giftCar",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/giftCar/listAll",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:434"
+   ],
+   "javaSymbol": "getGiftCarListAll",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:434",
+   "method": "GET",
+   "id": "EP-113",
+   "module": "giftCar",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/giftCar/purse",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1042"
+   ],
+   "javaSymbol": "purseCar",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1042",
+   "method": "GET|POST",
+   "id": "EP-114",
+   "module": "giftCar",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/giftCar/use",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:78"
+   ],
+   "javaSymbol": "changeCarState",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:78",
+   "method": "GET|POST",
+   "id": "EP-115",
+   "module": "giftCar",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/giftwall/get",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:818"
+   ],
+   "javaSymbol": "giftWall",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:818",
+   "method": "GET",
+   "id": "EP-116",
+   "module": "giftwall",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/giftwall/hide",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1006"
+   ],
+   "javaSymbol": "postGiftWallHide",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1006",
+   "method": "GET|POST",
+   "id": "EP-117",
+   "module": "giftwall",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/goldRain/hit",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:834"
+   ],
+   "javaSymbol": "hitGoldRain",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:834",
+   "method": "GET",
+   "id": "EP-118",
+   "module": "goldRain",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/goldRain/info",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:446"
+   ],
+   "javaSymbol": "getGoldRainInfo",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:446",
+   "method": "GET",
+   "id": "EP-119",
+   "module": "goldRain",
+   "params": [
+    "ticket"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/google/check/order",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:126"
+   ],
+   "javaSymbol": "checkOrder",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:126",
+   "method": "GET|POST",
+   "id": "EP-120",
+   "module": "google",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/google/generate/order",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:250"
+   ],
+   "javaSymbol": "generateOrder",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:250",
+   "method": "GET|POST",
+   "id": "EP-121",
+   "module": "google",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/google/order/status",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:822"
+   ],
+   "javaSymbol": "googleOrderStatus",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:822",
+   "method": "GET|POST",
+   "id": "EP-122",
+   "module": "google",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/googleTranslate/translate",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:450"
+   ],
+   "javaSymbol": "getGoogleTranslate",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:450",
+   "method": "GET",
+   "id": "EP-123",
+   "module": "googleTranslate",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/headwear/give",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:798"
+   ],
+   "javaSymbol": "giftHeadWearGive",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:798",
+   "method": "GET|POST",
+   "id": "EP-124",
+   "module": "headwear",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/headwear/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:830"
+   ],
+   "javaSymbol": "headWearList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:830",
+   "method": "GET|POST",
+   "id": "EP-125",
+   "module": "headwear",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/headwear/listAll",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:458"
+   ],
+   "javaSymbol": "getHeadwearListAll",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:458",
+   "method": "GET",
+   "id": "EP-126",
+   "module": "headwear",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/headwear/purse",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1054"
+   ],
+   "javaSymbol": "purseHeadWear",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1054",
+   "method": "GET|POST",
+   "id": "EP-127",
+   "module": "headwear",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/headwear/use",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:90"
+   ],
+   "javaSymbol": "changeHeadWearState",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:90",
+   "method": "GET|POST",
+   "id": "EP-128",
+   "module": "headwear",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/home/basicInfo",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:466"
+   ],
+   "javaSymbol": "getHomeTopInfo",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:466",
+   "method": "GET",
+   "id": "EP-129",
+   "module": "home",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/home/country/videoRoom",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:366"
+   ],
+   "javaSymbol": "getCountryVideoRoom",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:366",
+   "method": "GET",
+   "id": "EP-130",
+   "module": "home",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/home/get/continents",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:754"
+   ],
+   "javaSymbol": "getVideoRoomContinents",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:754",
+   "method": "GET",
+   "id": "EP-131",
+   "module": "home",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/home/getRank",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:598"
+   ],
+   "javaSymbol": "getRank",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:598",
+   "method": "GET|POST",
+   "id": "EP-132",
+   "module": "home",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/home/room/tag/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:462"
+   ],
+   "javaSymbol": "getHomeRoomTagList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:462",
+   "method": "GET",
+   "id": "EP-133",
+   "module": "home",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/home/tagVideoRoom",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:710"
+   ],
+   "javaSymbol": "getTagVideoRoom",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:710",
+   "method": "GET",
+   "id": "EP-134",
+   "module": "home",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/home/v4/videoRoom",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:470"
+   ],
+   "javaSymbol": "getHomeVideoRoom",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:470",
+   "method": "GET",
+   "id": "EP-135",
+   "module": "home",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/huawei/confirm",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1242"
+   ],
+   "javaSymbol": "uploadHuaWeiOrderInfo",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1242",
+   "method": "GET|POST",
+   "id": "EP-136",
+   "module": "huawei",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/im/java/barrage/send",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:306"
+   ],
+   "javaSymbol": "getBarrageSend",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:306",
+   "method": "GET|POST",
+   "id": "EP-137",
+   "module": "im",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/im/java/fetchChatRoomMuteList",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:218"
+   ],
+   "javaSymbol": "fetchChatRoomMuteList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:218",
+   "method": "POST",
+   "id": "EP-138",
+   "module": "im",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/im/java/fetchRoomBlackList",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:226"
+   ],
+   "javaSymbol": "fetchRoomBlackList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:226",
+   "method": "GET|POST",
+   "id": "EP-139",
+   "module": "im",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/im/java/fetchRoomManagers",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:230"
+   ],
+   "javaSymbol": "fetchRoomManagers",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:230",
+   "method": "GET|POST",
+   "id": "EP-140",
+   "module": "im",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/im/java/fetchRoomMembers",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:234"
+   ],
+   "javaSymbol": "fetchRoomMembers",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:234",
+   "method": "GET|POST",
+   "id": "EP-141",
+   "module": "im",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/im/java/fetchRoomMembersWithVip",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:238"
+   ],
+   "javaSymbol": "fetchRoomMembersWithVip",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:238",
+   "method": "GET|POST",
+   "id": "EP-142",
+   "module": "im",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/im/java/markChatRoomBlackList",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:10"
+   ],
+   "javaSymbol": "addRoomBlackList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:10",
+   "method": "POST",
+   "id": "EP-143",
+   "module": "im",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/im/java/markChatRoomManager",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:910"
+   ],
+   "javaSymbol": "markChatRoomManager",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:910",
+   "method": "POST",
+   "id": "EP-144",
+   "module": "im",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/im/java/markChatRoomMute",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:914"
+   ],
+   "javaSymbol": "markChatRoomMute",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:914",
+   "method": "POST",
+   "id": "EP-145",
+   "module": "im",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/im/java/retractMessage",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1102"
+   ],
+   "javaSymbol": "retractMessage",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1102",
+   "method": "GET|POST",
+   "id": "EP-146",
+   "module": "im",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/im/notify/user",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:878"
+   ],
+   "javaSymbol": "inviteUpMicroNotifyUser",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:878",
+   "method": "GET|POST",
+   "id": "EP-147",
+   "module": "im",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/imroom/v1/kickMember",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:906"
+   ],
+   "javaSymbol": "kickMember",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:906",
+   "method": "POST",
+   "id": "EP-148",
+   "module": "imroom",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/infoCard/give",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:806"
+   ],
+   "javaSymbol": "giftInfoCardGive",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:806",
+   "method": "GET|POST",
+   "id": "EP-149",
+   "module": "infoCard",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/infoCard/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:842"
+   ],
+   "javaSymbol": "infoCardList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:842",
+   "method": "GET|POST",
+   "id": "EP-150",
+   "module": "infoCard",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/infoCard/purse",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1062"
+   ],
+   "javaSymbol": "purseInfoCard",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1062",
+   "method": "GET|POST",
+   "id": "EP-151",
+   "module": "infoCard",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/infoCard/use",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:98"
+   ],
+   "javaSymbol": "changeInfoCardState",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:98",
+   "method": "GET|POST",
+   "id": "EP-152",
+   "module": "infoCard",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/invitation/bonus/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:330"
+   ],
+   "javaSymbol": "getBonusLists",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:330",
+   "method": "GET",
+   "id": "EP-153",
+   "module": "invitation",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/invitation/check/code",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:874"
+   ],
+   "javaSymbol": "invitationCodeCheck",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:874",
+   "method": "GET|POST",
+   "id": "EP-154",
+   "module": "invitation",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/invitation/invitation/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:478"
+   ],
+   "javaSymbol": "getInvitationLists",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:478",
+   "method": "GET",
+   "id": "EP-155",
+   "module": "invitation",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/invitation/my/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:618"
+   ],
+   "javaSymbol": "getRechargeShareInfo",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:618",
+   "method": "GET",
+   "id": "EP-156",
+   "module": "invitation",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/laborUnion/center/anchor/info",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:490"
+   ],
+   "javaSymbol": "getLaborCenterAnchorInfo",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:490",
+   "method": "GET",
+   "id": "EP-157",
+   "module": "laborUnion",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/laborUnion/center/get",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:498"
+   ],
+   "javaSymbol": "getLaborUnionCount",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:498",
+   "method": "GET",
+   "id": "EP-158",
+   "module": "laborUnion",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/laborUnion/center/info",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:494"
+   ],
+   "javaSymbol": "getLaborCenterInfo",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:494",
+   "method": "GET",
+   "id": "EP-159",
+   "module": "laborUnion",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/laborUnion/center/join",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:898"
+   ],
+   "javaSymbol": "joinAgency",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:898",
+   "method": "GET|POST",
+   "id": "EP-160",
+   "module": "laborUnion",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/letter/getLetter",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:502"
+   ],
+   "javaSymbol": "getLetterList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:502",
+   "method": "GET",
+   "id": "EP-161",
+   "module": "letter",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/letter/receiveReward",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1074"
+   ],
+   "javaSymbol": "receiveLetterReward",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1074",
+   "method": "GET|POST",
+   "id": "EP-162",
+   "module": "letter",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/level/exeperience/get",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:730"
+   ],
+   "javaSymbol": "getUserExperInfo",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:730",
+   "method": "GET",
+   "id": "EP-163",
+   "module": "level",
+   "params": [
+    "ticket"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/mcoin/v1/gainDailyMcoin",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1014"
+   ],
+   "javaSymbol": "postSignInMission",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1014",
+   "method": "GET|POST",
+   "id": "EP-164",
+   "module": "mcoin",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/mcoin/v1/getCheckInMissions",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:702"
+   ],
+   "javaSymbol": "getSignInMissions",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:702",
+   "method": "GET",
+   "id": "EP-165",
+   "module": "mcoin",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/medal/details",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:526"
+   ],
+   "javaSymbol": "getMedalDetail",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:526",
+   "method": "GET",
+   "id": "EP-166",
+   "module": "medal",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/medal/have/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:454"
+   ],
+   "javaSymbol": "getHaveMedalList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:454",
+   "method": "GET",
+   "id": "EP-167",
+   "module": "medal",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/medal/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:530"
+   ],
+   "javaSymbol": "getMedalList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:530",
+   "method": "GET",
+   "id": "EP-168",
+   "module": "medal",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/medal/list/wear",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:774"
+   ],
+   "javaSymbol": "getWearMedals",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:774",
+   "method": "GET",
+   "id": "EP-169",
+   "module": "medal",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/medal/wear",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1098"
+   ],
+   "javaSymbol": "requestMedalWear",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1098",
+   "method": "GET|POST",
+   "id": "EP-170",
+   "module": "medal",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/micWave/give",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:810"
+   ],
+   "javaSymbol": "giftMicWaveGive",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:810",
+   "method": "GET|POST",
+   "id": "EP-171",
+   "module": "micWave",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/micWave/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:918"
+   ],
+   "javaSymbol": "micWaveList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:918",
+   "method": "GET|POST",
+   "id": "EP-172",
+   "module": "micWave",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/micWave/purse",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1066"
+   ],
+   "javaSymbol": "purseMicWave",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1066",
+   "method": "GET|POST",
+   "id": "EP-173",
+   "module": "micWave",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/micWave/use",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:102"
+   ],
+   "javaSymbol": "changeMicWaveState",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:102",
+   "method": "GET|POST",
+   "id": "EP-174",
+   "module": "micWave",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/mm/luckdraw/index.html",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:522"
+   ],
+   "javaSymbol": "getLotteryActivityPage",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:522",
+   "method": "GET|POST",
+   "id": "EP-175",
+   "module": "mm",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/modularization/game/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:538"
+   ],
+   "javaSymbol": "getModularizationGameConfig",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:538",
+   "method": "GET",
+   "id": "EP-176",
+   "module": "modularization",
+   "params": [
+    "ticket"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/multiple/room/mic/agree",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:934"
+   ],
+   "javaSymbol": "multiVideoAgreeUpMic",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:934",
+   "method": "GET|POST",
+   "id": "EP-177",
+   "module": "multiple",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/multiple/room/mic/apply",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:938"
+   ],
+   "javaSymbol": "multiVideoApplyUpMic",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:938",
+   "method": "GET|POST",
+   "id": "EP-178",
+   "module": "multiple",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/multiple/room/mic/apply/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:542"
+   ],
+   "javaSymbol": "getMultiConnectMicroApplyList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:542",
+   "method": "GET",
+   "id": "EP-179",
+   "module": "multiple",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/multiple/room/mic/cancel",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:942"
+   ],
+   "javaSymbol": "multiVideoCancelUpMic",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:942",
+   "method": "GET|POST",
+   "id": "EP-180",
+   "module": "multiple",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/multiple/room/mic/getMyMicStatus",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:946"
+   ],
+   "javaSymbol": "multiVideoGetMyMicStatus",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:946",
+   "method": "GET",
+   "id": "EP-181",
+   "module": "multiple",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/multiple/room/mic/reject",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:950"
+   ],
+   "javaSymbol": "multiVideoRejectUpMic",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:950",
+   "method": "GET|POST",
+   "id": "EP-182",
+   "module": "multiple",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/multiple/room/mic/setCanConnectMic",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1118"
+   ],
+   "javaSymbol": "roomMicSetCanConnectMic",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1118",
+   "method": "GET",
+   "id": "EP-183",
+   "module": "multiple",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/multiple/room/senders/rank",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:930"
+   ],
+   "javaSymbol": "multiContributeList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:930",
+   "method": "GET",
+   "id": "EP-184",
+   "module": "multiple",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/oauth/ticket",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:298"
+   ],
+   "javaSymbol": "getAuthTicket",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:298",
+   "method": "GET",
+   "id": "EP-185",
+   "module": "oauth",
+   "params": [
+    "issue_type"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/oauth/token",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:514"
+   ],
+   "javaSymbol": "getLoginResourceUrl",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:514",
+   "method": "POST",
+   "id": "EP-186",
+   "module": "oauth",
+   "params": [
+    "phone",
+    "client_id",
+    "username",
+    "password",
+    "grant_type",
+    "client_secret"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/official/app/block",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:970"
+   ],
+   "javaSymbol": "officialBlockUser",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:970",
+   "method": "GET|POST",
+   "id": "EP-187",
+   "module": "official",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/official/app/blockAnchor",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:958"
+   ],
+   "javaSymbol": "officialBlockAnchor",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:958",
+   "method": "GET|POST",
+   "id": "EP-188",
+   "module": "official",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/official/app/blockPublicChat",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:962"
+   ],
+   "javaSymbol": "officialBlockPublicChat",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:962",
+   "method": "GET|POST",
+   "id": "EP-189",
+   "module": "official",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/official/app/blockUpMic",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:966"
+   ],
+   "javaSymbol": "officialBlockUpMic",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:966",
+   "method": "GET|POST",
+   "id": "EP-190",
+   "module": "official",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/official/app/kickAnchor",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:974"
+   ],
+   "javaSymbol": "officialKickAnchor",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:974",
+   "method": "GET|POST",
+   "id": "EP-191",
+   "module": "official",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/official/app/resetInfo",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:978"
+   ],
+   "javaSymbol": "officialResetInfo",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:978",
+   "method": "GET|POST",
+   "id": "EP-192",
+   "module": "official",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/official/app/warn",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:982"
+   ],
+   "javaSymbol": "officialWarn",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:982",
+   "method": "GET|POST",
+   "id": "EP-193",
+   "module": "official",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/photo/delPhoto",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:182"
+   ],
+   "javaSymbol": "deletePhoto",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:182",
+   "method": "POST",
+   "id": "EP-194",
+   "module": "photo",
+   "params": [
+    "ticket",
+    "pid"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/photo/replace",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1086"
+   ],
+   "javaSymbol": "replacePhoto",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1086",
+   "method": "POST",
+   "id": "EP-195",
+   "module": "photo",
+   "params": [
+    "ticket",
+    "pid",
+    "photoStr"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/photo/update/sort",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1182"
+   ],
+   "javaSymbol": "sortPhoto",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1182",
+   "method": "POST",
+   "id": "EP-196",
+   "module": "photo",
+   "params": [
+    "ticket",
+    "pids"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/photo/upload",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:6"
+   ],
+   "javaSymbol": "addPhoto",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:6",
+   "method": "POST",
+   "id": "EP-197",
+   "module": "photo",
+   "params": [
+    "ticket",
+    "photoStr"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/purse/query",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:766"
+   ],
+   "javaSymbol": "getWalletInfos",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:766",
+   "method": "GET",
+   "id": "EP-198",
+   "module": "purse",
+   "params": [
+    "ticket"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/attention/attentions",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1110"
+   ],
+   "javaSymbol": "roomAttention",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1110",
+   "method": "POST",
+   "id": "EP-199",
+   "module": "room",
+   "params": [
+    "ticket",
+    "roomId"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/attention/checkAttentions",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:114"
+   ],
+   "javaSymbol": "checkAttention",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:114",
+   "method": "POST",
+   "id": "EP-200",
+   "module": "room",
+   "params": [
+    "ticket",
+    "roomId"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/attention/delAttentions",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:174"
+   ],
+   "javaSymbol": "deleteAttention",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:174",
+   "method": "POST",
+   "id": "EP-201",
+   "module": "room",
+   "params": [
+    "ticket",
+    "roomId"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/attention/v3/getRoomAttentionByUid",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:630"
+   ],
+   "javaSymbol": "getRoomAttentionById",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:630",
+   "method": "GET",
+   "id": "EP-202",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/beauty/sticker/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:638"
+   ],
+   "javaSymbol": "getRoomBeautyStickerList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:638",
+   "method": "GET",
+   "id": "EP-203",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/bg/custom",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1238"
+   ],
+   "javaSymbol": "uploadCustom",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1238",
+   "method": "GET|POST",
+   "id": "EP-204",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/bg/custom/information",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:374"
+   ],
+   "javaSymbol": "getCustomInfo",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:374",
+   "method": "GET",
+   "id": "EP-205",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/bg/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:634"
+   ],
+   "javaSymbol": "getRoomBackList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:634",
+   "method": "GET",
+   "id": "EP-206",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/black/report",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:122"
+   ],
+   "javaSymbol": "checkLiveWarnState",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:122",
+   "method": "GET|POST",
+   "id": "EP-207",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/connectMic/agree",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:22"
+   ],
+   "javaSymbol": "agreeMicroApply",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:22",
+   "method": "GET|POST",
+   "id": "EP-208",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/connectMic/apply",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:26"
+   ],
+   "javaSymbol": "applyLianMicro",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:26",
+   "method": "GET|POST",
+   "id": "EP-209",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/connectMic/cancel",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:66"
+   ],
+   "javaSymbol": "cancelLianMicroApply",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:66",
+   "method": "GET|POST",
+   "id": "EP-210",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/connectMic/getMyMicStatus",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:506"
+   ],
+   "javaSymbol": "getLianMicroStatus",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:506",
+   "method": "GET",
+   "id": "EP-211",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/connectMic/hangOut",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1010"
+   ],
+   "javaSymbol": "postHangOutConnectMic",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1010",
+   "method": "GET|POST",
+   "id": "EP-212",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/connectMic/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:534"
+   ],
+   "javaSymbol": "getMicApplyList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:534",
+   "method": "GET",
+   "id": "EP-213",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/connectMic/reject",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1078"
+   ],
+   "javaSymbol": "rejectMicroApply",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1078",
+   "method": "GET|POST",
+   "id": "EP-214",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/endLive",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:510"
+   ],
+   "javaSymbol": "getLiveRoomFinish",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:510",
+   "method": "GET|POST",
+   "id": "EP-215",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/enter/fail/report",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:378"
+   ],
+   "javaSymbol": "getEnterRoomFailReport",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:378",
+   "method": "GET|POST",
+   "id": "EP-216",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/front/check",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1114"
+   ],
+   "javaSymbol": "roomFrontCheck",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1114",
+   "method": "GET|POST",
+   "id": "EP-217",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/get",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:646"
+   ],
+   "javaSymbol": "getRoomInfo",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:646",
+   "method": "GET|POST",
+   "id": "EP-218",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/getClosedInfo",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:350"
+   ],
+   "javaSymbol": "getClosedInfo",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:350",
+   "method": "GET",
+   "id": "EP-219",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/kickIllegal",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1214"
+   ],
+   "javaSymbol": "upLoadExceptionUser",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1214",
+   "method": "POST",
+   "id": "EP-220",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/lucky/bag/create",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:166"
+   ],
+   "javaSymbol": "createRoomLuckyBag",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:166",
+   "method": "GET|POST",
+   "id": "EP-221",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/lucky/bag/detail",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:650"
+   ],
+   "javaSymbol": "getRoomLuckyDetailList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:650",
+   "method": "GET",
+   "id": "EP-222",
+   "module": "room",
+   "params": [
+    "roomId",
+    "pageNum",
+    "pageSize",
+    "luckyBagsId"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/lucky/bag/get",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:854"
+   ],
+   "javaSymbol": "initRoomLuckyBag",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:854",
+   "method": "GET",
+   "id": "EP-223",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/lucky/bag/grab",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:826"
+   ],
+   "javaSymbol": "grabRoomLuckyBag",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:826",
+   "method": "GET|POST",
+   "id": "EP-224",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/mic/change/background/status",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:954"
+   ],
+   "javaSymbol": "multiVideoSwitchForegroundState",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:954",
+   "method": "GET|POST",
+   "id": "EP-225",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/mic/change/media",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:110"
+   ],
+   "javaSymbol": "changedMicroMedia",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:110",
+   "method": "GET|POST",
+   "id": "EP-226",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/mic/in/room",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:894"
+   ],
+   "javaSymbol": "javaInRoom",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:894",
+   "method": "GET|POST",
+   "id": "EP-227",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/mic/lockmic",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:986"
+   ],
+   "javaSymbol": "operateMicroPhone",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:986",
+   "method": "GET|POST",
+   "id": "EP-228",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/mic/lockpos",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:778"
+   ],
+   "javaSymbol": "getlockMicroPhone",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:778",
+   "method": "GET|POST",
+   "id": "EP-229",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/movie/delete",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:170"
+   ],
+   "javaSymbol": "delRoomMovie",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:170",
+   "method": "GET",
+   "id": "EP-230",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/movie/get/player/info",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:686"
+   ],
+   "javaSymbol": "getRoomMoviePlayerInfo",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:686",
+   "method": "GET",
+   "id": "EP-231",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/movie/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:682"
+   ],
+   "javaSymbol": "getRoomMovieList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:682",
+   "method": "GET",
+   "id": "EP-232",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/movie/process",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1030"
+   ],
+   "javaSymbol": "processRoomMovie",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1030",
+   "method": "GET|POST",
+   "id": "EP-233",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/movie/seek/to",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1150"
+   ],
+   "javaSymbol": "seekRoomMovie",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1150",
+   "method": "GET|POST",
+   "id": "EP-234",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/movie/upload",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1250"
+   ],
+   "javaSymbol": "uploadRoomMovie",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1250",
+   "method": "GET|POST",
+   "id": "EP-235",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/movie/violation",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1278"
+   ],
+   "javaSymbol": "violationRoomMovie",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1278",
+   "method": "GET|POST",
+   "id": "EP-236",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/pk/cancel",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1126"
+   ],
+   "javaSymbol": "roomPkMatchCancel",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1126",
+   "method": "GET|POST",
+   "id": "EP-237",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/pk/finish",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1122"
+   ],
+   "javaSymbol": "roomPkInitiativeStop",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1122",
+   "method": "GET|POST",
+   "id": "EP-238",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/pk/invite",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:994"
+   ],
+   "javaSymbol": "pkInvite",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:994",
+   "method": "GET|POST",
+   "id": "EP-239",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/pk/invite/agency/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:482"
+   ],
+   "javaSymbol": "getInviteAgencyList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:482",
+   "method": "GET",
+   "id": "EP-240",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/pk/invite/agree",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:998"
+   ],
+   "javaSymbol": "pkInviteAgree",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:998",
+   "method": "GET|POST",
+   "id": "EP-241",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/pk/invite/follow/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:486"
+   ],
+   "javaSymbol": "getInviteFollowList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:486",
+   "method": "GET",
+   "id": "EP-242",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/pk/invite/recommend/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:562"
+   ],
+   "javaSymbol": "getPkRecommendList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:562",
+   "method": "GET",
+   "id": "EP-243",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/pk/invite/reject",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1002"
+   ],
+   "javaSymbol": "pkReject",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1002",
+   "method": "GET|POST",
+   "id": "EP-244",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/pk/invite/search",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:690"
+   ],
+   "javaSymbol": "getSearchList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:690",
+   "method": "GET",
+   "id": "EP-245",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/pk/ready",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1130"
+   ],
+   "javaSymbol": "roomPkMatchReady",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1130",
+   "method": "GET|POST",
+   "id": "EP-246",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/pk/senders/rank",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:990"
+   ],
+   "javaSymbol": "pkContributeList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:990",
+   "method": "GET",
+   "id": "EP-247",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/pk/start",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1134"
+   ],
+   "javaSymbol": "roomPkMatchStart",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1134",
+   "method": "GET|POST",
+   "id": "EP-248",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/pk/voice/cancel",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:30"
+   ],
+   "javaSymbol": "audioPKCancelMatching",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:30",
+   "method": "GET|POST",
+   "id": "EP-249",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/pk/voice/friend",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:290"
+   ],
+   "javaSymbol": "getAudioPkFriendsList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:290",
+   "method": "GET",
+   "id": "EP-250",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/pk/voice/handle",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:38"
+   ],
+   "javaSymbol": "audioPkAnswerInviteMatch",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:38",
+   "method": "GET",
+   "id": "EP-251",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/pk/voice/invite",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:46"
+   ],
+   "javaSymbol": "audioPkInviteMatch",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:46",
+   "method": "GET|POST",
+   "id": "EP-252",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/pk/voice/matching",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:34"
+   ],
+   "javaSymbol": "audioPKStartMatching",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:34",
+   "method": "GET|POST",
+   "id": "EP-253",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/pk/voice/pickMatching",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:50"
+   ],
+   "javaSymbol": "audioPkPickMatching",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:50",
+   "method": "GET|POST",
+   "id": "EP-254",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/pk/voice/push/room",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:42"
+   ],
+   "javaSymbol": "audioPkInitRoomPkData",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:42",
+   "method": "GET|POST",
+   "id": "EP-255",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/pk/voice/rank",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:286"
+   ],
+   "javaSymbol": "getAudioPKRankData",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:286",
+   "method": "GET|POST",
+   "id": "EP-256",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/queryIllegal",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:642"
+   ],
+   "javaSymbol": "getRoomIllegal",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:642",
+   "method": "GET",
+   "id": "EP-257",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/rocket/draw",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:194"
+   ],
+   "javaSymbol": "dutyRocketBlast",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:194",
+   "method": "GET|POST",
+   "id": "EP-258",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/rocket/reEnter",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1138"
+   ],
+   "javaSymbol": "roomRocketReEnter",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1138",
+   "method": "GET|POST",
+   "id": "EP-259",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/setRoomConnectMic",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1174"
+   ],
+   "javaSymbol": "setRoomConnectMic",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1174",
+   "method": "GET|POST",
+   "id": "EP-260",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/update",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1226"
+   ],
+   "javaSymbol": "updateRoomInfo",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1226",
+   "method": "GET|POST",
+   "id": "EP-261",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/updateByAdmin",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1218"
+   ],
+   "javaSymbol": "updateByAdimin",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1218",
+   "method": "GET|POST",
+   "id": "EP-262",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/userRole",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:746"
+   ],
+   "javaSymbol": "getUserRoomRole",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:746",
+   "method": "GET",
+   "id": "EP-263",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/room/video/channel/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:750"
+   ],
+   "javaSymbol": "getVideoChannel",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:750",
+   "method": "GET",
+   "id": "EP-264",
+   "module": "room",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/roomMission/missionView",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:654"
+   ],
+   "javaSymbol": "getRoomMission",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:654",
+   "method": "GET",
+   "id": "EP-265",
+   "module": "roomMission",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/roomMission/rank",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:662"
+   ],
+   "javaSymbol": "getRoomMissionRank",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:662",
+   "method": "GET",
+   "id": "EP-266",
+   "module": "roomMission",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/roomMission/reward",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:666"
+   ],
+   "javaSymbol": "getRoomMissionReward",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:666",
+   "method": "GET",
+   "id": "EP-267",
+   "module": "roomMission",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/roomMission/roomInfo",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:658"
+   ],
+   "javaSymbol": "getRoomMissionInfo",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:658",
+   "method": "GET",
+   "id": "EP-268",
+   "module": "roomMission",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/roomMode/cpInfo",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:670"
+   ],
+   "javaSymbol": "getRoomModeCpInfo",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:670",
+   "method": "GET",
+   "id": "EP-269",
+   "module": "roomMode",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/roomMode/info",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:678"
+   ],
+   "javaSymbol": "getRoomModelInfo",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:678",
+   "method": "GET",
+   "id": "EP-270",
+   "module": "roomMode",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/roomMode/light/control",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1158"
+   ],
+   "javaSymbol": "selectRoomModelLightMode",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1158",
+   "method": "GET",
+   "id": "EP-271",
+   "module": "roomMode",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/roomMode/musicList",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:674"
+   ],
+   "javaSymbol": "getRoomModeMusicList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:674",
+   "method": "GET",
+   "id": "EP-272",
+   "module": "roomMode",
+   "params": [
+    "ticket"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/roomMode/playMusic",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1178"
+   ],
+   "javaSymbol": "setRoomModePlayMusic",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1178",
+   "method": "POST",
+   "id": "EP-273",
+   "module": "roomMode",
+   "params": [
+    "roomId",
+    "type"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/roomMode/purchase",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1034"
+   ],
+   "javaSymbol": "purchaseRoomModel",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1034",
+   "method": "GET",
+   "id": "EP-274",
+   "module": "roomMode",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/roomMode/select",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1154"
+   ],
+   "javaSymbol": "selectRoomModel",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1154",
+   "method": "GET",
+   "id": "EP-275",
+   "module": "roomMode",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/roomMode/startPairing",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1186"
+   ],
+   "javaSymbol": "startPairing",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1186",
+   "method": "GET|POST",
+   "id": "EP-276",
+   "module": "roomMode",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/roomMode/startPairingTime",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:558"
+   ],
+   "javaSymbol": "getPairingTime",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:558",
+   "method": "GET",
+   "id": "EP-277",
+   "module": "roomMode",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/roomMode/stopPairing",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1194"
+   ],
+   "javaSymbol": "stopPairing",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1194",
+   "method": "GET",
+   "id": "EP-278",
+   "module": "roomMode",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/roomMode/unlockGift",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:326"
+   ],
+   "javaSymbol": "getBirthdayUnlockGift",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:326",
+   "method": "GET",
+   "id": "EP-279",
+   "module": "roomMode",
+   "params": [
+    "ticket",
+    "roomId"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/roomMode/upBirthdayMic",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:322"
+   ],
+   "javaSymbol": "getBirthdayProgress",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:322",
+   "method": "GET",
+   "id": "EP-280",
+   "module": "roomMode",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/search/roomV2",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1142"
+   ],
+   "javaSymbol": "roomSearch",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1142",
+   "method": "GET",
+   "id": "EP-281",
+   "module": "search",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/sensitiveWord/regex",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:694"
+   ],
+   "javaSymbol": "getSensitiveWord",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:694",
+   "method": "GET",
+   "id": "EP-282",
+   "module": "sensitiveWord",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/stat/user/ctrb/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:614"
+   ],
+   "javaSymbol": "getRankingXCList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:614",
+   "method": "GET",
+   "id": "EP-283",
+   "module": "stat",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/stat/user/getSupporter",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:706"
+   ],
+   "javaSymbol": "getSupporterList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:706",
+   "method": "GET",
+   "id": "EP-284",
+   "module": "stat",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/stat/user/rank",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:610"
+   ],
+   "javaSymbol": "getRankingList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:610",
+   "method": "GET",
+   "id": "EP-285",
+   "module": "stat",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/stat/user/voice/rank",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:294"
+   ],
+   "javaSymbol": "getAudioRoomContributeList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:294",
+   "method": "GET",
+   "id": "EP-286",
+   "module": "stat",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/stat/watch/history/clean",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:150"
+   ],
+   "javaSymbol": "clearWatchHistoryList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:150",
+   "method": "GET|POST",
+   "id": "EP-287",
+   "module": "stat",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/stat/watch/history/get",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:770"
+   ],
+   "javaSymbol": "getWatchHistoryList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:770",
+   "method": "GET",
+   "id": "EP-288",
+   "module": "stat",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/statistics/sticker",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1230"
+   ],
+   "javaSymbol": "updateStickerTime",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1230",
+   "method": "GET",
+   "id": "EP-289",
+   "module": "statistics",
+   "params": [
+    "id"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/theme/give",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:814"
+   ],
+   "javaSymbol": "giftThemeGive",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:814",
+   "method": "GET|POST",
+   "id": "EP-290",
+   "module": "theme",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/theme/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1198"
+   ],
+   "javaSymbol": "themeList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1198",
+   "method": "GET|POST",
+   "id": "EP-291",
+   "module": "theme",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/theme/purse",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1070"
+   ],
+   "javaSymbol": "purseTheme",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1070",
+   "method": "GET|POST",
+   "id": "EP-292",
+   "module": "theme",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/theme/use",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:106"
+   ],
+   "javaSymbol": "changeThemeState",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:106",
+   "method": "GET|POST",
+   "id": "EP-293",
+   "module": "theme",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/turn/add",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:902"
+   ],
+   "javaSymbol": "joinTurntable",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:902",
+   "method": "GET|POST",
+   "id": "EP-294",
+   "module": "turn",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/turn/details",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:714"
+   ],
+   "javaSymbol": "getTurntableInfo",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:714",
+   "method": "GET",
+   "id": "EP-295",
+   "module": "turn",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/turn/establish",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:14"
+   ],
+   "javaSymbol": "addTurntable",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:14",
+   "method": "GET|POST",
+   "id": "EP-296",
+   "module": "turn",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/turn/initial/information",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:718"
+   ],
+   "javaSymbol": "getTurntableInit",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:718",
+   "method": "GET",
+   "id": "EP-297",
+   "module": "turn",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/turn/start",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1190"
+   ],
+   "javaSymbol": "startTurntable",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1190",
+   "method": "GET|POST",
+   "id": "EP-298",
+   "module": "turn",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/turn/stop",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:158"
+   ],
+   "javaSymbol": "closeTurntable",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:158",
+   "method": "GET|POST",
+   "id": "EP-299",
+   "module": "turn",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/bind/status",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:722"
+   ],
+   "javaSymbol": "getUserBindAccountStatus",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:722",
+   "method": "GET",
+   "id": "EP-300",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/blacklist/add",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:18"
+   ],
+   "javaSymbol": "addUserBlackList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:18",
+   "method": "POST",
+   "id": "EP-301",
+   "module": "user",
+   "params": [
+    "tgUid",
+    "ticket",
+    "synRoomBlackList"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/blacklist/checkBothSides",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:342"
+   ],
+   "javaSymbol": "getCheckBlacklist",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:342",
+   "method": "GET",
+   "id": "EP-302",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/blacklist/del",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1082"
+   ],
+   "javaSymbol": "removeUserBlacklist",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1082",
+   "method": "POST",
+   "id": "EP-303",
+   "module": "user",
+   "params": [
+    "tgUid",
+    "ticket"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/blacklist/list",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:726"
+   ],
+   "javaSymbol": "getUserBlacklist",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:726",
+   "method": "GET",
+   "id": "EP-304",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/checkPwd",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:130"
+   ],
+   "javaSymbol": "checkPwd",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:130",
+   "method": "GET|POST",
+   "id": "EP-305",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/checkUserFansAndBlack",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:346"
+   ],
+   "javaSymbol": "getCheckUserFansAndBlack",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:346",
+   "method": "GET",
+   "id": "EP-306",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/checkUserInRoom",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:142"
+   ],
+   "javaSymbol": "checkUserInRoom",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:142",
+   "method": "GET",
+   "id": "EP-307",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/checkUserOperation",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:146"
+   ],
+   "javaSymbol": "checkUserOperation",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:146",
+   "method": "GET|POST",
+   "id": "EP-308",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/confirm",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:190"
+   ],
+   "javaSymbol": "doAuthVerifyCode",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:190",
+   "method": "GET|POST",
+   "id": "EP-309",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/cp/cpGift",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:370"
+   ],
+   "javaSymbol": "getCoupleGift",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:370",
+   "method": "GET",
+   "id": "EP-310",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/cp/del",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:178"
+   ],
+   "javaSymbol": "deleteCouple",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:178",
+   "method": "GET|POST",
+   "id": "EP-311",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/cp/my",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:222"
+   ],
+   "javaSymbol": "fetchMyCoupleList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:222",
+   "method": "GET",
+   "id": "EP-312",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/cp/top",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1210"
+   ],
+   "javaSymbol": "topCouple",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1210",
+   "method": "GET|POST",
+   "id": "EP-313",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/get/newUserGiftCart",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:550"
+   ],
+   "javaSymbol": "getNewUserWelfare",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:550",
+   "method": "GET",
+   "id": "EP-314",
+   "module": "user",
+   "params": [
+    "ticket"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/getQNToken",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:594"
+   ],
+   "javaSymbol": "getQiNiuRequestToken",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:594",
+   "method": "GET",
+   "id": "EP-315",
+   "module": "user",
+   "params": [
+    "ticket"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/giftPurse/drawGiftList",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:590"
+   ],
+   "javaSymbol": "getPoundEggRewords",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:590",
+   "method": "GET",
+   "id": "EP-316",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/giftPurse/getRank",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:582"
+   ],
+   "javaSymbol": "getPoundEggRank",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:582",
+   "method": "GET",
+   "id": "EP-317",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/giftPurse/record",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:586"
+   ],
+   "javaSymbol": "getPoundEggRewordRecord",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:586",
+   "method": "GET",
+   "id": "EP-318",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/giftPurse/ruleDescription",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:566"
+   ],
+   "javaSymbol": "getPlantBeanRuleList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:566",
+   "method": "GET",
+   "id": "EP-319",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/giftPurse/v1/getDrawConf",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:574"
+   ],
+   "javaSymbol": "getPoundCfg",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:574",
+   "method": "GET",
+   "id": "EP-320",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/giftPurse/v2/doFreeDraw",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1022"
+   ],
+   "javaSymbol": "poundEggFree",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1022",
+   "method": "GET|POST",
+   "id": "EP-321",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/giftPurse/v2/draw",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1018"
+   ],
+   "javaSymbol": "poundEgg",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1018",
+   "method": "GET|POST",
+   "id": "EP-322",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/giftPurse/v2/freeDrawTimes",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:578"
+   ],
+   "javaSymbol": "getPoundEggFreeTimes",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:578",
+   "method": "GET|POST",
+   "id": "EP-323",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/isBindPhone",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:886"
+   ],
+   "javaSymbol": "isPhones",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:886",
+   "method": "GET",
+   "id": "EP-324",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/isReceiveBindPhoneReward",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:890"
+   ],
+   "javaSymbol": "isReceiveBindPhoneReward",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:890",
+   "method": "GET",
+   "id": "EP-325",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/msg/restrict",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1254"
+   ],
+   "javaSymbol": "userMsgRestrict",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1254",
+   "method": "GET",
+   "id": "EP-326",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/phone/auth/replace",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:54"
+   ],
+   "javaSymbol": "binderPhoneByFirebaseAuth",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:54",
+   "method": "GET|POST",
+   "id": "EP-327",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/phone/auth/setPwd",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1262"
+   ],
+   "javaSymbol": "userSetPwdByFirebaseAuth",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1262",
+   "method": "GET|POST",
+   "id": "EP-328",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/replace",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:58"
+   ],
+   "javaSymbol": "binderPhoneByNetEaseAuth",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:58",
+   "method": "GET|POST",
+   "id": "EP-329",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/report/save",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1094"
+   ],
+   "javaSymbol": "reportUserUrl",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1094",
+   "method": "GET|POST",
+   "id": "EP-330",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/setting/v1/get",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:402"
+   ],
+   "javaSymbol": "getFocusMsgSwitch",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:402",
+   "method": "GET|POST",
+   "id": "EP-331",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/setting/v1/save",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1146"
+   ],
+   "javaSymbol": "saveFocusMsgSwitch",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1146",
+   "method": "GET|POST",
+   "id": "EP-332",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/smsState/upload",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1270"
+   ],
+   "javaSymbol": "userSmsStateUpload",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1270",
+   "method": "POST",
+   "id": "EP-333",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/third/bind",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1202"
+   ],
+   "javaSymbol": "thirdBind",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1202",
+   "method": "GET|POST",
+   "id": "EP-334",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/turingShield",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/api/ServerApi.java:18"
+   ],
+   "source": "com/tongdaxing/xchat_core/api/ServerApi.java:18",
+   "method": "GET|POST",
+   "id": "EP-335",
+   "module": "user",
+   "javaSymbol": "",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/update",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1234"
+   ],
+   "javaSymbol": "updateUserInfo",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1234",
+   "method": "POST",
+   "id": "EP-336",
+   "module": "user",
+   "params": [
+    "voiceUrl"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/update/current/language",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1222"
+   ],
+   "javaSymbol": "updateCurrentLanguage",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1222",
+   "method": "POST",
+   "id": "EP-337",
+   "module": "user",
+   "params": [
+    "ticket",
+    "updateLanguage"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/v2/checkPwd",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:134"
+   ],
+   "javaSymbol": "checkPwdV2",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:134",
+   "method": "GET",
+   "id": "EP-338",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/v2/setPwd",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1266"
+   ],
+   "javaSymbol": "userSetPwdByNetEaseAuth",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1266",
+   "method": "GET|POST",
+   "id": "EP-339",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/v3/get",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET",
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:734",
+    "com/tongdaxing/xchat_core/api/ServerApi.java:25"
+   ],
+   "javaSymbol": "getUserInfo",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:734",
+   "method": "GET",
+   "id": "EP-340",
+   "module": "user",
+   "params": [
+    "queryUid",
+    "ticket"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/user/v7/get",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:738"
+   ],
+   "javaSymbol": "getUserInfoWithVisit",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:738",
+   "method": "GET",
+   "id": "EP-341",
+   "module": "user",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/userroom/get",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:742"
+   ],
+   "javaSymbol": "getUserRoomInfo",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:742",
+   "method": "GET|POST",
+   "id": "EP-342",
+   "module": "userroom",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/userroom/out",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1258"
+   ],
+   "javaSymbol": "userRoomOut",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1258",
+   "method": "POST",
+   "id": "EP-343",
+   "module": "userroom",
+   "params": [
+    "ticket"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/usershare/save",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:698"
+   ],
+   "javaSymbol": "getShareRedPacket",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:698",
+   "method": "POST",
+   "id": "EP-344",
+   "module": "usershare",
+   "params": [
+    "shareType",
+    "sharePageId",
+    "token",
+    "targetUid"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/version/checkUpdateV2",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:138"
+   ],
+   "javaSymbol": "checkUpdate",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:138",
+   "method": "GET",
+   "id": "EP-345",
+   "module": "version",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/videoRoomAuth/getStatus",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1274"
+   ],
+   "javaSymbol": "videoRoomAuthStatus",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1274",
+   "method": "GET|POST",
+   "id": "EP-346",
+   "module": "videoRoomAuth",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/vip/getVipGrade",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:758"
+   ],
+   "javaSymbol": "getVipGrade",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:758",
+   "method": "GET",
+   "id": "EP-347",
+   "module": "vip",
+   "params": [
+    "ticket",
+    "scenes"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/vip/purse",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:1282"
+   ],
+   "javaSymbol": "vipPurse",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:1282",
+   "method": "POST",
+   "id": "EP-348",
+   "module": "vip",
+   "params": [
+    "ticket",
+    "vipGrade",
+    "vipDay"
+   ]
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/visitor/deleteRecord",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:186"
+   ],
+   "javaSymbol": "deleteVisitedRecord",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:186",
+   "method": "GET",
+   "id": "EP-349",
+   "module": "visitor",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/visitor/myVisitor",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:546"
+   ],
+   "javaSymbol": "getMyVisitorList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:546",
+   "method": "GET",
+   "id": "EP-350",
+   "module": "visitor",
+   "params": []
+  },
+  {
+   "service": "JAVA_WEB_URL",
+   "path": "/visitor/visited",
+   "baseUrl": "https://api.kiyolive.com/",
+   "methods": [
+    "GET|POST"
+   ],
+   "sources": [
+    "com/tongdaxing/xchat_core/UriProvider.java:762"
+   ],
+   "javaSymbol": "getVisitedList",
+   "source": "com/tongdaxing/xchat_core/UriProvider.java:762",
+   "method": "GET",
+   "id": "EP-351",
+   "module": "visitor",
+   "params": []
+  }
+ ]
+}

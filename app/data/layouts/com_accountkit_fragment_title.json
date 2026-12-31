@@ -1,0 +1,1 @@
+{"t":"ConstrainedLinearLayout","cls":"com.facebook.accountkit.ui.ConstrainedLinearLayout","bold":false,"kids":[{"t":"TextView","id":"com_accountkit_title","w":"match_parent","h":"wrap_content","mt":"30","mb":"10","bold":false,"gravity":"center","minh":"46"}]}

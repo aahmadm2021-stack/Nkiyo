@@ -1,0 +1,1 @@
+{"t":"merge","id":"material_clock_face","w":"256","h":"256","bold":false,"lgravity":"center","kids":[{"t":"ClockHandView","cls":"com.google.android.material.timepicker.ClockHandView","id":"material_clock_hand","w":"match_parent","h":"match_parent","bold":false,"c":{"tt":"parent","bb":"parent","ss":"parent","ee":"parent"}}]}

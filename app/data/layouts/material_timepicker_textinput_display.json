@@ -1,0 +1,1 @@
+{"t":"LinearLayout","w":"wrap_content","h":"wrap_content","pt":"8","bold":false,"kids":[{"t":"include","id":"material_hour_text_input","bold":false},{"t":"include","bold":false},{"t":"include","id":"material_minute_text_input","bold":false}]}

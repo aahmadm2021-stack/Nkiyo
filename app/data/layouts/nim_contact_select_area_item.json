@@ -1,0 +1,1 @@
+{"t":"RelativeLayout","w":"wrap_content","h":"wrap_content","bold":false,"kids":[{"t":"RecycledImageView","cls":"com.tongdaxing.erban.libcommon.widget.image.RecycledImageView","id":"contact_select_area_image","w":"30","h":"30","bold":false,"c":{"ss":"parent","ee":"parent","tt":"parent","bb":"parent"}}]}

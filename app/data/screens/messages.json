@@ -1,0 +1,35 @@
+{
+ "layout": "fragment_nim_recent_contacts",
+ "api": "messages",
+ "bind": {
+  "tv_title": {
+   "text": "title"
+  }
+ },
+ "repeat": {
+  "recycler_view": {
+   "layout": "nim_recent_contact_list_item",
+   "from": "list",
+   "map": {
+    "tv_nickname": {
+     "text": "nick"
+    },
+    "tv_message": {
+     "text": "lastMsg"
+    },
+    "tv_date_time": {
+     "text": "time"
+    },
+    "unread_number_tip": {
+     "text": "unread"
+    }
+   },
+   "widgets": {
+    "img_head": {
+     "type": "avatar",
+     "src": "avatar"
+    }
+   }
+  }
+ }
+}

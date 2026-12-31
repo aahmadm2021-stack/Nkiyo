@@ -1,0 +1,1 @@
+{"t":"FrameLayout","w":"match_parent","h":"match_parent","bold":false,"orient":"vertical","kids":[{"t":"CustomViewPager","cls":"com.netease.nim.uikit.common.widget.CustomViewPager","id":"view_pager_image","w":"match_parent","h":"match_parent","bold":false},{"t":"include","bold":false}]}

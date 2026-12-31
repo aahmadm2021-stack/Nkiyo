@@ -1,0 +1,1 @@
+{"t":"TextView","w":"match_parent","h":"40","pl":"?attr/listPreferredItemPaddingLeft","pr":"?attr/listPreferredItemPaddingRight","color":"?android:attr/textColorSecondary","bold":false,"gravity":"start|center_vertical","lines":"1"}

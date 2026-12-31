@@ -1,0 +1,1 @@
+{"t":"ConstrainedLinearLayout","cls":"com.facebook.accountkit.ui.ConstrainedLinearLayout","bold":false,"kids":[{"t":"Button","id":"com_accountkit_next_button","w":"match_parent","h":"wrap_content","text":"التالي","bold":false}]}

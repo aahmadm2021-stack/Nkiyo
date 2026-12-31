@@ -1,0 +1,2387 @@
+[
+{
+"name": "abc_action_bar_title_item"
+},
+{
+"name": "abc_action_bar_up_container"
+},
+{
+"name": "abc_action_menu_item_layout"
+},
+{
+"name": "abc_action_menu_layout"
+},
+{
+"name": "abc_action_mode_bar"
+},
+{
+"name": "abc_action_mode_close_item_material"
+},
+{
+"name": "abc_activity_chooser_view"
+},
+{
+"name": "abc_activity_chooser_view_list_item"
+},
+{
+"name": "abc_alert_dialog_button_bar_material"
+},
+{
+"name": "abc_alert_dialog_material"
+},
+{
+"name": "abc_alert_dialog_title_material"
+},
+{
+"name": "abc_cascading_menu_item_layout"
+},
+{
+"name": "abc_dialog_title_material"
+},
+{
+"name": "abc_expanded_menu_layout"
+},
+{
+"name": "abc_list_menu_item_checkbox"
+},
+{
+"name": "abc_list_menu_item_icon"
+},
+{
+"name": "abc_list_menu_item_layout"
+},
+{
+"name": "abc_list_menu_item_radio"
+},
+{
+"name": "abc_popup_menu_header_item_layout"
+},
+{
+"name": "abc_popup_menu_item_layout"
+},
+{
+"name": "abc_screen_content_include"
+},
+{
+"name": "abc_screen_simple"
+},
+{
+"name": "abc_screen_simple_overlay_action_mode"
+},
+{
+"name": "abc_screen_toolbar"
+},
+{
+"name": "abc_search_dropdown_item_icons_2line"
+},
+{
+"name": "abc_search_view"
+},
+{
+"name": "abc_select_dialog_material"
+},
+{
+"name": "abc_tooltip"
+},
+{
+"name": "activity_about"
+},
+{
+"name": "activity_add_music_list_item"
+},
+{
+"name": "activity_bill"
+},
+{
+"name": "activity_binder_account"
+},
+{
+"name": "activity_binder_phone_number"
+},
+{
+"name": "activity_common_web_view"
+},
+{
+"name": "activity_complete_info"
+},
+{
+"name": "activity_custom_room_background"
+},
+{
+"name": "activity_debug_lazy_fragment"
+},
+{
+"name": "activity_debug_play_lottie"
+},
+{
+"name": "activity_debug_tool"
+},
+{
+"name": "activity_dress_up_mall"
+},
+{
+"name": "activity_dress_up_mall_backpack"
+},
+{
+"name": "activity_feedback"
+},
+{
+"name": "activity_find_activity"
+},
+{
+"name": "activity_forget_psw"
+},
+{
+"name": "activity_gift_broadcast_list"
+},
+{
+"name": "activity_gift_broadcast_record_list"
+},
+{
+"name": "activity_gift_good_list_item"
+},
+{
+"name": "activity_gift_wall_state_edit_list_item"
+},
+{
+"name": "activity_gift_wall_state_eidt"
+},
+{
+"name": "activity_give_goods"
+},
+{
+"name": "activity_invitation_division"
+},
+{
+"name": "activity_invitation_people"
+},
+{
+"name": "activity_layout_attention_list"
+},
+{
+"name": "activity_layout_base_list"
+},
+{
+"name": "activity_layout_fans_list"
+},
+{
+"name": "activity_layout_friends_list"
+},
+{
+"name": "activity_layout_select_country"
+},
+{
+"name": "activity_local_music_list_item"
+},
+{
+"name": "activity_login_main"
+},
+{
+"name": "activity_lucky_bag_record_list_item"
+},
+{
+"name": "activity_lucky_bag_record_list_item_header"
+},
+{
+"name": "activity_main"
+},
+{
+"name": "activity_main_splash"
+},
+{
+"name": "activity_medal_list"
+},
+{
+"name": "activity_message_setting"
+},
+{
+"name": "activity_modify_info"
+},
+{
+"name": "activity_music_player_list"
+},
+{
+"name": "activity_my_visitors_list"
+},
+{
+"name": "activity_my_wallet_half_layout_list_item"
+},
+{
+"name": "activity_my_wallet_layout_list_item"
+},
+{
+"name": "activity_preview_theme"
+},
+{
+"name": "activity_pwd_login"
+},
+{
+"name": "activity_rank_contribute_list"
+},
+{
+"name": "activity_ranking_chat_list"
+},
+{
+"name": "activity_reset_pwd"
+},
+{
+"name": "activity_room"
+},
+{
+"name": "activity_room_chat"
+},
+{
+"name": "activity_room_finished"
+},
+{
+"name": "activity_room_play_tip"
+},
+{
+"name": "activity_room_seelct_background"
+},
+{
+"name": "activity_room_setting"
+},
+{
+"name": "activity_room_settings_by_audience"
+},
+{
+"name": "activity_scan_local_music_list"
+},
+{
+"name": "activity_search_room"
+},
+{
+"name": "activity_select_country_item"
+},
+{
+"name": "activity_send_gift"
+},
+{
+"name": "activity_settings"
+},
+{
+"name": "activity_share_to_fans"
+},
+{
+"name": "activity_share_to_list_item"
+},
+{
+"name": "activity_test_domain"
+},
+{
+"name": "activity_user_info"
+},
+{
+"name": "activity_user_info_modify"
+},
+{
+"name": "activity_user_invitation"
+},
+{
+"name": "activity_user_join_agency"
+},
+{
+"name": "activity_verify_login"
+},
+{
+"name": "activity_video_rank_list"
+},
+{
+"name": "activity_video_room_master_finished"
+},
+{
+"name": "activity_wallet_halfscreen"
+},
+{
+"name": "activity_wallet_normal"
+},
+{
+"name": "activity_watch_live_list_item"
+},
+{
+"name": "activity_watch_live_list_item_over"
+},
+{
+"name": "audio_room_online_item"
+},
+{
+"name": "ayp_default_player_ui"
+},
+{
+"name": "ayp_menu_item"
+},
+{
+"name": "ayp_player_menu"
+},
+{
+"name": "banner_page_item"
+},
+{
+"name": "banner_user_page_item"
+},
+{
+"name": "browser_actions_context_menu_page"
+},
+{
+"name": "browser_actions_context_menu_row"
+},
+{
+"name": "brvah_quick_view_load_more"
+},
+{
+"name": "bvp_layout"
+},
+{
+"name": "checkbox_faceu"
+},
+{
+"name": "com_accountkit_activity_layout"
+},
+{
+"name": "com_accountkit_confirmation_code_input"
+},
+{
+"name": "com_accountkit_fragment_confirmation_code_bottom"
+},
+{
+"name": "com_accountkit_fragment_confirmation_code_center"
+},
+{
+"name": "com_accountkit_fragment_confirmation_code_top"
+},
+{
+"name": "com_accountkit_fragment_email_login_bottom"
+},
+{
+"name": "com_accountkit_fragment_email_login_center"
+},
+{
+"name": "com_accountkit_fragment_email_login_text"
+},
+{
+"name": "com_accountkit_fragment_email_login_top"
+},
+{
+"name": "com_accountkit_fragment_email_verify_bottom"
+},
+{
+"name": "com_accountkit_fragment_email_verify_center"
+},
+{
+"name": "com_accountkit_fragment_error_bottom"
+},
+{
+"name": "com_accountkit_fragment_error_center"
+},
+{
+"name": "com_accountkit_fragment_phone_login_bottom"
+},
+{
+"name": "com_accountkit_fragment_phone_login_center"
+},
+{
+"name": "com_accountkit_fragment_phone_login_text"
+},
+{
+"name": "com_accountkit_fragment_phone_login_top"
+},
+{
+"name": "com_accountkit_fragment_resend_bottom"
+},
+{
+"name": "com_accountkit_fragment_sending_code_center"
+},
+{
+"name": "com_accountkit_fragment_sent_code_center"
+},
+{
+"name": "com_accountkit_fragment_static_content"
+},
+{
+"name": "com_accountkit_fragment_title"
+},
+{
+"name": "com_accountkit_fragment_verified_code_center"
+},
+{
+"name": "com_accountkit_fragment_verifying_code_center"
+},
+{
+"name": "com_accountkit_phone_country_code_item_layout"
+},
+{
+"name": "com_accountkit_phone_country_code_layout"
+},
+{
+"name": "com_facebook_activity_layout"
+},
+{
+"name": "com_facebook_device_auth_dialog_fragment"
+},
+{
+"name": "com_facebook_login_fragment"
+},
+{
+"name": "com_facebook_smart_device_dialog_fragment"
+},
+{
+"name": "com_facebook_tooltip_bubble"
+},
+{
+"name": "crop__activity_crop"
+},
+{
+"name": "crop__layout_done_cancel"
+},
+{
+"name": "custom_dialog"
+},
+{
+"name": "design_bottom_navigation_item"
+},
+{
+"name": "design_bottom_sheet_dialog"
+},
+{
+"name": "design_layout_snackbar"
+},
+{
+"name": "design_layout_snackbar_include"
+},
+{
+"name": "design_layout_tab_icon"
+},
+{
+"name": "design_layout_tab_text"
+},
+{
+"name": "design_menu_item_action_area"
+},
+{
+"name": "design_navigation_item"
+},
+{
+"name": "design_navigation_item_header"
+},
+{
+"name": "design_navigation_item_separator"
+},
+{
+"name": "design_navigation_item_subheader"
+},
+{
+"name": "design_navigation_menu"
+},
+{
+"name": "design_navigation_menu_item"
+},
+{
+"name": "design_text_input_end_icon"
+},
+{
+"name": "design_text_input_start_icon"
+},
+{
+"name": "dialog_audio_birthday_box_gift"
+},
+{
+"name": "dialog_audio_birthday_box_progress"
+},
+{
+"name": "dialog_audio_micro_apply_list"
+},
+{
+"name": "dialog_audio_pair_fail"
+},
+{
+"name": "dialog_audio_pair_success"
+},
+{
+"name": "dialog_audio_pk_invite_to_pk"
+},
+{
+"name": "dialog_audio_pk_match_success"
+},
+{
+"name": "dialog_audio_pk_pick_fail"
+},
+{
+"name": "dialog_audio_pk_result"
+},
+{
+"name": "dialog_audio_pk_result_with_reward"
+},
+{
+"name": "dialog_audio_pk_wait_invite"
+},
+{
+"name": "dialog_audio_pk_waiting_match"
+},
+{
+"name": "dialog_ban_behavior"
+},
+{
+"name": "dialog_ban_login"
+},
+{
+"name": "dialog_bottom_face"
+},
+{
+"name": "dialog_bottom_gift_rv"
+},
+{
+"name": "dialog_common_title"
+},
+{
+"name": "dialog_dress_up_preview_enter"
+},
+{
+"name": "dialog_dress_up_preview_room_chat_bg"
+},
+{
+"name": "dialog_game_level"
+},
+{
+"name": "dialog_gift_number"
+},
+{
+"name": "dialog_headwear_detail"
+},
+{
+"name": "dialog_input"
+},
+{
+"name": "dialog_lack_of_candy"
+},
+{
+"name": "dialog_layout_app_update_detail"
+},
+{
+"name": "dialog_layout_audio_pk_invite_friends_list"
+},
+{
+"name": "dialog_layout_become_couple"
+},
+{
+"name": "dialog_layout_binder_phone"
+},
+{
+"name": "dialog_layout_couple_list"
+},
+{
+"name": "dialog_layout_image_preview"
+},
+{
+"name": "dialog_layout_main_banner"
+},
+{
+"name": "dialog_layout_micro_model_switch"
+},
+{
+"name": "dialog_layout_month_first_charge_detail"
+},
+{
+"name": "dialog_layout_month_first_charge_success"
+},
+{
+"name": "dialog_layout_newbie_first_charge_detail"
+},
+{
+"name": "dialog_layout_newbie_first_charge_success"
+},
+{
+"name": "dialog_layout_paid_live_detail"
+},
+{
+"name": "dialog_layout_paid_live_list_detail"
+},
+{
+"name": "dialog_layout_paid_live_prepare"
+},
+{
+"name": "dialog_layout_pk_invite_wait"
+},
+{
+"name": "dialog_layout_pk_invited_info"
+},
+{
+"name": "dialog_layout_pk_invited_reject"
+},
+{
+"name": "dialog_layout_pk_item_banner"
+},
+{
+"name": "dialog_layout_pk_item_info"
+},
+{
+"name": "dialog_layout_pk_prepared_start"
+},
+{
+"name": "dialog_layout_pk_prepared_start_friend"
+},
+{
+"name": "dialog_layout_pk_prepared_start_search"
+},
+{
+"name": "dialog_layout_rank_area_list_item"
+},
+{
+"name": "dialog_layout_rank_contribute_area"
+},
+{
+"name": "dialog_layout_rank_game_list_rule"
+},
+{
+"name": "dialog_layout_rank_secret_rule"
+},
+{
+"name": "dialog_layout_room_banner"
+},
+{
+"name": "dialog_layout_room_contribute_list"
+},
+{
+"name": "dialog_layout_room_game_exit"
+},
+{
+"name": "dialog_layout_room_hour_rank_list"
+},
+{
+"name": "dialog_layout_room_level_contributer_rank"
+},
+{
+"name": "dialog_layout_room_level_info"
+},
+{
+"name": "dialog_layout_room_level_rank_rule"
+},
+{
+"name": "dialog_layout_room_level_task"
+},
+{
+"name": "dialog_layout_room_lucky_bag"
+},
+{
+"name": "dialog_layout_room_master_background"
+},
+{
+"name": "dialog_layout_room_model"
+},
+{
+"name": "dialog_layout_room_model_music_list"
+},
+{
+"name": "dialog_layout_room_model_music_mode"
+},
+{
+"name": "dialog_layout_room_model_tip"
+},
+{
+"name": "dialog_layout_room_movie_tip"
+},
+{
+"name": "dialog_layout_send_fee_room_gift"
+},
+{
+"name": "dialog_layout_upload_custom_room_background"
+},
+{
+"name": "dialog_lian_micro_apply"
+},
+{
+"name": "dialog_lian_micro_close"
+},
+{
+"name": "dialog_lian_micro_wait"
+},
+{
+"name": "dialog_live_room_faceunity"
+},
+{
+"name": "dialog_lotter_egg_info"
+},
+{
+"name": "dialog_lucky_bag_receive"
+},
+{
+"name": "dialog_lucky_bag_receive_detail"
+},
+{
+"name": "dialog_medal_info"
+},
+{
+"name": "dialog_message_image_preview"
+},
+{
+"name": "dialog_micro_apply_list"
+},
+{
+"name": "dialog_open_live_verify"
+},
+{
+"name": "dialog_paid_live_detail_list_item"
+},
+{
+"name": "dialog_paid_live_list_detail_list_item"
+},
+{
+"name": "dialog_paid_live_prepare_list_item"
+},
+{
+"name": "dialog_plant_bean"
+},
+{
+"name": "dialog_plant_common_list"
+},
+{
+"name": "dialog_plant_result_list"
+},
+{
+"name": "dialog_popup_bill_filter"
+},
+{
+"name": "dialog_record_voice"
+},
+{
+"name": "dialog_room_function"
+},
+{
+"name": "dialog_room_game_func"
+},
+{
+"name": "dialog_room_model_renewal"
+},
+{
+"name": "dialog_room_seelct_background"
+},
+{
+"name": "dialog_room_topic"
+},
+{
+"name": "dialog_share"
+},
+{
+"name": "dialog_shop_use_rules"
+},
+{
+"name": "dialog_sign_in_mission"
+},
+{
+"name": "dialog_sign_in_reward"
+},
+{
+"name": "dialog_turntable_create"
+},
+{
+"name": "dialog_turntable_game"
+},
+{
+"name": "dialog_turntable_out"
+},
+{
+"name": "dialog_turntable_win"
+},
+{
+"name": "dialog_user_info"
+},
+{
+"name": "dialog_user_info_preview"
+},
+{
+"name": "dialog_video_room_master_exit"
+},
+{
+"name": "dress_up_magic_indicator_item"
+},
+{
+"name": "fragment_audio_pk_create_pk_dialog"
+},
+{
+"name": "fragment_audio_room_detail"
+},
+{
+"name": "fragment_bill_base"
+},
+{
+"name": "fragment_continents_detail_list_item"
+},
+{
+"name": "fragment_debug_lazy_item"
+},
+{
+"name": "fragment_dress_up_mall"
+},
+{
+"name": "fragment_dress_up_mall_list_item"
+},
+{
+"name": "fragment_find_exercise_list"
+},
+{
+"name": "fragment_find_infomation"
+},
+{
+"name": "fragment_game_room_detail"
+},
+{
+"name": "fragment_gift_broadcast_list"
+},
+{
+"name": "fragment_home_attention"
+},
+{
+"name": "fragment_home_live_pager"
+},
+{
+"name": "fragment_home_popular_pager"
+},
+{
+"name": "fragment_layout_rank_game_list_item"
+},
+{
+"name": "fragment_layout_rank_list_decoration"
+},
+{
+"name": "fragment_layout_rank_list_head"
+},
+{
+"name": "fragment_layout_rank_list_item"
+},
+{
+"name": "fragment_layout_room_level_info"
+},
+{
+"name": "fragment_layout_room_level_info_new"
+},
+{
+"name": "fragment_layout_room_level_reward"
+},
+{
+"name": "fragment_layout_room_level_task"
+},
+{
+"name": "fragment_list_bill_record_item"
+},
+{
+"name": "fragment_live_preview"
+},
+{
+"name": "fragment_loading"
+},
+{
+"name": "fragment_me_main"
+},
+{
+"name": "fragment_medal_list_item"
+},
+{
+"name": "fragment_network_error"
+},
+{
+"name": "fragment_nim_recent_contacts"
+},
+{
+"name": "fragment_no_data"
+},
+{
+"name": "fragment_private_chat"
+},
+{
+"name": "fragment_rank_contribute_game_list"
+},
+{
+"name": "fragment_rank_contribute_game_list_group"
+},
+{
+"name": "fragment_rank_contribute_game_list_group_item"
+},
+{
+"name": "fragment_rank_contribute_game_list_group_item_record_header"
+},
+{
+"name": "fragment_rank_contribute_game_list_group_item_record_normal"
+},
+{
+"name": "fragment_rank_contribute_game_list_group_record"
+},
+{
+"name": "fragment_rank_contribute_game_record"
+},
+{
+"name": "fragment_rank_contribute_list"
+},
+{
+"name": "fragment_rank_contribute_list_item_wealth"
+},
+{
+"name": "fragment_rank_game_list"
+},
+{
+"name": "fragment_rank_list"
+},
+{
+"name": "fragment_ranking_chat_list"
+},
+{
+"name": "fragment_recent_list"
+},
+{
+"name": "fragment_reload"
+},
+{
+"name": "fragment_room_chat"
+},
+{
+"name": "fragment_room_gift_list"
+},
+{
+"name": "fragment_room_lucky_bag"
+},
+{
+"name": "fragment_video_master_multi_room_detail"
+},
+{
+"name": "fragment_video_master_room_detail"
+},
+{
+"name": "fragment_video_rank_list_header"
+},
+{
+"name": "fragment_video_rank_list_item"
+},
+{
+"name": "fragment_video_slave_multi_room_detail"
+},
+{
+"name": "fragment_video_slave_room_detail"
+},
+{
+"name": "fragment_visitor_list"
+},
+{
+"name": "fragment_world_lucky_bag"
+},
+{
+"name": "home_magic_indicator_item"
+},
+{
+"name": "home_sub_magic_indicator_item"
+},
+{
+"name": "image_layout_multi_touch"
+},
+{
+"name": "ime_base_split_test_activity"
+},
+{
+"name": "ime_secondary_split_test_activity"
+},
+{
+"name": "indicator_ranking_item"
+},
+{
+"name": "invitation_item"
+},
+{
+"name": "item_audio_pk_invite_friends"
+},
+{
+"name": "item_audio_pk_mine_rank"
+},
+{
+"name": "item_audio_pk_rank"
+},
+{
+"name": "item_avatar_stack"
+},
+{
+"name": "item_beauty_filter"
+},
+{
+"name": "item_beauty_sticker"
+},
+{
+"name": "item_charge_first_reward"
+},
+{
+"name": "item_chat_ranking_list"
+},
+{
+"name": "item_coin_rain_top"
+},
+{
+"name": "item_combo_gift_layout"
+},
+{
+"name": "item_custom_chat_room_bg"
+},
+{
+"name": "item_domain_list"
+},
+{
+"name": "item_game_full_tip_text"
+},
+{
+"name": "item_gift_broadcast_banner_type"
+},
+{
+"name": "item_gift_broadcast_type"
+},
+{
+"name": "item_group"
+},
+{
+"name": "item_home_chat_attention_empty"
+},
+{
+"name": "item_home_live_room"
+},
+{
+"name": "item_home_live_room_hot"
+},
+{
+"name": "item_language_list"
+},
+{
+"name": "item_letter_gift_s1"
+},
+{
+"name": "item_letter_gift_s2"
+},
+{
+"name": "item_letter_gift_s3"
+},
+{
+"name": "item_lucky_gift_bar_layout"
+},
+{
+"name": "item_micro_apply_connecting"
+},
+{
+"name": "item_micro_apply_normal"
+},
+{
+"name": "item_mine_main_agency"
+},
+{
+"name": "item_mine_main_common"
+},
+{
+"name": "item_mine_main_gift"
+},
+{
+"name": "item_mine_main_item_divider"
+},
+{
+"name": "item_mine_main_top"
+},
+{
+"name": "item_mine_main_vip"
+},
+{
+"name": "item_mine_one"
+},
+{
+"name": "item_mine_two"
+},
+{
+"name": "item_mine_wear_badge"
+},
+{
+"name": "item_normal_chat_room_bg"
+},
+{
+"name": "item_plant_bean_rank_list"
+},
+{
+"name": "item_plant_bean_record"
+},
+{
+"name": "item_plant_bean_reward_record"
+},
+{
+"name": "item_plant_bean_rule"
+},
+{
+"name": "item_plant_reward_list"
+},
+{
+"name": "item_private_chat"
+},
+{
+"name": "item_rank_wear_badge"
+},
+{
+"name": "item_room_banner"
+},
+{
+"name": "item_room_birthday_gift"
+},
+{
+"name": "item_room_bottom_function"
+},
+{
+"name": "item_room_exception_user"
+},
+{
+"name": "item_room_level_contribution_rank"
+},
+{
+"name": "item_room_level_manager"
+},
+{
+"name": "item_room_level_reward"
+},
+{
+"name": "item_room_level_task"
+},
+{
+"name": "item_room_level_title"
+},
+{
+"name": "item_room_model"
+},
+{
+"name": "item_room_model_music_list"
+},
+{
+"name": "item_room_model_renewal_btn"
+},
+{
+"name": "item_room_model_seat"
+},
+{
+"name": "item_room_movie_upload_list"
+},
+{
+"name": "item_rv_friend_black_list"
+},
+{
+"name": "item_sign_in_mission"
+},
+{
+"name": "item_status_banner_exercise"
+},
+{
+"name": "item_turntable_create_money"
+},
+{
+"name": "item_turntable_create_people"
+},
+{
+"name": "item_user_info_dressup_wall_content"
+},
+{
+"name": "item_user_info_empty_hint"
+},
+{
+"name": "item_user_info_gift_wall_content"
+},
+{
+"name": "item_user_info_gift_wall_divider"
+},
+{
+"name": "item_user_info_head"
+},
+{
+"name": "item_user_info_medal_wall_content"
+},
+{
+"name": "item_user_info_photo_content"
+},
+{
+"name": "item_user_info_title"
+},
+{
+"name": "item_visitor_group"
+},
+{
+"name": "item_visitor_list_my_visit"
+},
+{
+"name": "item_visitor_list_over"
+},
+{
+"name": "item_visitor_list_who_visit"
+},
+{
+"name": "item_widget_medal_wear"
+},
+{
+"name": "layout_audio_pk_progressbar"
+},
+{
+"name": "layout_avatar_headwear"
+},
+{
+"name": "layout_base"
+},
+{
+"name": "layout_base_list"
+},
+{
+"name": "layout_base_mvp_list"
+},
+{
+"name": "layout_bill_item_view"
+},
+{
+"name": "layout_common_divider"
+},
+{
+"name": "layout_common_popup_dialog"
+},
+{
+"name": "layout_common_popup_dialog_button"
+},
+{
+"name": "layout_common_popup_dialog_divider"
+},
+{
+"name": "layout_common_select_popup_dialog"
+},
+{
+"name": "layout_couple_list_item"
+},
+{
+"name": "layout_dialog_invite_up_micro_waiting"
+},
+{
+"name": "layout_dialog_letter"
+},
+{
+"name": "layout_dialog_letter_1"
+},
+{
+"name": "layout_dialog_letter_2"
+},
+{
+"name": "layout_dialog_letter_3"
+},
+{
+"name": "layout_dialog_live_check_warn"
+},
+{
+"name": "layout_dialog_multi_guest_rule"
+},
+{
+"name": "layout_dialog_multi_micro_apply"
+},
+{
+"name": "layout_dialog_multi_micro_settings"
+},
+{
+"name": "layout_dialog_multi_user_info"
+},
+{
+"name": "layout_dialog_pk_matching"
+},
+{
+"name": "layout_dialog_pk_prepare_connect"
+},
+{
+"name": "layout_dialog_pk_prepare_rule"
+},
+{
+"name": "layout_dialog_room_continents"
+},
+{
+"name": "layout_dialog_room_exception_user"
+},
+{
+"name": "layout_dialog_room_hour_rank_rule"
+},
+{
+"name": "layout_dialog_room_movie_list"
+},
+{
+"name": "layout_dialog_room_movie_upload"
+},
+{
+"name": "layout_dialog_video_room_online"
+},
+{
+"name": "layout_dialog_vip"
+},
+{
+"name": "layout_egg_rank_list"
+},
+{
+"name": "layout_empty_micro_apply_list"
+},
+{
+"name": "layout_empty_view"
+},
+{
+"name": "layout_game_room_bottom_view"
+},
+{
+"name": "layout_gift_msg"
+},
+{
+"name": "layout_home_live_foot"
+},
+{
+"name": "layout_home_live_head"
+},
+{
+"name": "layout_home_live_with_border_head"
+},
+{
+"name": "layout_input_msg"
+},
+{
+"name": "layout_item_bill_filter"
+},
+{
+"name": "layout_item_select_popup"
+},
+{
+"name": "layout_live_join_msg"
+},
+{
+"name": "layout_lucky_gift_view"
+},
+{
+"name": "layout_message_tab_view"
+},
+{
+"name": "layout_mic_apply_tips"
+},
+{
+"name": "layout_micro_user_info"
+},
+{
+"name": "layout_msg_view_holder_content"
+},
+{
+"name": "layout_msg_view_holder_gift"
+},
+{
+"name": "layout_msg_view_holder_lottery"
+},
+{
+"name": "layout_msg_view_holder_new_fans"
+},
+{
+"name": "layout_msg_view_holder_new_user_welfare"
+},
+{
+"name": "layout_msg_view_holder_online"
+},
+{
+"name": "layout_msg_view_holder_thank_letter"
+},
+{
+"name": "layout_multi_micro_apply_list_item"
+},
+{
+"name": "layout_multi_room_invite_list_item"
+},
+{
+"name": "layout_ok_cancel_dialog"
+},
+{
+"name": "layout_ok_dialog"
+},
+{
+"name": "layout_ok_dialog_big_tip"
+},
+{
+"name": "layout_pic_login_dialog"
+},
+{
+"name": "layout_progress_dialog"
+},
+{
+"name": "layout_rank_top_three_card_view"
+},
+{
+"name": "layout_room_audio_bottom_view"
+},
+{
+"name": "layout_room_contribute_list_item"
+},
+{
+"name": "layout_room_hour_list_item"
+},
+{
+"name": "layout_room_video_master_bottom_view"
+},
+{
+"name": "layout_room_video_multi_master_bottom_view"
+},
+{
+"name": "layout_room_video_slave_bottom_view"
+},
+{
+"name": "layout_transparent"
+},
+{
+"name": "layout_video_micro_guest"
+},
+{
+"name": "layout_webview_bottom_sheet"
+},
+{
+"name": "layout_widget_animation_player_view"
+},
+{
+"name": "layout_widget_audio_birthday_dec"
+},
+{
+"name": "layout_widget_audio_date_connect"
+},
+{
+"name": "layout_widget_audio_micro_bitrhday_1"
+},
+{
+"name": "layout_widget_audio_micro_bitrhday_2"
+},
+{
+"name": "layout_widget_audio_micro_bitrhday_3"
+},
+{
+"name": "layout_widget_audio_micro_date"
+},
+{
+"name": "layout_widget_audio_micro_kalaoke_2"
+},
+{
+"name": "layout_widget_audio_micro_karaoke_1"
+},
+{
+"name": "layout_widget_audio_micro_karaoke_3"
+},
+{
+"name": "layout_widget_audio_micro_motion"
+},
+{
+"name": "layout_widget_audio_micro_normal"
+},
+{
+"name": "layout_widget_audio_micro_normal15"
+},
+{
+"name": "layout_widget_audio_micro_normal30"
+},
+{
+"name": "layout_widget_audio_micro_pair"
+},
+{
+"name": "layout_widget_audio_pair_console"
+},
+{
+"name": "layout_widget_audio_pk_contribution_avatar"
+},
+{
+"name": "layout_widget_audio_pk_float"
+},
+{
+"name": "layout_widget_audio_pk_panel"
+},
+{
+"name": "layout_widget_audio_pk_panel_avatar"
+},
+{
+"name": "layout_widget_audio_pk_panel_user_info"
+},
+{
+"name": "layout_widget_audio_room_movie_controll_view"
+},
+{
+"name": "layout_widget_badge_list_item"
+},
+{
+"name": "layout_widget_banner_view"
+},
+{
+"name": "layout_widget_clear_screen_point"
+},
+{
+"name": "layout_widget_coin_rain"
+},
+{
+"name": "layout_widget_coin_rain_banner"
+},
+{
+"name": "layout_widget_coin_rain_non"
+},
+{
+"name": "layout_widget_coin_rain_success"
+},
+{
+"name": "layout_widget_coming_msg"
+},
+{
+"name": "layout_widget_couple_banner"
+},
+{
+"name": "layout_widget_couple_detail"
+},
+{
+"name": "layout_widget_dynamic_view"
+},
+{
+"name": "layout_widget_game_full_tip_banner"
+},
+{
+"name": "layout_widget_gift_badge"
+},
+{
+"name": "layout_widget_gift_effects"
+},
+{
+"name": "layout_widget_gift_effects_play_view"
+},
+{
+"name": "layout_widget_gift_tab_view_item"
+},
+{
+"name": "layout_widget_gift_tick_wallet_float"
+},
+{
+"name": "layout_widget_home_item"
+},
+{
+"name": "layout_widget_home_with_border_item"
+},
+{
+"name": "layout_widget_lazy_gift_view"
+},
+{
+"name": "layout_widget_level_labels"
+},
+{
+"name": "layout_widget_load_transition"
+},
+{
+"name": "layout_widget_lucky_bag_banner"
+},
+{
+"name": "layout_widget_lucky_bag_float"
+},
+{
+"name": "layout_widget_lucky_bag_type"
+},
+{
+"name": "layout_widget_lucky_gift_full_tip"
+},
+{
+"name": "layout_widget_lucky_pound"
+},
+{
+"name": "layout_widget_lucky_pound_banner"
+},
+{
+"name": "layout_widget_ludo_game"
+},
+{
+"name": "layout_widget_message_operation_view"
+},
+{
+"name": "layout_widget_minimize"
+},
+{
+"name": "layout_widget_multi_audio_micro"
+},
+{
+"name": "layout_widget_music_player_view"
+},
+{
+"name": "layout_widget_online_member"
+},
+{
+"name": "layout_widget_pk_connect"
+},
+{
+"name": "layout_widget_pk_micro_item"
+},
+{
+"name": "layout_widget_pk_page_detail"
+},
+{
+"name": "layout_widget_pk_timer"
+},
+{
+"name": "layout_widget_render_indicator_view"
+},
+{
+"name": "layout_widget_room_game_background"
+},
+{
+"name": "layout_widget_room_game_micro"
+},
+{
+"name": "layout_widget_room_level_task_float"
+},
+{
+"name": "layout_widget_room_tickets_detail"
+},
+{
+"name": "layout_widget_seats"
+},
+{
+"name": "layout_widget_sex"
+},
+{
+"name": "layout_widget_tab"
+},
+{
+"name": "layout_widget_tab_item"
+},
+{
+"name": "layout_widget_theme_item"
+},
+{
+"name": "layout_widget_turntable_float"
+},
+{
+"name": "layout_widget_user_info_guild"
+},
+{
+"name": "layout_widget_user_info_supporter"
+},
+{
+"name": "layout_widget_user_live"
+},
+{
+"name": "layout_widget_user_medals"
+},
+{
+"name": "layout_widget_video_pk_progress"
+},
+{
+"name": "layout_widget_voice_seek_view"
+},
+{
+"name": "layout_widget_youtube_view"
+},
+{
+"name": "list_expend_bonus_item"
+},
+{
+"name": "list_income_bonus_title"
+},
+{
+"name": "list_item_attention_ordinary_seat"
+},
+{
+"name": "list_item_attention_premium_seat"
+},
+{
+"name": "list_item_chatrrom_audio_pk_challenge"
+},
+{
+"name": "list_item_chatrrom_audio_pk_result"
+},
+{
+"name": "list_item_chatrrom_image_with_medal"
+},
+{
+"name": "list_item_chatrrom_msg"
+},
+{
+"name": "list_item_chatrrom_msg_with_medal"
+},
+{
+"name": "list_item_face"
+},
+{
+"name": "list_item_fan_ordinary_seat"
+},
+{
+"name": "list_item_fan_premium_seat"
+},
+{
+"name": "list_item_friend_ordinary_seat"
+},
+{
+"name": "list_item_friend_premium_seat"
+},
+{
+"name": "list_item_gift"
+},
+{
+"name": "list_item_gift_avatar"
+},
+{
+"name": "list_item_guest_micro"
+},
+{
+"name": "list_item_online_user_normal"
+},
+{
+"name": "list_item_online_user_normal_empty"
+},
+{
+"name": "list_item_online_user_normal_title"
+},
+{
+"name": "list_item_online_user_vip_empty"
+},
+{
+"name": "list_item_online_user_vip_title"
+},
+{
+"name": "list_item_room_black"
+},
+{
+"name": "list_item_room_more"
+},
+{
+"name": "list_item_room_normal"
+},
+{
+"name": "list_item_search"
+},
+{
+"name": "list_item_vip_ordinary_seats_empty"
+},
+{
+"name": "list_item_vip_ordinary_seats_title"
+},
+{
+"name": "list_item_vip_premium_seats_empty"
+},
+{
+"name": "list_item_vip_premium_seats_title"
+},
+{
+"name": "m3_alert_dialog"
+},
+{
+"name": "m3_alert_dialog_actions"
+},
+{
+"name": "m3_alert_dialog_title"
+},
+{
+"name": "m3_auto_complete_simple_item"
+},
+{
+"name": "material_chip_input_combo"
+},
+{
+"name": "material_clock_display"
+},
+{
+"name": "material_clock_display_divider"
+},
+{
+"name": "material_clock_period_toggle"
+},
+{
+"name": "material_clockface_textview"
+},
+{
+"name": "material_clockface_view"
+},
+{
+"name": "material_radial_view_group"
+},
+{
+"name": "material_textinput_timepicker"
+},
+{
+"name": "material_time_chip"
+},
+{
+"name": "material_time_input"
+},
+{
+"name": "material_timepicker"
+},
+{
+"name": "material_timepicker_dialog"
+},
+{
+"name": "material_timepicker_textinput_display"
+},
+{
+"name": "medal_home_indicator"
+},
+{
+"name": "messenger_button_send_blue_large"
+},
+{
+"name": "messenger_button_send_blue_round"
+},
+{
+"name": "messenger_button_send_blue_small"
+},
+{
+"name": "messenger_button_send_white_large"
+},
+{
+"name": "messenger_button_send_white_round"
+},
+{
+"name": "messenger_button_send_white_small"
+},
+{
+"name": "month_first_charge_indicator"
+},
+{
+"name": "msg_list_fetch_load_more"
+},
+{
+"name": "mtrl_alert_dialog"
+},
+{
+"name": "mtrl_alert_dialog_actions"
+},
+{
+"name": "mtrl_alert_dialog_title"
+},
+{
+"name": "mtrl_alert_select_dialog_item"
+},
+{
+"name": "mtrl_alert_select_dialog_multichoice"
+},
+{
+"name": "mtrl_alert_select_dialog_singlechoice"
+},
+{
+"name": "mtrl_auto_complete_simple_item"
+},
+{
+"name": "mtrl_calendar_day"
+},
+{
+"name": "mtrl_calendar_day_of_week"
+},
+{
+"name": "mtrl_calendar_days_of_week"
+},
+{
+"name": "mtrl_calendar_horizontal"
+},
+{
+"name": "mtrl_calendar_month"
+},
+{
+"name": "mtrl_calendar_month_labeled"
+},
+{
+"name": "mtrl_calendar_month_navigation"
+},
+{
+"name": "mtrl_calendar_months"
+},
+{
+"name": "mtrl_calendar_vertical"
+},
+{
+"name": "mtrl_calendar_year"
+},
+{
+"name": "mtrl_layout_snackbar"
+},
+{
+"name": "mtrl_layout_snackbar_include"
+},
+{
+"name": "mtrl_navigation_rail_item"
+},
+{
+"name": "mtrl_picker_actions"
+},
+{
+"name": "mtrl_picker_dialog"
+},
+{
+"name": "mtrl_picker_fullscreen"
+},
+{
+"name": "mtrl_picker_header_dialog"
+},
+{
+"name": "mtrl_picker_header_fullscreen"
+},
+{
+"name": "mtrl_picker_header_selection_text"
+},
+{
+"name": "mtrl_picker_header_title_text"
+},
+{
+"name": "mtrl_picker_header_toggle"
+},
+{
+"name": "mtrl_picker_text_input_date"
+},
+{
+"name": "mtrl_picker_text_input_date_range"
+},
+{
+"name": "multi_detail_contribute_list_item"
+},
+{
+"name": "multi_normal_micro_item"
+},
+{
+"name": "nim_action_bar_right_clickable_tv"
+},
+{
+"name": "nim_actions_item_layout"
+},
+{
+"name": "nim_advanced_team_announce"
+},
+{
+"name": "nim_advanced_team_announce_list_item"
+},
+{
+"name": "nim_advanced_team_create_announce"
+},
+{
+"name": "nim_advanced_team_info_activity"
+},
+{
+"name": "nim_advanced_team_info_divider_item"
+},
+{
+"name": "nim_advanced_team_member_info_layout"
+},
+{
+"name": "nim_advanced_team_nickname_activity"
+},
+{
+"name": "nim_ait_contact_label_item"
+},
+{
+"name": "nim_ait_contact_robot_item"
+},
+{
+"name": "nim_ait_contact_team_member_item"
+},
+{
+"name": "nim_capture_video_activity"
+},
+{
+"name": "nim_contact_select_area_item"
+},
+{
+"name": "nim_contacts_abc_item"
+},
+{
+"name": "nim_contacts_select"
+},
+{
+"name": "nim_contacts_select_item"
+},
+{
+"name": "nim_crop_image_activity"
+},
+{
+"name": "nim_custom_dialog_list_item"
+},
+{
+"name": "nim_easy_alert_dialog_bottom_button"
+},
+{
+"name": "nim_easy_alert_dialog_default_layout"
+},
+{
+"name": "nim_easy_alert_dialog_title"
+},
+{
+"name": "nim_easy_alert_dialog_with_listview"
+},
+{
+"name": "nim_easy_progress_dialog"
+},
+{
+"name": "nim_emoji_item"
+},
+{
+"name": "nim_emoji_layout"
+},
+{
+"name": "nim_menu_dialog"
+},
+{
+"name": "nim_menu_dialog_item"
+},
+{
+"name": "nim_message_activity"
+},
+{
+"name": "nim_message_activity_actions_layout"
+},
+{
+"name": "nim_message_activity_bottom_layout"
+},
+{
+"name": "nim_message_activity_text_layout"
+},
+{
+"name": "nim_message_fragment"
+},
+{
+"name": "nim_message_item"
+},
+{
+"name": "nim_message_item_audio"
+},
+{
+"name": "nim_message_item_invite_anchor"
+},
+{
+"name": "nim_message_item_notification"
+},
+{
+"name": "nim_message_item_picture"
+},
+{
+"name": "nim_message_item_share_fans"
+},
+{
+"name": "nim_message_item_text"
+},
+{
+"name": "nim_message_item_thumb_progress_bar_text"
+},
+{
+"name": "nim_message_item_unknown"
+},
+{
+"name": "nim_new_message_tip_layout"
+},
+{
+"name": "nim_pick_image_activity"
+},
+{
+"name": "nim_picker_album_activity"
+},
+{
+"name": "nim_picker_image_folder_activity"
+},
+{
+"name": "nim_picker_image_preview_activity"
+},
+{
+"name": "nim_picker_images_fragment"
+},
+{
+"name": "nim_picker_photo_grid_item"
+},
+{
+"name": "nim_picker_photofolder_item"
+},
+{
+"name": "nim_popup_menu_list_black_item"
+},
+{
+"name": "nim_popup_menu_list_item"
+},
+{
+"name": "nim_preview_image_from_camera_activity"
+},
+{
+"name": "nim_preview_image_from_local_activity"
+},
+{
+"name": "nim_preview_image_layout_multi_touch"
+},
+{
+"name": "nim_read_recipt_layout"
+},
+{
+"name": "nim_recent_contact_list_item"
+},
+{
+"name": "nim_recent_contacts"
+},
+{
+"name": "nim_sticker_picker_view"
+},
+{
+"name": "nim_team_info_activity"
+},
+{
+"name": "nim_team_info_divider_item"
+},
+{
+"name": "nim_team_member_grid_layout"
+},
+{
+"name": "nim_team_member_item"
+},
+{
+"name": "nim_team_member_list_layout"
+},
+{
+"name": "nim_team_name_activity"
+},
+{
+"name": "nim_user_profile_toggle_item"
+},
+{
+"name": "nim_voice_trans_layout"
+},
+{
+"name": "nim_watch_media_download_progress_layout"
+},
+{
+"name": "nim_watch_picture_activity"
+},
+{
+"name": "nim_watch_video_activity"
+},
+{
+"name": "notification_media_action"
+},
+{
+"name": "notification_media_cancel_action"
+},
+{
+"name": "notification_template_big_media"
+},
+{
+"name": "notification_template_big_media_custom"
+},
+{
+"name": "notification_template_big_media_narrow"
+},
+{
+"name": "notification_template_big_media_narrow_custom"
+},
+{
+"name": "notification_template_lines_media"
+},
+{
+"name": "notification_template_media"
+},
+{
+"name": "notification_template_media_custom"
+},
+{
+"name": "notification_template_part_chronometer"
+},
+{
+"name": "notification_template_part_time"
+},
+{
+"name": "pager_navigator_layout"
+},
+{
+"name": "pager_navigator_layout_no_scroll"
+},
+{
+"name": "pk_detail_contribute_list_item"
+},
+{
+"name": "ps_activity_container"
+},
+{
+"name": "ps_album_folder_item"
+},
+{
+"name": "ps_alert_dialog"
+},
+{
+"name": "ps_bottom_nav_bar"
+},
+{
+"name": "ps_common_dialog"
+},
+{
+"name": "ps_complete_selected_layout"
+},
+{
+"name": "ps_custom_preview_image"
+},
+{
+"name": "ps_dialog_camera_selected"
+},
+{
+"name": "ps_empty"
+},
+{
+"name": "ps_fragment_preview"
+},
+{
+"name": "ps_fragment_selector"
+},
+{
+"name": "ps_item_grid_audio"
+},
+{
+"name": "ps_item_grid_camera"
+},
+{
+"name": "ps_item_grid_image"
+},
+{
+"name": "ps_item_grid_video"
+},
+{
+"name": "ps_preview_audio"
+},
+{
+"name": "ps_preview_gallery_item"
+},
+{
+"name": "ps_preview_image"
+},
+{
+"name": "ps_preview_video"
+},
+{
+"name": "ps_remind_dialog"
+},
+{
+"name": "ps_title_bar"
+},
+{
+"name": "ps_window_folder"
+},
+{
+"name": "room_banner_page_item"
+},
+{
+"name": "room_invite_list_item_layout"
+},
+{
+"name": "room_topic_edit"
+},
+{
+"name": "select_dialog_item_material"
+},
+{
+"name": "select_dialog_multichoice_material"
+},
+{
+"name": "select_dialog_singlechoice_material"
+},
+{
+"name": "simple_load_more"
+},
+{
+"name": "support_simple_spinner_dropdown_item"
+},
+{
+"name": "test_action_chip"
+},
+{
+"name": "test_chip_zero_corner_radius"
+},
+{
+"name": "test_design_checkbox"
+},
+{
+"name": "test_design_radiobutton"
+},
+{
+"name": "test_exposed_dropdown_menu"
+},
+{
+"name": "test_navigation_bar_item_layout"
+},
+{
+"name": "test_reflow_chipgroup"
+},
+{
+"name": "test_toolbar"
+},
+{
+"name": "test_toolbar_custom_background"
+},
+{
+"name": "test_toolbar_elevation"
+},
+{
+"name": "test_toolbar_surface"
+},
+{
+"name": "text_view_with_line_height_from_appearance"
+},
+{
+"name": "text_view_with_line_height_from_layout"
+},
+{
+"name": "text_view_with_line_height_from_style"
+},
+{
+"name": "text_view_with_theme_line_height"
+},
+{
+"name": "text_view_without_line_height"
+},
+{
+"name": "timepicker_layout"
+},
+{
+"name": "timepicker_line"
+},
+{
+"name": "timepicker_toolbar"
+},
+{
+"name": "tv_flowlayout_anchor_tag"
+},
+{
+"name": "tv_flowlayout_menu_search"
+},
+{
+"name": "ucrop_activity_multiple"
+},
+{
+"name": "ucrop_activity_photobox"
+},
+{
+"name": "ucrop_aspect_ratio"
+},
+{
+"name": "ucrop_controls"
+},
+{
+"name": "ucrop_fragment_photobox"
+},
+{
+"name": "ucrop_gallery_adapter_item"
+},
+{
+"name": "ucrop_layout_rotate_wheel"
+},
+{
+"name": "ucrop_layout_scale_wheel"
+},
+{
+"name": "ucrop_view"
+},
+{
+"name": "user_info_indicator"
+},
+{
+"name": "utils_toast_view"
+},
+{
+"name": "video_room_online_item"
+},
+{
+"name": "view_item_barrage"
+},
+{
+"name": "view_rank_head_first_item"
+},
+{
+"name": "view_record_voice_bar"
+},
+{
+"name": "view_room_loading_mask"
+},
+{
+"name": "view_stub_rank_head_first_item"
+},
+{
+"name": "view_user_dialog_info"
+},
+{
+"name": "watch_history_item_group"
+}
+]

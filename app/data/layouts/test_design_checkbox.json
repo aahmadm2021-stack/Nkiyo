@@ -1,0 +1,1 @@
+{"t":"LinearLayout","w":"wrap_content","h":"wrap_content","bold":false,"kids":[{"t":"CheckBox","id":"test_checkbox_android_button_tint","w":"wrap_content","h":"wrap_content","bold":false,"bg":"?android:attr/colorBackground"},{"t":"CheckBox","id":"test_checkbox_app_button_tint","w":"wrap_content","h":"wrap_content","bold":false,"bg":"?android:attr/colorBackground"}]}

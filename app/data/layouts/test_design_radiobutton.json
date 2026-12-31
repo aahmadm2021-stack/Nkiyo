@@ -1,0 +1,1 @@
+{"t":"LinearLayout","w":"wrap_content","h":"wrap_content","bold":false,"kids":[{"t":"RadioButton","id":"test_radiobutton_android_button_tint","w":"wrap_content","h":"wrap_content","bold":false,"bg":"?android:attr/colorBackground"},{"t":"RadioButton","id":"test_radiobutton_app_button_tint","w":"wrap_content","h":"wrap_content","bold":false,"bg":"?android:attr/colorBackground"}]}

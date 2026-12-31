@@ -1,0 +1,1 @@
+{"t":"LinearLayout","w":"match_parent","h":"wrap_content","p":"12","bold":false,"orient":"horizontal","kids":[{"t":"TextView","id":"text","w":"match_parent","h":"wrap_content","size":"16","color":"rgba(34,34,34,1.000)","bold":false,"gravity":"center"}]}

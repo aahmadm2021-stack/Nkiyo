@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>معرض الشاشات — Kiyo</title>
+<link rel="stylesheet" href="css/app.css">
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; background:#14121a; color:#eee; font-family:'Noto Naskh Arabic','Segoe UI',Roboto,sans-serif; }
+  header { position:sticky; top:0; z-index:5; background:#1b1824; padding:12px 16px;
+           display:flex; gap:10px; align-items:center; flex-wrap:wrap; border-bottom:1px solid #2b2637; }
+  h1 { font-size:16px; margin:0; color:#FED700; }
+  input { background:#241f31; border:1px solid #3a3348; color:#fff; padding:8px 12px;
+          border-radius:10px; font:inherit; min-width:220px; }
+  .chips { display:flex; gap:6px; flex-wrap:wrap; }
+  .chip { background:#241f31; border:1px solid #3a3348; color:#cfc7e0; padding:5px 10px;
+          border-radius:999px; cursor:pointer; font-size:12px; }
+  .chip.on { background:#FED700; color:#191420; border-color:#FED700; font-weight:700; }
+  .count { margin-inline-start:auto; font-size:12px; color:#9a92ad; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(190px,1fr));
+          gap:16px; padding:16px; }
+  .card { background:#1b1824; border:1px solid #2b2637; border-radius:14px; overflow:hidden; }
+  .card h2 { font-size:11px; margin:0; padding:7px 9px; color:#b9b1cc; font-weight:500;
+             direction:ltr; text-align:left; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .dev { position:relative; width:180px; height:370px; margin:0 auto 10px; background:#fff;
+         border-radius:12px; overflow:hidden; }
+  .dev .inner { position:absolute; top:0; left:0; width:360px; height:740px;
+                transform:scale(.5); transform-origin:top left; background:#fff; }
+  .dev a { position:absolute; inset:0; z-index:3; }
+  .ph { display:flex; align-items:center; justify-content:center; height:100%; color:#bbb;
+        font-size:12px; background:#0f0d14; }
+  #galleryRoot{position:fixed;top:54px;left:0;right:0;bottom:0;overflow:auto;background:#14121a;z-index:9999}
+  header{position:fixed;top:0;left:0;right:0;z-index:10000}
+  #galleryRoot header{position:sticky}
+</style>
+</head>
+<body>
+<header>
+  <h1>معرض الشاشات — 795 تخطيطاً من الحزمة</h1>
+  <input id="q" placeholder="ابحث باسم الشاشة…" autocomplete="off">
+  <div class="chips" id="chips"></div>
+  <span class="count" id="count"></span>
+</header>
+<div id="galleryRoot"><div class="grid" id="grid"></div></div>
+
+<script type="module" src="js/gallery.js"></script>
+</body></html>

@@ -1,0 +1,36 @@
+{
+  "layout": "fragment_home_live_pager",
+  "api": "homeBasic",
+  "widgets": {
+    "mi_home_indicator": {
+      "type": "magicIndicator",
+      "tabs": "tabs",
+      "active": "$hot"
+    }
+  },
+  "pages": {
+    "indicator": "mi_home_indicator",
+    "host": "vp_home_content",
+    "default": "homePopular",
+    "map": {
+      "follow": "homeFollow",
+      "hot": "homePopular",
+      "country": "homePopular",
+      "chat": "homeFollow"
+    }
+  },
+  "actions": {
+    "user_scan_iv": [
+      {
+        "type": "go",
+        "to": "discover"
+      }
+    ],
+    "iv_start_live": [
+      {
+        "type": "toast",
+        "text": "ابدأ البث"
+      }
+    ]
+  }
+}

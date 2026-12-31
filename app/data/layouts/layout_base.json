@@ -1,0 +1,1 @@
+{"t":"LinearLayout","id":"baseRootView","w":"match_parent","h":"match_parent","bold":false,"orient":"vertical","kids":[{"t":"FrameLayout","id":"baseContentView","w":"match_parent","h":"match_parent","bold":false}]}

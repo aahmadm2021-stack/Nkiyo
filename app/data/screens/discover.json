@@ -1,0 +1,59 @@
+{
+  "layout": "fragment_find_infomation",
+  "api": "discover",
+  "bind": {},
+  "actions": {
+    "tv_exercise_more": [
+      {
+        "type": "toast",
+        "text": "المزيد"
+      }
+    ]
+  },
+  "widgets": {
+    "b_discoveries_1": {
+      "type": "banner",
+      "src": "discoveries.0.bg"
+    },
+    "b_discoveries_2": {
+      "type": "banner",
+      "src": "discoveries.1.bg"
+    },
+    "b_exercise_1": {
+      "type": "banner",
+      "src": "exercise.0.bg"
+    },
+    "b_exercise_2": {
+      "type": "banner",
+      "src": "exercise.1.bg"
+    }
+  },
+  "timeline": [
+    {
+      "at": 0,
+      "show": [
+        "ic_discoveries_default",
+        "ic_discoveries_loading",
+        "ic_exercise_default",
+        "ic_exercise_loading"
+      ]
+    },
+    {
+      "at": 1100,
+      "hide": [
+        "ic_discoveries_default",
+        "ic_discoveries_loading",
+        "ic_exercise_default",
+        "ic_exercise_loading"
+      ],
+      "show": [
+        "b_discoveries_1",
+        "b_discoveries_2",
+        "b_exercise_1",
+        "b_exercise_2",
+        "tv_exercise_status1",
+        "tv_exercise_status2"
+      ]
+    }
+  ]
+}

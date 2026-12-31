@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>شاشة</title>
+<link rel="stylesheet" href="css/app.css">
+<style>
+  body{margin:0;background:#14121a;color:#e8e4f0;font-family:'Noto Naskh Arabic','Segoe UI',Roboto,sans-serif}
+  .bar{position:sticky;top:0;z-index:20;display:flex;gap:8px;align-items:center;padding:8px 12px;
+       background:#1b1824;border-bottom:1px solid #2b2637;flex-wrap:wrap}
+  .bar b{color:#FED700;font-size:13px}
+  .bar .meta{font-size:11px;color:#9a92ad}
+  button{background:#241f31;color:#dcd5ea;border:1px solid #3a3348;border-radius:9px;
+         padding:6px 11px;cursor:pointer;font:inherit;font-size:12px}
+  button:hover{border-color:#FED700}
+  button.on{background:#2f7d4f;border-color:#2f7d4f;color:#fff}
+  main{display:flex;gap:18px;padding:16px;align-items:flex-start;justify-content:center;flex-wrap:wrap}
+  #dev{position:relative;width:360px;height:740px;background:#fff;border-radius:18px;overflow:hidden;
+       box-shadow:0 12px 44px rgba(0,0,0,.55);flex:0 0 auto}
+  aside{width:330px;max-width:100%;background:#1b1824;border:1px solid #2b2637;border-radius:14px;
+        padding:12px 14px;font-size:12px;line-height:1.7}
+  aside h3{margin:12px 0 4px;font-size:12px;color:#FED700}
+  aside code{background:#241f31;padding:1px 5px;border-radius:5px;direction:ltr;display:inline-block;font-size:11px}
+  .row{display:flex;justify-content:space-between;gap:8px;border-bottom:1px dashed #2b2637;padding:3px 0}
+  .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#999}
+  /* app.css يقيّد الصفحة بإطار الهاتف؛ هنا نريد صفحة كاملة */
+  html,body{display:block!important;width:auto!important;height:auto!important;
+            min-height:100vh!important;overflow:auto!important;background:#14121a!important;
+            align-items:initial!important;justify-content:initial!important}
+</style></head>
+<body>
+<div class="bar">
+  <button id="prev">‹ السابق</button>
+  <b id="title">…</b>
+  <span class="meta" id="sub"></span>
+  <button id="next">التالي ›</button>
+  <button id="mark">✓ تمت المراجعة</button>
+  <span class="meta" id="progress"></span>
+  <a href="screens.html" style="color:#9a92ad;font-size:12px;margin-inline-start:auto">← الفهرس</a>
+</div>
+<main>
+  <div id="dev"><div class="ph">…</div></div>
+  <aside id="info"></aside>
+</main>
+<script type="module">
+import { renderLayout, loadLayout, relayout } from './js/xmlscreen.js';
+
+const params = new URLSearchParams(location.search);
+const list = await fetch('data/screens.json').then(r => r.json());
+const items = list.screens;
+let i = Math.max(0, items.findIndex(s => s.layout === params.get('l')));
+if (i < 0) i = 0;
+
+const KEY = 'kiyo-reviewed';
+const reviewed = new Set(JSON.parse(localStorage.getItem(KEY) || '[]'));
+
+const dev = document.getElementById('dev');
+const info = document.getElementById('info');
+
+function counts(tree) {
+  const a = new Set(), t = new Set(), ids = new Set();
+  (function walk(n) {
+    if (!n || typeof n !== 'object') return;
+    if (Array.isArray(n)) return n.forEach(walk);
+    if (n.src) a.add(n.src);
+    if (n.text && String(n.text).trim()) t.add(String(n.text).trim());
+    if (n.id) ids.add(n.id);
+    Object.values(n).forEach(walk);
+  })(tree);
+  return { assets: [...a], texts: [...t], ids: [...ids] };
+}
+
+async function show(idx) {
+  i = (idx + items.length) % items.length;
+  const s = items[i];
+  history.replaceState(null, '', `?l=${encodeURIComponent(s.layout)}`);
+  document.getElementById('title').textContent = s.layout;
+  document.getElementById('sub').textContent =
+    `#${s.index} / ${items.length} · ${s.type} · ${s.role}`;
+  document.getElementById('progress').textContent =
+    `تمت مراجعة ${reviewed.size} من ${items.length}`;
+  document.getElementById('mark').classList.toggle('on', reviewed.has(s.layout));
+
+  dev.innerHTML = '<div class="ph">…</div>';
+  let tree = null;
+  try {
+    tree = await loadLayout(s.layout);
+    dev.innerHTML = '';
+    renderLayout(tree, dev);
+    relayout(dev);
+    requestAnimationFrame(() => relayout(dev));
+  } catch (e) {
+    dev.innerHTML = '<div class="ph">تعذّر العرض</div>';
+  }
+
+  const c = tree ? counts(tree) : { assets: [], texts: [], ids: [] };
+  const users = (s.users || []).map(u =>
+    `<div class="row"><code>${u.class}</code><span>${u.kind}</span></div>`).join('');
+  info.innerHTML = `
+    <h3>التخطيط</h3>
+    <div class="row"><span>الملف</span><code>res/layout/${s.layout}.xml</code></div>
+    <div class="row"><span>النوع</span><span>${s.type}</span></div>
+    <div class="row"><span>الدور</span><span>${s.role}</span></div>
+    <h3>الأصناف المستخدمة (${s.userCount})</h3>${users || '<div class="row">—</div>'}
+    <h3>المحتوى</h3>
+    <div class="row"><span>عناصر بمعرّف</span><span>${c.ids.length}</span></div>
+    <div class="row"><span>أصول</span><span>${c.assets.length}</span></div>
+    <div class="row"><span>نصوص</span><span>${c.texts.length}</span></div>
+    ${c.texts.length ? `<h3>النصوص الظاهرة</h3><div>${c.texts.slice(0, 8).map(t => `• ${t}`).join('<br>')}</div>` : ''}
+    ${c.ids.length ? `<h3>المعرّفات</h3><div>${c.ids.slice(0, 10).map(t => `<code>${t}</code>`).join(' ')}</div>` : ''}
+  `;
+}
+
+document.getElementById('prev').onclick = () => show(i - 1);
+document.getElementById('next').onclick = () => show(i + 1);
+document.getElementById('mark').onclick = () => {
+  const s = items[i];
+  reviewed.has(s.layout) ? reviewed.delete(s.layout) : reviewed.add(s.layout);
+  localStorage.setItem(KEY, JSON.stringify([...reviewed]));
+  show(i);
+};
+addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight') show(i - 1);
+  if (e.key === 'ArrowLeft') show(i + 1);
+});
+show(i);
+</script>
+</body></html>

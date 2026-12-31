@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kiyo</string>
+    <string name="tab_home">الرئيسية</string>
+    <string name="tab_discover">اكتشاف</string>
+    <string name="tab_message">الرسائل</string>
+    <string name="tab_me">ملفي</string>
+    <string name="login_title">أهلاً بك في Kiyo</string>
+    <string name="login_sub">سجّل برقم هاتفك وابدأ الغرف الصوتية</string>
+    <string name="phone_hint">رقم الهاتف</string>
+    <string name="code_hint">رمز التحقق</string>
+    <string name="send_code">إرسال الرمز</string>
+    <string name="login">دخول</string>
+    <string name="loading">جارٍ التحميل…</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="error_net">تعذّر الاتصال بالخادم</string>
+    <string name="empty_rooms">لا توجد غرف الآن</string>
+    <string name="home_online">%1$d متصل الآن</string>
+    <string name="room_online">%1$d مستمع</string>
+    <string name="room_mic_apply">طلب المايك</string>
+    <string name="room_mic_leave">مغادرة المقعد</string>
+    <string name="room_chat_hint">اكتب رسالة…</string>
+    <string name="send">إرسال</string>
+    <string name="gift">هدية</string>
+    <string name="gift_send">أرسل</string>
+    <string name="coins">%1$d عملة</string>
+    <string name="me_wallet">المحفظة</string>
+    <string name="me_vip">VIP</string>
+    <string name="me_settings">الإعدادات</string>
+    <string name="wallet_title">المحفظة</string>
+    <string name="balance">الرصيد</string>
+    <string name="recharge">شحن</string>
+    <string name="vip_title">مستويات VIP</string>
+    <string name="discover_title">اكتشاف الغرف</string>
+    <string name="search_hint">ابحث عن غرفة</string>
+    <string name="messages_title">المحادثات</string>
+    <string name="no_messages">لا توجد محادثات بعد</string>
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_about">حول التطبيق</string>
+    <string name="settings_server">عنوان الخادم</string>
+    <string name="channel_name">غرفة الدردشة</string>
+    <string name="channel_desc">إشعارات الدردشة الصوتية</string>
+    <string name="logout">تسجيل الخروج</string>
+</resources>

@@ -1,0 +1,812 @@
+[
+ {
+  "resourceId": "bg_dress_up_mall_top",
+  "name": "装扮商城顶部背景图",
+  "type": 1,
+  "format": "png",
+  "file": "assets/remote/img/bg_dress_up_mall_top.png",
+  "size": 304950,
+  "sha256": "0cda81f830adf276d271bf248200f2b6810095c2ee29faf46b52f66d80478cc5",
+  "source": "https://res.kiyolive.com/Fnb7hm_C45MYbeCTCucIKDzmTuw_"
+ },
+ {
+  "resourceId": "bg_dress_up_my_top",
+  "name": "装扮商城我的背包顶部背景图",
+  "type": 1,
+  "format": "png",
+  "file": "assets/remote/img/bg_dress_up_my_top.png",
+  "size": 76001,
+  "sha256": "bc5f97efe33c615e89a707c15bee2b30f56eb9f29e54b6d227a23bf2d884059f",
+  "source": "https://res.kiyolive.com/FuDqUPaYjuyNRy1a-oLRIVE7ni8C"
+ },
+ {
+  "resourceId": "bg_letter_1_1",
+  "name": "感谢信背景图1-生日",
+  "type": 1,
+  "format": "png",
+  "file": "assets/remote/img/bg_letter_1_1.png",
+  "size": 126534,
+  "sha256": "7c4345217267ac191b3c5204ba6aaa002afe5ecfc3b0ff8587d29ddded69e445",
+  "source": "https://res.kiyolive.com/FuGum6guKueIl2SiSGDkkymmhmps"
+ },
+ {
+  "resourceId": "bg_letter_1_2",
+  "name": "感谢信背景图2-生日",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_letter_1_2.webp",
+  "size": 88656,
+  "sha256": "97002747eb58f33f52eac62146f6e804874b99fa7c09002e455f9f3fcc8f3423",
+  "source": "https://res.kiyolive.com/FqFVg52W7fvhSEK8ar383YtEwxnK"
+ },
+ {
+  "resourceId": "bg_letter_1_3",
+  "name": "感谢信背景图3-生日",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_letter_1_3.webp",
+  "size": 76804,
+  "sha256": "d9fb54a131d00917b63b51111cd2a45cf237ee5f2067003b5869b2b7fa701d6b",
+  "source": "https://res.kiyolive.com/Fnz3sHzUMfAtnsOoBePDu61X6V3h"
+ },
+ {
+  "resourceId": "bg_letter_1_4",
+  "name": "感谢信背景图4-生日",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_letter_1_4.webp",
+  "size": 24166,
+  "sha256": "88e180dc19dd76bd56d27c659df557b595b1db6924499e0c9cba498bdfeba5f1",
+  "source": "https://res.kiyolive.com/FruAzbOCgfaIkNcx9jNacNT4NYvJ"
+ },
+ {
+  "resourceId": "bg_letter_2_1",
+  "name": "感谢信背景图1-成为超管",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_letter_2_1.webp",
+  "size": 76942,
+  "sha256": "ed4f853d68cc09b63c167b8837a6427fc6b9c7dd91b7bc35eeabeac633db68c6",
+  "source": "https://res.kiyolive.com/Fo22aMO-ZlrMf5fQ62f24aJs29DD"
+ },
+ {
+  "resourceId": "bg_letter_2_2",
+  "name": "感谢信背景图2-成为超管",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_letter_2_2.webp",
+  "size": 90542,
+  "sha256": "7e87571c5bb680af40471019ddf3fac6677a97badb8d92443af4c009825851e2",
+  "source": "https://res.kiyolive.com/Fn4pIB7NsclV9HAnKVmNo6S1mWOf"
+ },
+ {
+  "resourceId": "bg_letter_2_3",
+  "name": "感谢信背景图3-成为超管",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_letter_2_3.webp",
+  "size": 77594,
+  "sha256": "c06dcee922462c1acda07349ed7b14a33a918dd4b113179c1fddfa6c73266fb7",
+  "source": "https://res.kiyolive.com/FrI-JJxauF5EW18Y19mjyAqEb71a"
+ },
+ {
+  "resourceId": "bg_letter_2_4",
+  "name": "感谢信背景图4-成为超管",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_letter_2_4.webp",
+  "size": 22858,
+  "sha256": "0413a7544fd42b2ebc379f2fa7fcaa8242899e18da605b65a5ff46f1d48a3168",
+  "source": "https://res.kiyolive.com/Fqbq15my4Ks34hiKitAhK5D3_ZIY"
+ },
+ {
+  "resourceId": "bg_letter_3_1",
+  "name": "感谢信背景图3-超管周年",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_letter_3_1.webp",
+  "size": 85936,
+  "sha256": "b5311cfdfb2155ca6ae950d0df57b9657d8cacb60eebf05873c3a3ccb6cc1aae",
+  "source": "https://res.kiyolive.com/FnDGKBvGvs_Lm9BqoSVOudAY3kxo"
+ },
+ {
+  "resourceId": "bg_letter_3_2",
+  "name": "感谢信背景图2-超管周年",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_letter_3_2.webp",
+  "size": 95714,
+  "sha256": "f30784febced15eac690ba0b7d132de4c00320ea3f0d21f5cb1a2d65cf3eb1dd",
+  "source": "https://res.kiyolive.com/FgvdicldeSs-kDHLpeZcdWBXjt0Z"
+ },
+ {
+  "resourceId": "bg_letter_3_3",
+  "name": "感谢信背景图3-超管周年",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_letter_3_3.webp",
+  "size": 89382,
+  "sha256": "ecfb45c396165e2dbf464b77a4112582402952edafd56772605bba1dd119d3a6",
+  "source": "https://res.kiyolive.com/FhEGXk_LRGXKJuBQw9AjP86RokM0"
+ },
+ {
+  "resourceId": "bg_letter_3_4",
+  "name": "感谢信背景图4-超管周年",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_letter_3_4.webp",
+  "size": 27660,
+  "sha256": "87437b52e0a05fc172bf9c33cb165f8a42fd50c61f5ebab21687116fca496de9",
+  "source": "https://res.kiyolive.com/Fv-xc2LAAVJWn7Qz5IQtxeWyv8Ey"
+ },
+ {
+  "resourceId": "bg_letter_4_1",
+  "name": "感谢信背景图1-工会周年",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_letter_4_1.webp",
+  "size": 75110,
+  "sha256": "cd988c99812ec71870dc1ed8e63ba087c327bdc1c8520132b62bc11f18561799",
+  "source": "https://res.kiyolive.com/Fj_cthTzwBy6yI_aUGT_GqEmGIjS"
+ },
+ {
+  "resourceId": "bg_letter_4_2",
+  "name": "感谢信背景图2-工会周年",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_letter_4_2.webp",
+  "size": 91726,
+  "sha256": "f196da3fd0f095986ad3cd4736f2e9c75fe88871885235733bb138f1d6ecbeca",
+  "source": "https://res.kiyolive.com/FsrQL16wy8x6iTtRB0PnJV3zS48a"
+ },
+ {
+  "resourceId": "bg_letter_4_3",
+  "name": "感谢信背景图3-工会周年",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_letter_4_3.webp",
+  "size": 87328,
+  "sha256": "86ed056e54260673f008411e016d591b5e0fb4b30298464b01e9d09d40616aff",
+  "source": "https://res.kiyolive.com/FkJvc2WQd8m7nZzkqKnxfyKmDfHV"
+ },
+ {
+  "resourceId": "bg_letter_4_4",
+  "name": "感谢信背景图4-工会周年",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_letter_4_4.webp",
+  "size": 24872,
+  "sha256": "645cff396fc3accabcf736db5c8b7d11f7368a7cf46eacf482d18004a3c27065",
+  "source": "https://res.kiyolive.com/Fk5X5Wt1thz4bMaV71smjojw2qxv"
+ },
+ {
+  "resourceId": "bg_letter_5_1",
+  "name": "感谢信背景图5-成为主播",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_letter_5_1.webp",
+  "size": 80222,
+  "sha256": "f7d8201620eb626242eea590638ba42e16229d68ff2d8a7f42cf5688f3041681",
+  "source": "https://res.kiyolive.com/FrASddALX2vBiYiNuScoc9_nnJRX"
+ },
+ {
+  "resourceId": "bg_letter_5_2",
+  "name": "感谢信背景图2-成为主播",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_letter_5_2.webp",
+  "size": 91304,
+  "sha256": "c925c1c52741a48b7eedd42c69be58eca0096de9a9cf49e9814636cfc32abd2f",
+  "source": "https://res.kiyolive.com/FlsUPy8kfs-U2jW0KkbI6dlvzT82"
+ },
+ {
+  "resourceId": "bg_letter_5_3",
+  "name": "感谢信背景图3-成为主播",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_letter_5_3.webp",
+  "size": 80320,
+  "sha256": "ad3cf3716bb13c1b7027092cfa064f43282ddc94eb70897f1e646cea17e340e1",
+  "source": "https://res.kiyolive.com/FkhRfrjlT9BmWmJITJY43ggHBQxV"
+ },
+ {
+  "resourceId": "bg_letter_5_4",
+  "name": "感谢信背景图4-成为主播",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_letter_5_4.webp",
+  "size": 24744,
+  "sha256": "176f46f5b038b8e006cbaae3bd4ecc7f3ba1a4917d1ae8af1c4450f4692deee0",
+  "source": "https://res.kiyolive.com/Fl5Fw1vwSXmYR1_5NMzcohv6w_RY"
+ },
+ {
+  "resourceId": "bg_letter_6_1",
+  "name": "感谢信背景图1-成为公会长",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_letter_6_1.webp",
+  "size": 75110,
+  "sha256": "cd988c99812ec71870dc1ed8e63ba087c327bdc1c8520132b62bc11f18561799",
+  "source": "https://res.kiyolive.com/Fj_cthTzwBy6yI_aUGT_GqEmGIjS"
+ },
+ {
+  "resourceId": "bg_letter_6_2",
+  "name": "感谢信背景图6-成为公会长",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_letter_6_2.webp",
+  "size": 91726,
+  "sha256": "f196da3fd0f095986ad3cd4736f2e9c75fe88871885235733bb138f1d6ecbeca",
+  "source": "https://res.kiyolive.com/FsrQL16wy8x6iTtRB0PnJV3zS48a"
+ },
+ {
+  "resourceId": "bg_letter_6_3",
+  "name": "感谢信背景图3-成为公会长",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_letter_6_3.webp",
+  "size": 87328,
+  "sha256": "86ed056e54260673f008411e016d591b5e0fb4b30298464b01e9d09d40616aff",
+  "source": "https://res.kiyolive.com/FkJvc2WQd8m7nZzkqKnxfyKmDfHV"
+ },
+ {
+  "resourceId": "bg_letter_6_4",
+  "name": "感谢信背景图4-成为公会长",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_letter_6_4.webp",
+  "size": 24872,
+  "sha256": "645cff396fc3accabcf736db5c8b7d11f7368a7cf46eacf482d18004a3c27065",
+  "source": "https://res.kiyolive.com/Fk5X5Wt1thz4bMaV71smjojw2qxv"
+ },
+ {
+  "resourceId": "bg_room_game_func",
+  "name": "游戏弹窗背景图",
+  "type": 1,
+  "format": "png",
+  "file": "assets/remote/img/bg_room_game_func.png",
+  "size": 159796,
+  "sha256": "cc5e8d4a368c1405772226c83a115b5a88e2ec06d95507eea6b4d61dba171644",
+  "source": "https://res.kiyolive.com/Fjir1CpGMuUBQQ8eM-gp3L3GeKws"
+ },
+ {
+  "resourceId": "bg_user_info_dress_up_vip5",
+  "name": "Vip个人页装饰5",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_user_info_dress_up_vip5.webp",
+  "size": 58362,
+  "sha256": "4213108e054653697d9d5443395dbfadaaad3f4382812d05a864d346da1154e3",
+  "source": "https://res.kiyolive.com/FkTxTHFXGB3uyhBzcGmdQie89IQb"
+ },
+ {
+  "resourceId": "bg_user_info_dress_up_vip6",
+  "name": "Vip个人页装饰6",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_user_info_dress_up_vip6.webp",
+  "size": 69630,
+  "sha256": "f64f3a930849c0fcb95bb4a6cf2bfbcbd977d820eca587e9dd4b4486da81c9ea",
+  "source": "https://res.kiyolive.com/Fiv_YlSaEEZCzuk-qPyoOlWlz7-O"
+ },
+ {
+  "resourceId": "bg_user_info_dress_up_vip7",
+  "name": "Vip个人页装饰5",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_user_info_dress_up_vip7.webp",
+  "size": 75904,
+  "sha256": "044276394d9b6a4dca5adadda016a4ed5635c51b92f168c2690946380fbc14a6",
+  "source": "https://res.kiyolive.com/Flq1mDfn_QxIGNSzv8BZCtMe-vKC"
+ },
+ {
+  "resourceId": "bg_user_info_dress_up_vip8",
+  "name": "Vip个人页装饰8",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_user_info_dress_up_vip8.webp",
+  "size": 83078,
+  "sha256": "92f1373f4eb4b506cfbed27202583f7df512940fafe8c5d8626e479cd3cdb7a6",
+  "source": "https://res.kiyolive.com/FtjrxGqeZRbMTF0VqscEWmSWrLH2"
+ },
+ {
+  "resourceId": "bg_user_info_vip1",
+  "name": "Vip个人页背景1",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_user_info_vip1.webp",
+  "size": 40538,
+  "sha256": "3bb614e7da1407482831019e1c6d6634563d75dc5465ceea902a7010f63b92c6",
+  "source": "https://res.kiyolive.com/FvkAUKLKPRFqEKkGi5sYtHyFIf7E"
+ },
+ {
+  "resourceId": "bg_user_info_vip2",
+  "name": "Vip个人页背景2",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_user_info_vip2.webp",
+  "size": 41244,
+  "sha256": "ca9db677267d233eea145527fa1b2287f4e75469aa0a10b9801a24da73f024d6",
+  "source": "https://res.kiyolive.com/FoxU3g6WJgI3eVR47xx370bdiwgh"
+ },
+ {
+  "resourceId": "bg_user_info_vip3",
+  "name": "Vip个人页背景3",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_user_info_vip3.webp",
+  "size": 46250,
+  "sha256": "0b1903338b5a36c968ebb02d2ad52ce68149f2a4c67f3ade9f304346db608948",
+  "source": "https://res.kiyolive.com/Fo-t0Nim_useyqMMGRGvdNB0Rx9d"
+ },
+ {
+  "resourceId": "bg_user_info_vip4",
+  "name": "Vip个人页背景4",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_user_info_vip4.webp",
+  "size": 43414,
+  "sha256": "9c8e8ce6f4b8ab1a67fb8aba6eebb902602968f727b809790261a47390c75757",
+  "source": "https://res.kiyolive.com/FrTOoGaMP1mAopBN1DVSwB8V17dU"
+ },
+ {
+  "resourceId": "bg_user_info_vip5",
+  "name": "Vip个人页背景5",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_user_info_vip5.webp",
+  "size": 41704,
+  "sha256": "13aff81d6bb4d1522837627c6da09f193c3023404eb99e29ee3a2983dd142a8e",
+  "source": "https://res.kiyolive.com/FiKmTvAIs6NUFP_RxWCuk_erzUIJ"
+ },
+ {
+  "resourceId": "bg_user_info_vip6",
+  "name": "Vip个人页背景6",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_user_info_vip6.webp",
+  "size": 43574,
+  "sha256": "608d80b6a3572966e6b5b2818450723d0dc59c4d9393dfadf778d719a9b06f87",
+  "source": "https://res.kiyolive.com/Fo9cNlen9r1wnCoyUibzTB2MKBr4"
+ },
+ {
+  "resourceId": "bg_user_info_vip7",
+  "name": "Vip个人页背景7",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_user_info_vip7.webp",
+  "size": 43970,
+  "sha256": "e947a5c7bab2ddaa68af9ebd3fcd107b15d2190bd30dacb50e79ab9b0394a9a1",
+  "source": "https://res.kiyolive.com/Fsl-0ESG1-TKbCyhmcLOBlAvjbJh"
+ },
+ {
+  "resourceId": "bg_user_info_vip8",
+  "name": "Vip个人页背景8",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/bg_user_info_vip8.webp",
+  "size": 45276,
+  "sha256": "ea5937bd716cdd41e4aaead75c773b7166d1861f74215d4087e936ff4121f868",
+  "source": "https://res.kiyolive.com/FgSxiMRMLZ8NwfYIh2Qje9mRzFRw"
+ },
+ {
+  "resourceId": "ic_ban",
+  "name": "封禁图标",
+  "type": 1,
+  "format": "png",
+  "file": "assets/remote/img/ic_ban.png",
+  "size": 68005,
+  "sha256": "5abb95ed3527bc4a492a523b248929be9d5b75d74afdc0b3a0e832101d35787d",
+  "source": "https://res.kiyolive.com/FiSBz51zk7aqj4BvqIt2MaVXFNNO"
+ },
+ {
+  "resourceId": "ic_dress_up_preview_enter",
+  "name": "进场特效预览弹窗背景图",
+  "type": 1,
+  "format": "png",
+  "file": "assets/remote/img/ic_dress_up_preview_enter.png",
+  "size": 152897,
+  "sha256": "b98afb6cd247a9096123f04765251e3f25a3a88cd59d83e7a644b672845715d4",
+  "source": "https://res.kiyolive.com/FmymCt1WMVxDFem4juNMVp1aBplO"
+ },
+ {
+  "resourceId": "ic_dress_up_preview_room_chat_bg",
+  "name": "气泡预览弹窗背景图",
+  "type": 1,
+  "format": "png",
+  "file": "assets/remote/img/ic_dress_up_preview_room_chat_bg.png",
+  "size": 90895,
+  "sha256": "7ffa99ee93dc1dfb2e884edfccaa0591a79302eeb4bc83246b18a1fbf59bc5af",
+  "source": "https://res.kiyolive.com/Fn2_L36z2EfnvvKg7I3pR-ANKUJt"
+ },
+ {
+  "resourceId": "ic_letter_title",
+  "name": "感谢信标题",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/ic_letter_title.webp",
+  "size": 10438,
+  "sha256": "84066ddd6b837ee1971f69521d55ac17ee106b2b8c13fc6fb6d19c0833932353",
+  "source": "https://res.kiyolive.com/Fs5u8bOBrZA__e-p1dEbcLxI-_Lf"
+ },
+ {
+  "resourceId": "ic_letter_title_1_1",
+  "name": "感谢信标题1-生日",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/ic_letter_title_1_1.webp",
+  "size": 15062,
+  "sha256": "d0086df71ba2b130f94188d2673003233c6164d87109a3dbdaff796bcee89312",
+  "source": "https://res.kiyolive.com/Fia02bnw-saJdLqdhUMjW7m0AcJh"
+ },
+ {
+  "resourceId": "ic_letter_title_1_2",
+  "name": "感谢信标题2-生日",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/ic_letter_title_1_2.webp",
+  "size": 14356,
+  "sha256": "30c0f92e63769eab40e6b816ff9db37878a430cd05196f24d8563d8bc0f21060",
+  "source": "https://res.kiyolive.com/FmHE2dE07assZDUHT3LU9qPfstVM"
+ },
+ {
+  "resourceId": "ic_letter_title_2_1",
+  "name": "感谢信标题2-成为超管",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/ic_letter_title_2_1.webp",
+  "size": 14758,
+  "sha256": "ec43ef60f5388d21c3eb80a16f82fefb074a1dbb0a7ba7c84274fbc92241eadb",
+  "source": "https://res.kiyolive.com/Fg_aRPVzVnMcZ2bOIVYHyAvZYOLi"
+ },
+ {
+  "resourceId": "ic_letter_title_2_2",
+  "name": "感谢信标题2-成为超管",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/ic_letter_title_2_2.webp",
+  "size": 14292,
+  "sha256": "99d44349c18495a5d653450aa1d7f2fd89fbf0f6ad47bd4582e0b08954079286",
+  "source": "https://res.kiyolive.com/FnGAUYyBeQjsEbj-I9yYSTEy2gTo"
+ },
+ {
+  "resourceId": "ic_letter_title_3_1",
+  "name": "感谢信标题1-超管周年",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/ic_letter_title_3_1.webp",
+  "size": 14312,
+  "sha256": "41d2d3f2af2838944163626a01f2f022c5dc939a8bc26adbc93fba7bef41b774",
+  "source": "https://res.kiyolive.com/FhegE6YMorZhNBGXiEBYII11LMye"
+ },
+ {
+  "resourceId": "ic_letter_title_3_2",
+  "name": "感谢信标题2-超管周年",
+  "type": 1,
+  "format": "png",
+  "file": "assets/remote/img/ic_letter_title_3_2.png",
+  "size": 14540,
+  "sha256": "e26b7efd890dff5b4223e3242eec7e330d3fb646bd6ae4880c0808abda141772",
+  "source": "https://res.kiyolive.com/FtxqoRm2XWJmH8p3Tp1W-5oai3h2"
+ },
+ {
+  "resourceId": "ic_letter_title_4_1",
+  "name": "感谢信标题1-工会周年",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/ic_letter_title_4_1.webp",
+  "size": 14378,
+  "sha256": "cf940491589a8b0690729139240af444f4debf914710bd88aaa0fd41bba13081",
+  "source": "https://res.kiyolive.com/Fk0imXFvsQYH4ZTRU7c0jVqpHH6K"
+ },
+ {
+  "resourceId": "ic_letter_title_4_2",
+  "name": "感谢信标题2-工会周年",
+  "type": 1,
+  "format": "png",
+  "file": "assets/remote/img/ic_letter_title_4_2.png",
+  "size": 13400,
+  "sha256": "ee3c9b3a4b831043cc1296c7498ee8d61f393ad86cb932c843d15da82dd3ba64",
+  "source": "https://res.kiyolive.com/Fvt4kSygkq9MJBWWQoEfELJxa-5C"
+ },
+ {
+  "resourceId": "ic_letter_title_5_1",
+  "name": "感谢信标题5-成为主播",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/ic_letter_title_5_1.webp",
+  "size": 13922,
+  "sha256": "f304aa6565d9e932f8afb2710d5995c0a4b1ed668548ae93518c90b6eea0153d",
+  "source": "https://res.kiyolive.com/Fq5LUihWq0ezuomQG_65TywmF47p"
+ },
+ {
+  "resourceId": "ic_letter_title_5_2",
+  "name": "感谢信标题2-成为主播",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/ic_letter_title_5_2.webp",
+  "size": 14374,
+  "sha256": "3d443b10213b79201373ae3a0cbf53bdd4dd40474340a1da6b03562ab0f7d6f4",
+  "source": "https://res.kiyolive.com/FqcM8n7bxfBp79-l9AlPKlr6Pk05"
+ },
+ {
+  "resourceId": "ic_letter_title_6_1",
+  "name": "感谢信标题1-成为公会长",
+  "type": 1,
+  "format": "webp",
+  "file": "assets/remote/img/ic_letter_title_6_1.webp",
+  "size": 14378,
+  "sha256": "cf940491589a8b0690729139240af444f4debf914710bd88aaa0fd41bba13081",
+  "source": "https://res.kiyolive.com/Fk0imXFvsQYH4ZTRU7c0jVqpHH6K"
+ },
+ {
+  "resourceId": "ic_letter_title_6_2",
+  "name": "感谢信标题2-成为公会长",
+  "type": 1,
+  "format": "png",
+  "file": "assets/remote/img/ic_letter_title_6_2.png",
+  "size": 13400,
+  "sha256": "ee3c9b3a4b831043cc1296c7498ee8d61f393ad86cb932c843d15da82dd3ba64",
+  "source": "https://res.kiyolive.com/Fvt4kSygkq9MJBWWQoEfELJxa-5C"
+ },
+ {
+  "resourceId": "ic_medal_773",
+  "name": "绑定手机号奖励勋章",
+  "type": 1,
+  "format": "png",
+  "file": "assets/remote/img/ic_medal_773.png",
+  "size": 89905,
+  "sha256": "deab2c7e3c0e688c85bf2fbab7dd3ca14da7c1fc7129b1367b2656a93d0207d5",
+  "source": "https://res.kiyolive.com/FlxwyMT1C16cHH3tvSnTf7hMYt_4"
+ },
+ {
+  "resourceId": "bg_gift_effect_1",
+  "name": "礼物横幅1",
+  "type": 4,
+  "format": "svga",
+  "file": "assets/remote/svga/bg_gift_effect_1.svga",
+  "size": 911551,
+  "sha256": "0e0adf91b13557bd6f9c7baa3ad57a3fdde6799c3dad55ad1f21ec472b349984",
+  "source": "https://res.kiyolive.com/FgjRzmUQYR2O9z-Qp2mOyBZQXhvL"
+ },
+ {
+  "resourceId": "bg_gift_effect_2",
+  "name": "礼物横幅2",
+  "type": 4,
+  "format": "svga",
+  "file": "assets/remote/svga/bg_gift_effect_2.svga",
+  "size": 981953,
+  "sha256": "c0877ceae4c8ac543c4d4e2726561b2e13cd76a627a663b8ac815ddad203d8bc",
+  "source": "https://res.kiyolive.com/Fu0EJWoOZkTX2kY2fa3XkhqFpSSM"
+ },
+ {
+  "resourceId": "bg_gift_effect_3",
+  "name": "礼物横幅3",
+  "type": 4,
+  "format": "svga",
+  "file": "assets/remote/svga/bg_gift_effect_3.svga",
+  "size": 1171546,
+  "sha256": "460e614068dacea896adc76c7e0c03aaffb2b6ca64c76ffacdbe589be874c1e3",
+  "source": "https://res.kiyolive.com/FsNBy3aHkFXXLJ39z7jsPkEJ7rB0"
+ },
+ {
+  "resourceId": "bg_gift_effect_4",
+  "name": "礼物横幅4",
+  "type": 4,
+  "format": "svga",
+  "file": "assets/remote/svga/bg_gift_effect_4.svga",
+  "size": 1327773,
+  "sha256": "cf31bff2b978ae164510cf0e6f177375f45326de9bdb8bb6e5b9c2459eed2dca",
+  "source": "https://res.kiyolive.com/Fg3jEMqqWL6IVKeHzHP2QdR1tZxQ"
+ },
+ {
+  "resourceId": "ic_xz_vip1",
+  "name": "vip勋章1",
+  "type": 4,
+  "format": "svga",
+  "file": "assets/remote/svga/ic_xz_vip1.svga",
+  "size": 343379,
+  "sha256": "e7478fa6eb455f5bb7c71101b66877ca6f71d3ce6b17f98cf6f84a186b88bc15",
+  "source": "https://res.kiyolive.com/FlQHxzlTmQtpiCgz9b6N_zU0ErhN"
+ },
+ {
+  "resourceId": "ic_xz_vip2",
+  "name": "Vip勋章2",
+  "type": 4,
+  "format": "svga",
+  "file": "assets/remote/svga/ic_xz_vip2.svga",
+  "size": 447469,
+  "sha256": "9d4fc17256a93977e3db90df9cfc7516edea7344a12e80a4c55f3b3fb42a472a",
+  "source": "https://res.kiyolive.com/Fvv0isx2lENPyhNNG3CCi31lKB2U"
+ },
+ {
+  "resourceId": "ic_xz_vip3",
+  "name": "Vip勋章3",
+  "type": 4,
+  "format": "svga",
+  "file": "assets/remote/svga/ic_xz_vip3.svga",
+  "size": 454956,
+  "sha256": "2901b398ee5782ba70846a69458fb9e89ff7bd7e7d423a3c334f60410856c9c0",
+  "source": "https://res.kiyolive.com/FqLIsnbolE8CEnCk2GwgiqIqYJ0A"
+ },
+ {
+  "resourceId": "ic_xz_vip4",
+  "name": "Vip勋章4",
+  "type": 4,
+  "format": "svga",
+  "file": "assets/remote/svga/ic_xz_vip4.svga",
+  "size": 481227,
+  "sha256": "c7305784f6bff0bc1c05c4ea4c5b9ebbe568b1b0171f0ca632da1a6f8c92da9c",
+  "source": "https://res.kiyolive.com/FvBqkdv4Lnl6Z0NCW289iWLjp9Lj"
+ },
+ {
+  "resourceId": "ic_xz_vip5",
+  "name": "Vip勋章5",
+  "type": 4,
+  "format": "svga",
+  "file": "assets/remote/svga/ic_xz_vip5.svga",
+  "size": 501113,
+  "sha256": "5eee612710a26735219f2b0fc04f13da039e5dcf01beba42b269ec315a71d364",
+  "source": "https://res.kiyolive.com/FuznYkFoPZWK5elTskldZWGq0ND6"
+ },
+ {
+  "resourceId": "ic_xz_vip6",
+  "name": "Vip勋章6",
+  "type": 4,
+  "format": "svga",
+  "file": "assets/remote/svga/ic_xz_vip6.svga",
+  "size": 530058,
+  "sha256": "d1e5ad6402df8a465cfc4b3b801d45457163b75bd91c2c9990bc29a237c0df3b",
+  "source": "https://res.kiyolive.com/Fs_k8yiTZ35KKbRKromXdcZoAwQP"
+ },
+ {
+  "resourceId": "ic_xz_vip7",
+  "name": "Vip勋章7",
+  "type": 4,
+  "format": "svga",
+  "file": "assets/remote/svga/ic_xz_vip7.svga",
+  "size": 518386,
+  "sha256": "716ee5424f82b0c10e6e1f83240454067f4ffd0d450f22104bccd3a1c747a4e8",
+  "source": "https://res.kiyolive.com/FgpRRUIL-JU_yonWBvydZm15Hqwi"
+ },
+ {
+  "resourceId": "ic_xz_vip8",
+  "name": "Vip勋章8",
+  "type": 4,
+  "format": "svga",
+  "file": "assets/remote/svga/ic_xz_vip8.svga",
+  "size": 542283,
+  "sha256": "38a98684d5df5d54b099d3226cb1c32837556814cc1fdd5a2e25d9ded8fe35db",
+  "source": "https://res.kiyolive.com/Fn25puvN75tSLSRY4WKhWC0dUn_Q"
+ },
+ {
+  "resourceId": "iv_noble_frame_info_vip1",
+  "name": "Vip个人弹窗装饰1",
+  "type": 4,
+  "format": "svga",
+  "file": "assets/remote/svga/iv_noble_frame_info_vip1.svga",
+  "size": 639885,
+  "sha256": "63043b0a8ff2a19f24c4be2e63f5afcbd57c0efd0b6099758217fdaf82216718",
+  "source": "https://res.kiyolive.com/Fq6HBk5-MyVP46ZKnqh3YipJaXao"
+ },
+ {
+  "resourceId": "iv_noble_frame_info_vip2",
+  "name": "Vip个人弹窗装饰2",
+  "type": 4,
+  "format": "svga",
+  "file": "assets/remote/svga/iv_noble_frame_info_vip2.svga",
+  "size": 821516,
+  "sha256": "8ad0604e45e134b356354e4a741dc0c22f0b54da04d0b40058fe5e903dd8d74b",
+  "source": "https://res.kiyolive.com/FlzYWqSAzyOTppY_FfTMeQINPyxK"
+ },
+ {
+  "resourceId": "iv_noble_frame_info_vip3",
+  "name": "Vip个人弹窗装饰3",
+  "type": 4,
+  "format": "svga",
+  "file": "assets/remote/svga/iv_noble_frame_info_vip3.svga",
+  "size": 835935,
+  "sha256": "22abe76fd619f7c5f4cb2782dc85fe53444f4cda449b230e5a409152adf66399",
+  "source": "https://res.kiyolive.com/FuOrvV_8ckomz7oGd6TJJMyF5QqM"
+ },
+ {
+  "resourceId": "iv_noble_frame_info_vip4",
+  "name": "Vip个人弹窗装饰4",
+  "type": 4,
+  "format": "svga",
+  "file": "assets/remote/svga/iv_noble_frame_info_vip4.svga",
+  "size": 910293,
+  "sha256": "0f3a54176310fa3b94e65ec5f8ef75c58aabcfd6f1453ef67fbecb5afb4a994f",
+  "source": "https://res.kiyolive.com/Fm-MHdXyS_kDXZTM4vQtfeXQCefD"
+ },
+ {
+  "resourceId": "iv_noble_frame_info_vip5",
+  "name": "Vip个人弹窗装饰5",
+  "type": 4,
+  "format": "svga",
+  "file": "assets/remote/svga/iv_noble_frame_info_vip5.svga",
+  "size": 824524,
+  "sha256": "b4be77f3b423863784b1fc1086106e12c591d151a7f141a21648715f845d89cf",
+  "source": "https://res.kiyolive.com/Fij7UqUDSj86AmS66B-Y_fTP7_v4"
+ },
+ {
+  "resourceId": "iv_noble_frame_info_vip6",
+  "name": "Vip个人弹窗装饰6",
+  "type": 4,
+  "format": "svga",
+  "file": "assets/remote/svga/iv_noble_frame_info_vip6.svga",
+  "size": 1182742,
+  "sha256": "9f23008c489d3e5f257a720e9bb3921b45fbdd0a33ff2804dd973198bceceeeb",
+  "source": "https://res.kiyolive.com/FjEmxJuA0QeVJwEfa49FybokwqDt"
+ },
+ {
+  "resourceId": "iv_noble_frame_info_vip7",
+  "name": "Vip个人弹窗装饰7",
+  "type": 4,
+  "format": "svga",
+  "file": "assets/remote/svga/iv_noble_frame_info_vip7.svga",
+  "size": 1383079,
+  "sha256": "38d47e338dad9fcc33a574caddb83302e410276c928f02bb0d21e169284807cf",
+  "source": "https://res.kiyolive.com/FkJl0xMC3wZXu2lDl4hhu-qjmESL"
+ },
+ {
+  "resourceId": "iv_noble_frame_info_vip8",
+  "name": "Vip个人弹窗装饰8",
+  "type": 4,
+  "format": "svga",
+  "file": "assets/remote/svga/iv_noble_frame_info_vip8.svga",
+  "size": 1553306,
+  "sha256": "f8f56e9b56acdfc56413add0e1cda27dc4792022ac07f8c20b28d39789f3afe7",
+  "source": "https://res.kiyolive.com/Fg4K0AQUQE63QrHcLV86_EiJVkbU"
+ },
+ {
+  "resourceId": "room_border_1",
+  "name": "首页热门房间边框1",
+  "type": 4,
+  "format": "svga",
+  "file": "assets/remote/svga/room_border_1.svga",
+  "size": 1918707,
+  "sha256": "cf818f08fc9f56873a75eaae3eee09287e00ed588139c5c2ecfd055258b306eb",
+  "source": "https://res.kiyolive.com/FraIvjil4ZUYA7oXWezTtrj9s43a"
+ },
+ {
+  "resourceId": "room_border_2",
+  "name": "首页热门房间边框2",
+  "type": 4,
+  "format": "svga",
+  "file": "assets/remote/svga/room_border_2.svga",
+  "size": 2390518,
+  "sha256": "83e26e1aee7776269080b0710cf31e0ee39b29bd3c5396b3eb3c5c69d10250ad",
+  "source": "https://res.kiyolive.com/Fq_DfNcJrZ8BMrehPn0LDwzXN3im"
+ },
+ {
+  "resourceId": "room_border_3",
+  "name": "首页热门房间边框3",
+  "type": 4,
+  "format": "svga",
+  "file": "assets/remote/svga/room_border_3.svga",
+  "size": 2388417,
+  "sha256": "ef4b04f4863d0e3883db6053273120c828abea38b4882fee613e0f68c3672807",
+  "source": "https://res.kiyolive.com/FkctBNs828tE-QzDW4ZrOije8n8P"
+ },
+ {
+  "resourceId": "room_border_4",
+  "name": "首页热门房间边框4",
+  "type": 4,
+  "format": "svga",
+  "file": "assets/remote/svga/room_border_4.svga",
+  "size": 1913551,
+  "sha256": "24ecfa6e3361c059ac41dded0bbca6e216d6c033ca88ffa6a1c5bab4716a35cb",
+  "source": "https://res.kiyolive.com/FkWV5HpXyR6MyP-CMWVoj3WN2cpk"
+ },
+ {
+  "resourceId": "star_level_up",
+  "name": "主播任务等级升级",
+  "type": 4,
+  "format": "svga",
+  "file": "assets/remote/svga/star_level_up.svga",
+  "size": 668384,
+  "sha256": "60a89075bb90bd8ffd147bb6aac42011570c0f4ccf8102a4e183a4d6e07925a2",
+  "source": "https://res.kiyolive.com/FqGgjdgl4_Fb0a6l1PoQTOXjXf9B"
+ }
+]

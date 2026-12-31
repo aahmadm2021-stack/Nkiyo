@@ -1,0 +1,1 @@
+{"t":"merge","w":"match_parent","h":"match_parent","bold":false,"kids":[{"t":"GestureCropImageView","cls":"com.yalantis.ucrop.view.GestureCropImageView","id":"image_view_crop","w":"match_parent","h":"match_parent","p":"16","bold":false},{"t":"OverlayView","cls":"com.yalantis.ucrop.view.OverlayView","id":"view_overlay","w":"match_parent","h":"match_parent","p":"16","bold":false}]}

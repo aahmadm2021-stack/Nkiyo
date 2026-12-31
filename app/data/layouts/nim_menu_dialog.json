@@ -1,0 +1,1 @@
+{"t":"RelativeLayout","w":"match_parent","h":"match_parent","bold":false,"kids":[{"t":"LinearLayout","id":"menu_dialog_items_root","w":"match_parent","h":"wrap_content","bold":false,"orient":"vertical","bg":"rgba(255,255,255,1.000)","c":{"bb":"parent"}}]}

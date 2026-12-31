@@ -1,0 +1,1 @@
+{"t":"FrameLayout","w":"match_parent","h":"?attr/dropdownListPreferredItemHeight","pl":"16","pr":"16","bold":false,"minw":"196","kids":[{"t":"TextView","id":"@android:id/title","w":"match_parent","h":"wrap_content","bold":false,"lgravity":"center_vertical"}]}

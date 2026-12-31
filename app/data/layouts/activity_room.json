@@ -1,0 +1,1 @@
+{"t":"FrameLayout","w":"match_parent","h":"match_parent","bold":false,"kids":[{"t":"FragmentContainerView","id":"main_container","w":"match_parent","h":"match_parent","bold":false},{"t":"RoomLoadingMaskView","cls":"com.kiyo.mobile.room.avroom.widget.room.RoomLoadingMaskView","id":"place_holder","w":"match_parent","h":"match_parent","bold":false,"vis":"gone"}]}

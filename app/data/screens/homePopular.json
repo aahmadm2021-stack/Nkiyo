@@ -1,0 +1,57 @@
+{
+  "layout": "fragment_home_popular_pager",
+  "api": "homeBasic",
+  "bind": {
+    "banner_view": {
+      "bg": "banners.0.bg"
+    }
+  },
+  "widgets": {
+    "rttc_wealth": {
+      "type": "rankTopThree",
+      "kind": "$wealth",
+      "avatars": "wealthRank"
+    },
+    "rttc_charm": {
+      "type": "rankTopThree",
+      "kind": "$charm",
+      "avatars": "charmRank"
+    },
+    "mi_home_indicator": {
+      "type": "magicIndicator",
+      "variant": "$chip",
+      "tabs": "categories",
+      "active": "$recommend"
+    }
+  },
+  "repeat": {
+    "vp_content": {
+      "layout": "layout_widget_home_item",
+      "from": "tabRooms",
+      "map": {
+        "tv_user_nick": {
+          "text": "nick"
+        },
+        "tv_user_title": {
+          "text": "title"
+        }
+      },
+      "grid": 2,
+      "widgets": {
+        "avatar_bg": {
+          "type": "homeItem",
+          "cover": "cover",
+          "roomType": "type",
+          "online": "onlineNum",
+          "flag": "country.code",
+          "pk": "isPkRunning"
+        }
+      }
+    }
+  },
+  "tabs": {
+    "indicator": "mi_home_indicator",
+    "list": "vp_content",
+    "cat": true
+  }
+}

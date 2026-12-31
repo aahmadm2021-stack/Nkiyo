@@ -1,0 +1,1 @@
+{"t":"LinearLayout","id":"material_clock_display","w":"wrap_content","h":"wrap_content","mt":"8","bold":false,"orient":"horizontal","c":{"tt":"parent","ll":"parent","rr":"parent"},"kids":[{"t":"include","id":"material_hour_tv","bold":false},{"t":"include","bold":false},{"t":"include","id":"material_minute_tv","bold":false}]}

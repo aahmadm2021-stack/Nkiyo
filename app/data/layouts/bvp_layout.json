@@ -1,0 +1,1 @@
+{"t":"merge","w":"match_parent","h":"wrap_content","bold":false,"kids":[{"t":"ViewPager2","id":"vp_main","w":"match_parent","h":"match_parent","bold":false},{"t":"RelativeLayout","id":"bvp_layout_indicator","w":"match_parent","h":"wrap_content","bold":false,"c":{"bb":"parent"}}]}

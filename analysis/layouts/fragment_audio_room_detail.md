@@ -1,0 +1,47 @@
+# `fragment_audio_room_detail.xml`
+
+> شجرة العرض كما هي في الحزمة (نصوص عربية من `values-ar`، مقاسات `dp`، ألوان `@color` محلولة).
+
+- com.kiyo.mobile.room.avroom.widget.room.RoomConstraintLayout @cl_master_root w=match_parent h=match_parent
+  - RecycledImageView @iv_room_bg w=match_parent h=match_parent src=#bg_room_audio_default vis=visible
+  - AnimationPlayerView @animate_room_bg w=match_parent h=match_parent vis=gone
+  - androidx.legacy.widget.Space @space_top w=wrap_content h=wrap_content
+  - com.kiyo.mobile.room.avroom.widget.micro.AudioMicroView @micro_container w=match_parent h=wrap_content
+  - com.kiyo.mobile.room.avroom.widget.movie.YoutubeView @youtube w=match_parent h=match_parent vis=gone
+  - com.juxiao.androidx.widget.DrawableTextView @tv_top_time w=wrap_content h=wrap_content size=9dp color=#FFFFFFFF me=8dp pl=5dp pr=5dp gravity=end
+  - com.kiyo.mobile.room.avroom.widget.bottom.AudioBottomView @bottom_view w=match_parent h=55dp mb=10dp
+  - Guideline @gline_center w=wrap_content h=wrap_content orientation=horizontal
+  - View @sp_msg_blank w=match_parent h=1dp bg=#CCFA3C55 vis=gone
+  - View @sp_msg_top w=match_parent h=1dp
+  - androidx.legacy.widget.Space @sp_msg_bottom w=wrap_content h=wrap_content
+  - Barrier @b_msg_top w=wrap_content h=wrap_content
+  - com.kiyo.mobile.room.avroom.widget.room.AudioRoomSlideLayout @slide_layout w=match_parent h=0dp mt=118dp pb=10dp
+  - com.kiyo.mobile.room.avroom.widget.msg.MessageView @message_view w=match_parent h=0dp ms=8dp mt=10dp mb=10dp
+  - ConstraintLayout @cl_right_view w=match_parent h=0dp
+    - com.kiyo.mobile.room.avroom.widget.audioPk.AudioPkFloatView @audio_pk_float_view w=50dp h=65dp me=15dp mb=5dp vis=gone
+    - com.kiyo.mobile.room.avroom.widget.game.LudoGameFloatView @ludo_game w=55dp h=55dp ms=15dp me=6dp vis=gone
+    - com.kiyo.mobile.room.avroom.widget.redpackage.LuckyBagFloatView @lucky_bag w=60dp h=60dp me=8dp vis=gone
+    - com.kiyo.mobile.room.avroom.widget.turntable.TurntableFloatView @turntable w=70dp h=wrap_content me=5dp vis=gone
+    - com.kiyo.mobile.room.avroom.widget.lucky.LuckyPoundView @lucky_pound w=70dp h=80dp me=5dp vis=gone
+    - com.kiyo.mobile.room.avroom.widget.level.RoomLevelTaskFloatView @room_level_task w=64dp h=64dp me=5dp vis=gone
+    - com.kiyo.mobile.room.avroom.widget.room.RoomBannerViewPager @ic_room_banner w=48dp h=48dp me=16dp vis=gone
+    - AppCompatImageView @ic_room_youxi w=48dp h=48dp src=#ic_room_youxi me=16dp vis=gone
+  - com.kiyo.mobile.room.avroom.widget.audioPk.AudioPkPanelView @audio_pk_panel_view w=wrap_content h=wrap_content me=6dp vis=gone
+  - com.kiyo.mobile.room.avroom.widget.msg.MessageOperationView @message_operation_view w=match_parent h=match_parent vis=gone
+  - com.kiyo.mobile.room.avroom.widget.enter.ComingMsgView @cmv_msg w=match_parent h=wrap_content vis=gone
+  - com.kiyo.mobile.room.avroom.widget.gift.GiftLazyView @gift_view w=match_parent h=match_parent
+  - com.kiyo.mobile.room.avroom.widget.lucky.LuckyGiftBarView @lucky_gift_bar w=match_parent h=wrap_content
+  - com.kiyo.mobile.room.avroom.widget.redpackage.LuckyBagBannerView @lucky_bag_banner w=345dp h=44dp mt=48dp vis=gone
+  - com.kiyo.mobile.room.avroom.widget.couple.CoupleBannerView @couple_banner_view w=345dp h=50dp mt=56dp vis=gone
+  - com.kiyo.mobile.room.avroom.widget.lucky.LuckyGiftFullTipView @svga_lucky_gift_full_tip w=match_parent h=wrap_content vis=visible
+  - com.kiyo.mobile.room.avroom.widget.lucky.LuckyPoundBannerView @lucky_pound_banner w=345dp h=45dp mt=80dp vis=gone
+  - com.kiyo.mobile.room.avroom.widget.game.GameFullTipBannerRoomView @game_full_tip w=345dp h=wrap_content mt=80dp vis=gone
+  - com.kiyo.mobile.room.avroom.widget.coinRain.CoinRainBannerView @coin_rain_banner w=341dp h=55dp mt=48dp vis=gone
+  - com.kiyo.mobile.room.avroom.widget.lucky.LuckyGiftView @lgLuckyView w=275dp h=258dp mt=64dp vis=gone
+  - com.kiyo.mobile.room.avroom.widget.room.RoomMissionUpdateView @room_mission_view w=match_parent h=match_parent vis=gone
+  - com.kiyo.mobile.room.avroom.widget.game.LudoGameView @ludo_view w=match_parent h=match_parent
+  - com.kiyo.mobile.room.audio.widget.MusicPlayerView @music_view w=match_parent h=match_parent vis=gone
+  - com.kiyo.mobile.room.gift.widget.GiftPagerSelector @giftSelector w=match_parent h=match_parent
+  - com.kiyo.mobile.room.avroom.widget.msg.InputMsgView @input_layout w=match_parent h=match_parent vis=gone
+  - com.kiyo.mobile.room.avroom.widget.coinRain.CoinRainView @coin_rain_view w=match_parent h=match_parent
+  - com.kiyo.mobile.room.avroom.widget.coinRain.CoinRainSuccessView @coin_rain_success_view w=match_parent h=match_parent vis=gone

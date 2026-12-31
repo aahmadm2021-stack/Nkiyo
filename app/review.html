@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مراجعة المشروع — Kiyo</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.5 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+         background:#F4F5F7; color:#1B1B1F; display:flex; height:100vh; overflow:hidden; }
+  aside { width:330px; flex:0 0 330px; background:#fff; border-inline-end:1px solid #E6E7EA;
+          display:flex; flex-direction:column; }
+  aside header { padding:16px 18px 12px; border-bottom:1px solid #EFEFF2; }
+  aside h1 { margin:0 0 4px; font-size:16px; }
+  aside p { margin:0; font-size:12px; color:#6C6F76; }
+  .list { overflow:auto; padding:8px 0 24px; }
+  .group { padding:12px 18px 6px; font-size:11px; font-weight:700; color:#8A8D94;
+           letter-spacing:.04em; text-transform:uppercase; }
+  .item { display:block; width:100%; text-align:start; border:0; background:none; cursor:pointer;
+          padding:9px 18px; border-inline-start:3px solid transparent; }
+  .item:hover { background:#F7F8FA; }
+  .item.on { background:#FFF6E8; border-inline-start-color:#D9A96A; }
+  .item b { display:block; font-size:13.5px; font-weight:600; }
+  .item span { display:block; font-size:11.5px; color:#8A8D94; font-family:ui-monospace,monospace; }
+  .tag { display:inline-block; margin-top:3px; font-size:10.5px; padding:1px 6px; border-radius:4px; }
+  .tag.src { background:#E7F6EC; color:#1E7A3E; }
+  .tag.part { background:#FFF3DC; color:#8A5A00; }
+  .tag.wip { background:#FDE8E8; color:#A32020; }
+  main { flex:1; display:flex; align-items:center; justify-content:center; gap:24px; padding:24px; }
+  .frame { width:375px; height:812px; border-radius:38px; background:#000; padding:10px;
+           box-shadow:0 24px 60px rgba(0,0,0,.22); flex:0 0 auto; }
+  .frame iframe { width:100%; height:100%; border:0; border-radius:28px; background:#fff; display:block; }
+  .meta { max-width:340px; }
+  .meta h2 { margin:0 0 6px; font-size:18px; }
+  .meta code { display:block; background:#fff; border:1px solid #E6E7EA; border-radius:8px;
+               padding:8px 10px; font-size:12px; margin-bottom:12px; word-break:break-all; }
+  .meta a { color:#B8823C; font-weight:600; }
+</style>
+</head>
+<body>
+<aside>
+  <header>
+    <h1>مراجعة المشروع</h1>
+    <p><b id="doneN">13</b> شاشة مبنية من <b>146</b> نشاطاً (activity) في المصدر<br><span style="font-size:11px">799 ملف layout · 23,785 ملف Java</span></p>
+  </header>
+  <div class="list" id="list"></div>
+</aside>
+<main>
+  <div class="frame"><iframe id="view" src="app.html?screen=splash&lang=ar"></iframe></div>
+  <div class="meta">
+    <h2 id="mTitle">—</h2>
+    <code id="mSrc">—</code>
+    <div id="mNote"></div>
+    <p><a id="mOpen" href="#" target="_blank">فتح في تبويب مستقل ↗</a></p>
+  </div>
+</main>
+<script>
+const ALL = [
+  ['الدخول والتحقق', [
+    ['splash', 'شاشة البداية', 'activity_main_splash.xml', 'src'],
+    ['login', 'الدخول', 'activity_login_main.xml', 'src'],
+    ['verify', 'الدخول برمز التحقق', 'activity_verify_login.xml', 'src'],
+    ['pwdLogin', 'الدخول بكلمة السر', 'activity_pwd_login.xml', 'src'],
+    ['forget', 'نسيت كلمة السر', 'activity_forget_psw.xml', 'src'],
+    ['bindPhone', 'ربط رقم الهاتف', 'activity_binder_phone_number.xml', 'src'],
+    ['completeInfo', 'استكمال المعلومات', 'activity_complete_info.xml', 'src'],
+    ['selectCountry', 'اختيار الدولة', 'activity_layout_select_country.xml', 'src'],
+  ]],
+  ['التبويبات الأربعة', [
+    ['home', 'الرئيسية', 'fragment_home_live_pager.xml + layout_widget_home_item.xml', 'src'],
+    ['discover', 'اكتشاف', 'fragment_find_infomation.xml', 'src'],
+    ['messages', 'الرسائل', 'fragment_nim_recent_contacts.xml', 'src'],
+    ['me', 'أنا', 'fragment_me_main.xml', 'src'],
+  ]],
+  ['الغرفة', [
+    ['room', 'غرفة الصوت', 'activity_room.xml + multi_normal_micro_item.xml + layout_room_audio_bottom_view.xml', 'src'],
+    ['searchRoom', 'بحث الغرف', 'activity_search_room.xml', 'src'],
+    ['roomSetting', 'اعدادات الغرفة', 'activity_room_setting.xml', 'src'],
+    ['rankContribute', 'رانك الدعم', 'activity_rank_contribute_list.xml', 'src'],
+    ['luckyBag', 'صندوق أحمر', 'dialog_layout_room_lucky_bag.xml', 'src'],
+    ['luckyBagRule', 'قواعد الصندوق', 'dialog_layout_room_lucky_bag.xml (group_rule)', 'src'],
+    ['luckyBagReceive', 'استلام الصندوق', 'dialog_lucky_bag_receive.xml', 'src'],
+    ['pkInvite', 'دعوة PK', 'dialog_audio_pk_invite_to_pk.xml', 'src'],
+    ['pkResult', 'نتيجة PK', 'dialog_audio_pk_result.xml', 'src'],
+    ['micApplyList', 'طلبات المايك', 'dialog_micro_apply_list.xml + item_micro_apply_normal.xml', 'src'],
+    ['roomTopic', 'قواعد الغرفة', 'dialog_room_topic.xml', 'src'],
+    ['dressUpMall', 'متجر الملابس', 'fragment_dress_up_mall.xml + fragment_dress_up_mall_list_item.xml', 'src'],
+    ['dressBackpack', 'حقيبة الظهر', 'activity_dress_up_mall_backpack.xml', 'src'],
+    ['roomLevelTask', 'مستوى الغرفة', 'dialog_layout_room_level_task.xml + item_room_level_task.xml', 'src'],
+    ['userInfo', 'بطاقة المستخدم', 'activity_user_info.xml + item_user_info_head.xml', 'src'],
+    ['visitors', 'الزوار', 'activity_my_visitors_list.xml + item_visitor_list_who_visit.xml', 'src'],
+    ['profileModify', 'تعديل الملف', 'activity_user_info_modify.xml', 'src'],
+    ['joinAgency', 'الانضمام للوكالة', 'activity_user_join_agency.xml', 'src'],
+    ['friends', 'الأصدقاء', 'activity_layout_friends_list.xml + item_rv_friend_black_list.xml', 'src'],
+    ['fans', 'المشجعون', 'activity_layout_fans_list.xml', 'src'],
+    ['chat', 'الدردشة', 'activity_room_chat.xml + nim_message_item_text.xml', 'src'],
+    ['messageCenter', 'مركز الرسائل', 'layout_msg_view_holder_content.xml', 'src'],
+    ['thankLetter', 'رسالة الشكر', 'layout_msg_view_holder_thank_letter.xml', 'src'],
+    ['blackList', 'القائمة السوداء', 'item_rv_friend_black_list.xml', 'src'],
+    ['walletNormal', 'المحفظة (شحن)', 'activity_wallet_normal.xml', 'src'],
+    ['settings', 'الإعدادات', 'activity_settings.xml', 'src'],
+    ['about', 'حولنا', 'activity_about.xml', 'src'],
+    ['messageSetting', 'إعدادات الرسالة', 'activity_message_setting.xml', 'src'],
+    ['feedback', 'ملاحظات', 'activity_feedback.xml', 'src'],
+  ]],
+  ['المحفظة والترفيه', [
+    ['wallet', 'المحفظة', 'activity_wallet_normal.xml', 'wip'],
+    ['rank', 'الرانك', 'activity_rank_*.xml', 'wip'],
+    ['mall', 'متجر الملابس', 'activity_dress_up_mall.xml', 'wip'],
+  ]],
+  ['الحساب والإعدادات', [
+    ['profile', 'الملف الشخصي', 'activity_user_info.xml', 'wip'],
+    ['settings', 'الإعدادات', 'activity_settings.xml', 'src'],
+    ['language', 'اللغة', 'item_language_list.xml', 'src'],
+    ['about', 'حول', 'activity_about.xml', 'src'],
+    ['agreement', 'الاتفاقيات', 'activity_common_web_view.xml', 'src'],
+  ]],
+  ['بقية شاشات res/layout (مولّدة آلياً من XML — قيد التدقيق)', [["genAddMusicListItem", "activity_add_music_list_item", "activity_add_music_list_item.xml", "part"], ["genBinderAccount", "حساب", "activity_binder_account.xml", "part"], ["genBinderPhoneNumber", "ربط رقم الهاتف", "activity_binder_phone_number.xml", "part"], ["genCompleteInfo", "استكمال المعلومات", "activity_complete_info.xml", "part"], ["genCustomRoomBackground", "تخصيص الخلفية", "activity_custom_room_background.xml", "part"], ["genFindActivity", "النشاط", "activity_find_activity.xml", "part"], ["genGiftBroadcastRecordList", "التسجيل", "activity_gift_broadcast_record_list.xml", "part"], ["genGiftWallStateEidt", "استلام الهدية", "activity_gift_wall_state_eidt.xml", "part"], ["genGiveGoods", "إرسل", "activity_give_goods.xml", "part"], ["genInvitationDivision", "نصيبي مكافأة", "activity_invitation_division.xml", "part"], ["genLayoutAttentionList", "متابعوني", "activity_layout_attention_list.xml", "part"], ["genLayoutSelectCountry", "يرجى تحديد بلد أو منطقة", "activity_layout_select_country.xml", "part"], ["genModifyInfo", "توقيع", "activity_modify_info.xml", "part"], ["genMusicPlayerList", "مشغل الموسيقى لي", "activity_music_player_list.xml", "part"], ["genPreviewTheme", "الغاء", "activity_preview_theme.xml", "part"], ["genRoomPlayTip", "نصائح لدخول الغرفة", "activity_room_play_tip.xml", "part"], ["genRoomSeelctBackground", "خلفية", "activity_room_seelct_background.xml", "part"], ["genRoomSettingsByAudience", "إعدادات غرفة البث", "activity_room_settings_by_audience.xml", "part"], ["genShareToFans", "مشاركة على", "activity_share_to_fans.xml", "part"], ["genVideoRoomMasterFinished", "انتهاء البث", "activity_video_room_master_finished.xml", "part"], ["genAudioBirthdayBoxGift", "الغاء", "dialog_audio_birthday_box_gift.xml", "part"], ["genAudioBirthdayBoxProgress", "عيد ميلاد سعيد!", "dialog_audio_birthday_box_progress.xml", "part"], ["genAudioMicroApplyList", "قائمة الطلبات", "dialog_audio_micro_apply_list.xml", "part"], ["genAudioPairFail", "اسف ,فشل الاقتران", "dialog_audio_pair_fail.xml", "part"], ["genAudioPairSuccess", "0", "dialog_audio_pair_success.xml", "part"], ["genAudioPkMatchSuccess", "المباراة بنجاح", "dialog_audio_pk_match_success.xml", "part"], ["genAudioPkPickFail", "متأكيد", "dialog_audio_pk_pick_fail.xml", "part"], ["genAudioPkResultWithReward", "نقاط", "dialog_audio_pk_result_with_reward.xml", "part"], ["genAudioPkWaitInvite", "انتظر حتى يقبل الطرف الآخر دعوة PK", "dialog_audio_pk_wait_invite.xml", "part"], ["genAudioPkWaitingMatch", "يرجى الانتظار بالدور", "dialog_audio_pk_waiting_match.xml", "part"], ["genBanBehavior", "ملاحظة", "dialog_ban_behavior.xml", "part"], ["genBanLogin", "ملاحظة", "dialog_ban_login.xml", "part"], ["genBottomFace", "dialog_bottom_face", "dialog_bottom_face.xml", "part"], ["genBottomGiftRv", "إرسل", "dialog_bottom_gift_rv.xml", "part"], ["genCommonTitle", "dialog_common_title", "dialog_common_title.xml", "part"], ["genDressUpPreviewEnter", "شراء", "dialog_dress_up_preview_enter.xml", "part"], ["genDressUpPreviewRoomChatBg", "الكل", "dialog_dress_up_preview_room_chat_bg.xml", "part"], ["genGameLevel", "الموسم جار", "dialog_game_level.xml", "part"], ["genGiftNumber", "1", "dialog_gift_number.xml", "part"], ["genHeadwearDetail", "dialog_headwear_detail", "dialog_headwear_detail.xml", "part"], ["genInput", "متأكيد", "dialog_input.xml", "part"], ["genLackOfCandy", "مركز المهام", "dialog_lack_of_candy.xml", "part"], ["genLayoutAppUpdateDetail", "تم العثور على إصدار جديدة", "dialog_layout_app_update_detail.xml", "part"], ["genLayoutAudioPkInviteFriendsList", "ادعو أصدقاء", "dialog_layout_audio_pk_invite_friends_list.xml", "part"], ["genLayoutBecomeCouple", "CP كيف تصبح", "dialog_layout_become_couple.xml", "part"], ["genLayoutBinderPhone", "تنبيه أمان الحساب", "dialog_layout_binder_phone.xml", "part"], ["genLayoutCoupleList", "قائمة CP", "dialog_layout_couple_list.xml", "part"], ["genLayoutImagePreview", "الغاء", "dialog_layout_image_preview.xml", "part"], ["genLayoutMainBanner", "لم يتم عرضها اليوم", "dialog_layout_main_banner.xml", "part"], ["genLayoutMicroModelSwitch", "شكل المايك", "dialog_layout_micro_model_switch.xml", "part"], ["genLayoutMonthFirstChargeDetail", "الدفع", "dialog_layout_month_first_charge_detail.xml", "part"], ["genLayoutMonthFirstChargeSuccess", "اذهب إلى الحقيبة للتحقق", "dialog_layout_month_first_charge_success.xml", "part"], ["genLayoutNewbieFirstChargeDetail", "الدفع", "dialog_layout_newbie_first_charge_detail.xml", "part"], ["genLayoutNewbieFirstChargeSuccess", "مشاركة الى اعادة الشحن الشهرية", "dialog_layout_newbie_first_charge_success.xml", "part"], ["genLayoutPaidLiveDetail", "هدية الدخول", "dialog_layout_paid_live_detail.xml", "part"], ["genLayoutPaidLiveListDetail", "هدية الدخول", "dialog_layout_paid_live_list_detail.xml", "part"], ["genLayoutPaidLivePrepare", "اختر هدية الدخول", "dialog_layout_paid_live_prepare.xml", "part"], ["genLayoutPkInviteWait", "مطابقة بسرعة", "dialog_layout_pk_invite_wait.xml", "part"], ["genLayoutPkInvitedInfo", "يدعوك لمشاركة مسابقة PK", "dialog_layout_pk_invited_info.xml", "part"], ["genLayoutPkInvitedReject", "أوكي", "dialog_layout_pk_invited_reject.xml", "part"], ["genLayoutPkItemBanner", "جرب تحدي معهم", "dialog_layout_pk_item_banner.xml", "part"], ["genLayoutPkItemInfo", "PK", "dialog_layout_pk_item_info.xml", "part"], ["genLayoutPkPreparedStart", "قواعد", "dialog_layout_pk_prepared_start.xml", "part"], ["genLayoutPkPreparedStartFriend", "dialog_layout_pk_prepared_start_friend", "dialog_layout_pk_prepared_start_friend.xml", "part"], ["genLayoutPkPreparedStartSearch", "ابحث", "dialog_layout_pk_prepared_start_search.xml", "part"], ["genLayoutRankAreaListItem", "dialog_layout_rank_area_list_item", "dialog_layout_rank_area_list_item.xml", "part"], ["genLayoutRankContributeArea", "dialog_layout_rank_contribute_area", "dialog_layout_rank_contribute_area.xml", "part"], ["genLayoutRankGameListRule", "قواعد", "dialog_layout_rank_game_list_rule.xml", "part"], ["genLayoutRankSecretRule", "حماية معلومات المستخدم", "dialog_layout_rank_secret_rule.xml", "part"], ["genLayoutRoomBanner", "邀请你进入房间", "dialog_layout_room_banner.xml", "part"], ["genLayoutRoomContributeList", "قائمة المساهمات", "dialog_layout_room_contribute_list.xml", "part"], ["genLayoutRoomGameExit", "متأكد تريد تسد نافذة اللعبة؟", "dialog_layout_room_game_exit.xml", "part"], ["genLayoutRoomHourRankList", "قائمة الساعة", "dialog_layout_room_hour_rank_list.xml", "part"], ["genLayoutRoomLevelContributerRank", "المساهمون", "dialog_layout_room_level_contributer_rank.xml", "part"], ["genLayoutRoomLevelInfo", " | #", "dialog_layout_room_level_info.xml", "part"], ["genLayoutRoomLevelRankRule", "ملاحظة", "dialog_layout_room_level_rank_rule.xml", "part"], ["genLayoutRoomMasterBackground", "متاكد", "dialog_layout_room_master_background.xml", "part"], ["genLayoutRoomModel", "التحكم في الوضع", "dialog_layout_room_model.xml", "part"], ["genLayoutRoomModelMusicList", "الموسيقى الافتراضية", "dialog_layout_room_model_music_list.xml", "part"], ["genLayoutRoomModelMusicMode", "التحكم في الوضع", "dialog_layout_room_model_music_mode.xml", "part"], ["genLayoutRoomModelTip", "تأكيد", "dialog_layout_room_model_tip.xml", "part"], ["genLayoutRoomMovieTip", "تأكيد", "dialog_layout_room_movie_tip.xml", "part"], ["genLayoutSendFeeRoomGift", "أرسل هدية لمشاهدة البث", "dialog_layout_send_fee_room_gift.xml", "part"], ["genLayoutUploadCustomRoomBackground", "تم تحميل", "dialog_layout_upload_custom_room_background.xml", "part"], ["genLianMicroApply", "اريد تواصل فيديو", "dialog_lian_micro_apply.xml", "part"], ["genLianMicroClose", "dialog_lian_micro_close", "dialog_lian_micro_close.xml", "part"], ["genLianMicroWait", "إلغاء التطبيق", "dialog_lian_micro_wait.xml", "part"], ["genLiveRoomFaceunity", "ملصق", "dialog_live_room_faceunity.xml", "part"], ["genLotterEggInfo", "مبروك", "dialog_lotter_egg_info.xml", "part"], ["genLuckyBagReceiveDetail", "أرسل صندوق الاحمر", "dialog_lucky_bag_receive_detail.xml", "part"], ["genMedalInfo", "dialog_medal_info", "dialog_medal_info.xml", "part"], ["genMessageImagePreview", "حفظ", "dialog_message_image_preview.xml", "part"], ["genOpenLiveVerify", "تطبيق البث المباشر", "dialog_open_live_verify.xml", "part"], ["genPaidLiveDetailListItem", "تم إرسال", "dialog_paid_live_detail_list_item.xml", "part"], ["genPaidLiveListDetailListItem", "تم إرسال", "dialog_paid_live_list_detail_list_item.xml", "part"], ["genPaidLivePrepareListItem", "dialog_paid_live_prepare_list_item", "dialog_paid_live_prepare_list_item.xml", "part"], ["genPlantBean", "1 مرة", "dialog_plant_bean.xml", "part"], ["genPlantCommonList", "dialog_plant_common_list", "dialog_plant_common_list.xml", "part"], ["genPlantResultList", "مبروك لك حصل …", "dialog_plant_result_list.xml", "part"], ["genPopupBillFilter", "dialog_popup_bill_filter", "dialog_popup_bill_filter.xml", "part"], ["genRecordVoice", "00:00", "dialog_record_voice.xml", "part"], ["genRoomFunction", "أدوات الترفيه", "dialog_room_function.xml", "part"], ["genRoomGameFunc", "dialog_room_game_func", "dialog_room_game_func.xml", "part"], ["genRoomModelRenewal", "تجديد الوضع", "dialog_room_model_renewal.xml", "part"], ["genRoomSeelctBackground", "خلفية", "dialog_room_seelct_background.xml", "part"], ["genShare", "Facebook", "dialog_share.xml", "part"], ["genShopUseRules", "قواعد الاستخدام", "dialog_shop_use_rules.xml", "part"], ["genSignInMission", "تسجيل الدخول لمدة سبعة أيام", "dialog_sign_in_mission.xml", "part"], ["genSignInReward", "تم الاستلام بنجاح", "dialog_sign_in_reward.xml", "part"], ["genTurntableCreate", "رسوم الأشتراك", "dialog_turntable_create.xml", "part"], ["genTurntableGame", "dialog_turntable_game", "dialog_turntable_game.xml", "part"], ["genTurntableOut", "لقد خرجت من اللعبة", "dialog_turntable_out.xml", "part"], ["genTurntableWin", "الاكتساب", "dialog_turntable_win.xml", "part"], ["genVideoRoomMasterExit", "انتهاء البث", "dialog_video_room_master_exit.xml", "part"], ["genAudioPkCreatePkDialog", "المطابقة التلقائية", "fragment_audio_pk_create_pk_dialog.xml", "part"], ["genAudioRoomDetail", "fragment_audio_room_detail", "fragment_audio_room_detail.xml", "part"], ["genBillBase", "fragment_bill_base", "fragment_bill_base.xml", "part"], ["genContinentsDetailListItem", "شهير", "fragment_continents_detail_list_item.xml", "part"], ["genDebugLazyItem", "fragment_debug_lazy_item", "fragment_debug_lazy_item.xml", "part"], ["genDressUpMallListItem", "تجديد شراء", "fragment_dress_up_mall_list_item.xml", "part"], ["genFindExerciseList", "fragment_find_exercise_list", "fragment_find_exercise_list.xml", "part"], ["genFindInfomation", "الكشف", "fragment_find_infomation.xml", "part"], ["genGameRoomDetail", "0", "fragment_game_room_detail.xml", "part"], ["genHomeAttention", "fragment_home_attention", "fragment_home_attention.xml", "part"], ["genHomeLivePager", "fragment_home_live_pager", "fragment_home_live_pager.xml", "part"], ["genHomePopularPager", "قائمة الثروة", "fragment_home_popular_pager.xml", "part"], ["genLayoutRankGameListItem", "ناجحا", "fragment_layout_rank_game_list_item.xml", "part"], ["genLayoutRankListDecoration", "fragment_layout_rank_list_decoration", "fragment_layout_rank_list_decoration.xml", "part"], ["genLayoutRankListHead", "fragment_layout_rank_list_head", "fragment_layout_rank_list_head.xml", "part"], ["genLayoutRankListItem", "fragment_layout_rank_list_item", "fragment_layout_rank_list_item.xml", "part"], ["genLayoutRoomLevelInfo", "تصنيف المساهمات", "fragment_layout_room_level_info.xml", "part"], ["genLayoutRoomLevelInfoNew", "تصنيف المساهمات", "fragment_layout_room_level_info_new.xml", "part"], ["genLayoutRoomLevelReward", "عرض تفاصيل المكافأة>", "fragment_layout_room_level_reward.xml", "part"], ["genListBillRecordItem", "won", "fragment_list_bill_record_item.xml", "part"], ["genLivePreview", "تواصل المايك", "fragment_live_preview.xml", "part"], ["genLoading", "…جار التحميل", "fragment_loading.xml", "part"], ["genMeMain", "0", "fragment_me_main.xml", "part"], ["genMedalListItem", "fragment_medal_list_item", "fragment_medal_list_item.xml", "part"], ["genNetworkError", "fragment_network_error", "fragment_network_error.xml", "part"], ["genNimRecentContacts", "مركز رسالة", "fragment_nim_recent_contacts.xml", "part"], ["genNoData", "لا يوجد بيانات", "fragment_no_data.xml", "part"], ["genPrivateChat", "رسائل من أشخاص لا يتابعون ، هل تتابع؟", "fragment_private_chat.xml", "part"], ["genRankContributeGameList", "Teen Patti", "fragment_rank_contribute_game_list.xml", "part"], ["genRankContributeGameListGroup", "fragment_rank_contribute_game_list_group", "fragment_rank_contribute_game_list_group.xml", "part"], ["genRankContributeGameListGroupItem", "fragment_rank_contribute_game_list_group_item", "fragment_rank_contribute_game_list_group_item.xml", "part"], ["genRankContributeGameListGroupItemRecordHeader", "fragment_rank_contribute_game_list_group_item_record_header", "fragment_rank_contribute_game_list_group_item_record_header.xml", "part"], ["genRankContributeGameListGroupItemRecordNormal", "fragment_rank_contribute_game_list_group_item_record_normal", "fragment_rank_contribute_game_list_group_item_record_normal.xml", "part"], ["genRankContributeGameListGroupRecord", "fragment_rank_contribute_game_list_group_record", "fragment_rank_contribute_game_list_group_record.xml", "part"], ["genRankContributeGameRecord", "لعبة البوكر", "fragment_rank_contribute_game_record.xml", "part"], ["genRankContributeListItemWealth", "fragment_rank_contribute_list_item_wealth", "fragment_rank_contribute_list_item_wealth.xml", "part"], ["genRankGameList", "لعبة البوكر", "fragment_rank_game_list.xml", "part"], ["genRankList", "fragment_rank_list", "fragment_rank_list.xml", "part"], ["genRecentList", "fragment_recent_list", "fragment_recent_list.xml", "part"], ["genReload", "انقر فوق تحديث", "fragment_reload.xml", "part"], ["genRoomGiftList", "لا توجد هدايا مماثلة حاليا~ >_<", "fragment_room_gift_list.xml", "part"], ["genRoomLuckyBag", "كونيزات", "fragment_room_lucky_bag.xml", "part"], ["genVideoMasterMultiRoomDetail", "0", "fragment_video_master_multi_room_detail.xml", "part"], ["genVideoMasterRoomDetail", "50+", "fragment_video_master_room_detail.xml", "part"], ["genVideoRankListHeader", "fragment_video_rank_list_header", "fragment_video_rank_list_header.xml", "part"], ["genVideoRankListItem", "fragment_video_rank_list_item", "fragment_video_rank_list_item.xml", "part"], ["genVideoSlaveMultiRoomDetail", "0", "fragment_video_slave_multi_room_detail.xml", "part"], ["genVideoSlaveRoomDetail", "0", "fragment_video_slave_room_detail.xml", "part"], ["genVisitorList", "0", "fragment_visitor_list.xml", "part"], ["genWorldLuckyBag", "كونيزات", "fragment_world_lucky_bag.xml", "part"]]],
+];
+
+const TAGS = {
+  src: ['مطابق للمصدر', 'src'],
+  part: ['يحتاج تدقيق', 'part'],
+  wip: ['تقديري — ليس من المصدر', 'wip'],
+};
+
+const SCREENS = ALL;
+document.getElementById('doneN').textContent =
+  SCREENS.flatMap((g) => g[1]).filter((x) => x[3] === 'src').length;
+
+const list = document.getElementById('list');
+const view = document.getElementById('view');
+const mTitle = document.getElementById('mTitle');
+const mSrc = document.getElementById('mSrc');
+const mNote = document.getElementById('mNote');
+const mOpen = document.getElementById('mOpen');
+
+function select(key, title, src, kind) {
+  view.src = `app.html?screen=${key}&lang=ar`;
+  mTitle.textContent = title;
+  mSrc.textContent = `res/layout/${src}`;
+  mOpen.href = `app.html?screen=${key}&lang=ar`;
+  const [label, cls] = TAGS[kind];
+  mNote.innerHTML = `<span class="tag ${cls}">${label}</span>`;
+  document.querySelectorAll('.item').forEach((el) => el.classList.toggle('on', el.dataset.key === key));
+  history.replaceState(null, '', `?screen=${key}`);
+}
+
+SCREENS.forEach(([group, items]) => {
+  const g = document.createElement('div');
+  g.className = 'group';
+  g.textContent = group;
+  list.appendChild(g);
+  items.forEach(([key, title, src, kind]) => {
+    const b = document.createElement('button');
+    b.className = 'item';
+    b.dataset.key = key;
+    const [label, cls] = TAGS[kind];
+    b.innerHTML = `<b>${title}</b><span>${src}</span><span class="tag ${cls}">${label}</span>`;
+    b.onclick = () => select(key, title, src, kind);
+    list.appendChild(b);
+  });
+});
+
+const initial = new URLSearchParams(location.search).get('screen') || 'verify';
+for (const [, items] of SCREENS) {
+  const hit = items.find((i) => i[0] === initial);
+  if (hit) select(...hit);
+}
+</script>
+</body>
+</html>

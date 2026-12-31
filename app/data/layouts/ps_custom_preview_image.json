@@ -1,0 +1,1 @@
+{"t":"FrameLayout","w":"match_parent","h":"match_parent","bold":false,"kids":[{"t":"PhotoView","cls":"com.luck.picture.lib.photoview.PhotoView","id":"preview_image","w":"match_parent","h":"match_parent","bold":false}]}

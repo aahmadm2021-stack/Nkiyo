@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kiyo — تشغيل الشاشات</title>
+<link rel="stylesheet" href="css/app.css">
+<style>
+  html,body{display:block!important;width:auto!important;height:auto!important;overflow:hidden!important;
+            background:#0b0910!important;margin:0}
+  body{font-family:'Noto Naskh Arabic','Segoe UI',Roboto,sans-serif;color:#eee}
+  #stage{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;gap:18px}
+  #phone{position:relative;width:360px;height:740px;background:#fff;border-radius:26px;overflow:hidden;
+         box-shadow:0 18px 60px rgba(0,0,0,.6)}
+  #status{position:absolute;top:0;left:0;right:0;height:24px;display:flex;align-items:center;
+          justify-content:space-between;padding:0 12px;font-size:10px;color:#111;z-index:50;
+          pointer-events:none;mix-blend-mode:difference;filter:invert(1)}
+  #screen{position:absolute;inset:0;overflow:hidden;background:#fff}
+  #hud{position:absolute;bottom:0;left:0;right:0;display:flex;gap:6px;padding:8px;z-index:60;
+       background:linear-gradient(transparent,rgba(0,0,0,.55))}
+  #hud button{flex:1;background:rgba(20,16,26,.86);color:#e8e4f0;border:1px solid rgba(255,255,255,.14);
+              border-radius:10px;padding:8px 6px;font:inherit;font-size:12px;cursor:pointer}
+  #hud button:active{background:#FED700;color:#191420}
+  #toast{position:absolute;bottom:64px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.82);
+         color:#fff;padding:7px 14px;border-radius:20px;font-size:12px;opacity:0;transition:.2s;z-index:70}
+  #toast.on{opacity:1}
+  #picker{position:fixed;inset:0;background:rgba(8,6,12,.92);z-index:200;display:none;
+          flex-direction:column;padding:16px;gap:10px}
+  #picker.on{display:flex}
+  #picker header{display:flex;gap:8px;align-items:center}
+  #picker h2{font-size:14px;margin:0;color:#FED700}
+  #pq{flex:1;background:#1b1824;border:1px solid #3a3348;color:#fff;border-radius:10px;
+      padding:9px 12px;font:inherit}
+  #plist{overflow:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px}
+  #plist a{display:block;padding:8px 10px;background:#161320;border:1px solid #241f31;border-radius:8px;
+           color:#cfc7e0;text-decoration:none;font-size:12px;direction:ltr;text-align:left}
+  #plist a:hover{border-color:#FED700;color:#fff}
+  #plist a small{color:#7d7691}
+  .nolink{outline:2px dashed rgba(255,0,0,.001)}
+</style></head>
+<body>
+<div id="stage">
+  <div id="phone">
+    <div id="screen"></div>
+    <div id="status"><span id="clock">9:41</span><span>▮▮▮ ⌁ 100%</span></div>
+    <div id="toast"></div>
+    <div id="hud">
+      <button id="back">رجوع</button>
+      <button id="pick">الشاشات</button>
+      <button id="reload">إعادة</button>
+    </div>
+  </div>
+</div>
+<div id="picker">
+  <header>
+    <h2>كل الشاشات</h2>
+    <input id="pq" placeholder="ابحث بالاسم أو الصنف…">
+    <button id="pclose" style="background:#241f31;color:#dcd5ea;border:1px solid #3a3348;border-radius:9px;padding:8px 12px">إغلاق</button>
+  </header>
+  <div id="plist"></div>
+</div>
+<script type="module">
+import { renderLayout, loadLayout, relayout } from './js/xmlscreen.js';
+
+const TABS = {
+  mainHomeTab: 'fragment_home_live_pager',
+  mainInfoTab: 'fragment_find_infomation',
+  mainMsgTab: 'fragment_nim_recent_contacts',
+  mainMeTab: 'fragment_me_main',
+  tab_home: 'fragment_home_live_pager',
+  tab_find: 'fragment_find_infomation',
+  tab_msg: 'fragment_nim_recent_contacts',
+  tab_me: 'fragment_me_main',
+};
+
+const screenEl = document.getElementById('screen');
+const toastEl = document.getElementById('toast');
+const [nav, screensData] = await Promise.all([
+  fetch('data/nav.json').then(r => r.json()),
+  fetch('data/screens.json').then(r => r.json()),
+]);
+const byName = new Map(screensData.screens.map(s => [s.layout, s]));
+
+let current = null;
+const stack = [];
+
+function toast(msg) {
+  toastEl.textContent = msg;
+  toastEl.classList.add('on');
+  clearTimeout(toast.t);
+  toast.t = setTimeout(() => toastEl.classList.remove('on'), 1200);
+}
+
+async function go(name, push = true) {
+  if (!byName.has(name)) { toast('الشاشة غير موجودة: ' + name); return; }
+  if (push && current) stack.push(current);
+  current = name;
+  history.replaceState({ name }, '', `?l=${encodeURIComponent(name)}`);
+  document.title = name;
+  const tree = await loadLayout(name).catch(() => null);
+  screenEl.innerHTML = '';
+  if (!tree) { screenEl.innerHTML = '<div style="padding:24px;color:#888">تعذّر تحميل التخطيط</div>'; return; }
+  renderLayout(tree, screenEl);
+  relayout(screenEl);
+  requestAnimationFrame(() => relayout(screenEl));
+  if (name.startsWith('activity_main')) {
+    // شاشة التبويبات: افتح الجزء الافتراضي داخل حاوية المحتوى إن وُجدت
+    const host = screenEl.querySelector('[data-id="mainTabContent"], [data-id="fragmentContainer"], [data-id="container"]');
+    if (host) renderInto(host, 'fragment_home_live_pager');
+  }
+}
+
+async function renderInto(host, layoutName) {
+  const t = await loadLayout(layoutName).catch(() => null);
+  if (!t) return;
+  host.innerHTML = '';
+  renderLayout(t, host);
+  relayout(host);
+}
+
+screenEl.addEventListener('click', (e) => {
+  const el = e.target.closest('[data-id]');
+  if (!el) { toast('لا هدف لهذا العنصر'); return; }
+  const id = el.dataset.id;
+  if (TABS[id]) { go(TABS[id]); return; }
+  const g = nav[current] || {};
+  const target = (g.curated && id === g.curated) || g.targets?.[id] || (id === 'back' || id === 'iv_back' ? null : null);
+  if (target) { go(target); return; }
+  if (g.curated && /root|container|content|banner/i.test(id)) { go(g.curated); return; }
+  toast('لا رابط معروف: ' + id);
+});
+
+document.getElementById('back').onclick = () => {
+  const prev = stack.pop();
+  if (prev) go(prev, false); else toast('لا يوجد سابق');
+};
+document.getElementById('reload').onclick = () => go(current, false);
+document.getElementById('pick').onclick = openPicker;
+document.getElementById('pclose').onclick = () => document.getElementById('picker').classList.remove('on');
+
+function openPicker() {
+  document.getElementById('picker').classList.add('on');
+  document.getElementById('pq').focus();
+  renderPicker('');
+}
+function renderPicker(q) {
+  const term = q.trim().toLowerCase();
+  const rows = screensData.screens.filter(s =>
+    !term || s.layout.toLowerCase().includes(term) ||
+    (s.users || []).some(u => u.class.toLowerCase().includes(term)));
+  document.getElementById('plist').innerHTML = rows.map(s =>
+    `<a href="#" data-l="${s.layout}">${s.layout} <small>${s.type}</small></a>`).join('');
+}
+document.getElementById('pq').oninput = (e) => renderPicker(e.target.value);
+document.getElementById('plist').onclick = (e) => {
+  const a = e.target.closest('a[data-l]');
+  if (!a) return;
+  e.preventDefault();
+  document.getElementById('picker').classList.remove('on');
+  go(a.dataset.l);
+};
+
+const clock = () => {
+  const d = new Date();
+  document.getElementById('clock').textContent =
+    `${d.getHours()}:${String(d.getMinutes()).padStart(2, '0')}`;
+};
+clock(); setInterval(clock, 20000);
+
+const start = new URLSearchParams(location.search).get('l') || 'activity_main_splash';
+go(start, false);
+</script>
+</body></html>
